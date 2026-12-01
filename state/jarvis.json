@@ -13203,21 +13203,6 @@
  "events": [
   {
    "t": "2026-11-27T15:25:00+00:00",
-   "bot": "entry",
-   "text": "LUNR broke out at $9.85 (10:25 AM)."
-  },
-  {
-   "t": "2026-11-27T15:25:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on LUNR: not in play (opening volume is 0.8x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-11-27T15:25:00+00:00",
-   "bot": "entry",
-   "text": "SEDG broke out at $21.17 (10:20 AM)."
-  },
-  {
-   "t": "2026-11-27T15:25:00+00:00",
    "bot": "oracle",
    "text": "SEDG: target first 1%, stop first 12%, neither 87% (5000 replays). History: 33 fired, 0 won, 5 lost."
   },
@@ -13600,6 +13585,21 @@
    "t": "2026-11-30T21:00:00+00:00",
    "bot": "jarvis",
    "text": "Sent the day's recap."
+  },
+  {
+   "t": "2026-12-01T13:00:00+00:00",
+   "bot": "scanner",
+   "text": "Scanned the US market: 310 charts matched a setup, 169 fit your $5-$40 price range. Watching the top 30."
+  },
+  {
+   "t": "2026-12-01T13:00:00+00:00",
+   "bot": "news",
+   "text": "Read 18 headlines and filings for 8 stocks."
+  },
+  {
+   "t": "2026-12-01T13:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Sent the morning brief."
   }
  ],
  "trades": [
@@ -14172,332 +14172,329 @@
  "done": {
   "daily_goal": "2026-11-09",
   "recap": "2026-11-30",
-  "brief": "2026-11-30",
+  "brief": "2026-12-01",
   "overnight_warning": "2026-11-27"
  },
  "candidates": [
   {
-   "symbol": "T",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 23.21,
-   "close_date": "2026-11-27",
-   "rsi": 61.1,
-   "volume": 20904532
-  },
-  {
-   "symbol": "XP",
+   "symbol": "SMMT",
    "setups": [
     "breakout_20d",
     "reclaim_ma20"
    ],
-   "price": 16.99,
-   "close_date": "2026-11-27",
-   "rsi": 51.1,
-   "volume": 23920261
+   "price": 20.41,
+   "close_date": "2026-11-30",
+   "rsi": 69.3,
+   "volume": 62980250
   },
   {
-   "symbol": "HPQ",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 32.15,
-   "close_date": "2026-11-27",
-   "rsi": 61.1,
-   "volume": 12518276
-  },
-  {
-   "symbol": "PBR",
-   "setups": [
-    "oversold_bounce"
-   ],
-   "price": 16.84,
-   "close_date": "2026-11-27",
-   "rsi": 34.5,
-   "volume": 23728725
-  },
-  {
-   "symbol": "CMCSA",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 26.08,
-   "close_date": "2026-11-27",
-   "rsi": 67.8,
-   "volume": 12565916
-  },
-  {
-   "symbol": "ITUB",
-   "setups": [
-    "breakout_20d",
-    "reclaim_ma20"
-   ],
-   "price": 7.66,
-   "close_date": "2026-11-27",
-   "rsi": 53.4,
-   "volume": 41089362
-  },
-  {
-   "symbol": "HDB",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 28.53,
-   "close_date": "2026-11-27",
-   "rsi": 80.5,
-   "volume": 10241948
-  },
-  {
-   "symbol": "JD",
+   "symbol": "WULF",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 27.35,
-   "close_date": "2026-11-27",
-   "rsi": 55.1,
-   "volume": 9010195
+   "price": 11.91,
+   "close_date": "2026-11-30",
+   "rsi": 50.7,
+   "volume": 49961534
   },
   {
-   "symbol": "PBR.A",
+   "symbol": "NOK",
    "setups": [
-    "oversold_bounce"
+    "reclaim_ma20"
    ],
-   "price": 14.99,
-   "close_date": "2026-11-27",
-   "rsi": 35.7,
-   "volume": 16011390
+   "price": 7.91,
+   "close_date": "2026-11-30",
+   "rsi": 47.7,
+   "volume": 62079734
   },
   {
    "symbol": "NTSK",
    "setups": [
     "breakout_20d"
    ],
-   "price": 28.5,
-   "close_date": "2026-11-27",
-   "rsi": 69.5,
-   "volume": 7508896
+   "price": 28.64,
+   "close_date": "2026-11-30",
+   "rsi": 70.0,
+   "volume": 13607026
   },
   {
-   "symbol": "INFY",
+   "symbol": "RETO",
    "setups": [
     "breakout_20d"
    ],
-   "price": 13.07,
-   "close_date": "2026-11-27",
-   "rsi": 63.3,
-   "volume": 14574181
+   "price": 11.85,
+   "close_date": "2026-11-30",
+   "rsi": 70.7,
+   "volume": 30820106
   },
   {
-   "symbol": "CPRT",
+   "symbol": "RIOT",
    "setups": [
     "breakout_20d"
    ],
-   "price": 33.2,
-   "close_date": "2026-11-27",
-   "rsi": 66.5,
-   "volume": 5280009
+   "price": 18.83,
+   "close_date": "2026-11-30",
+   "rsi": 59.9,
+   "volume": 19139222
   },
   {
-   "symbol": "IP",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 34.29,
-   "close_date": "2026-11-27",
-   "rsi": 54.4,
-   "volume": 4745918
-  },
-  {
-   "symbol": "AGNC",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 8.36,
-   "close_date": "2026-11-27",
-   "rsi": 47.7,
-   "volume": 16930374
-  },
-  {
-   "symbol": "WY",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 20.83,
-   "close_date": "2026-11-27",
-   "rsi": 56.1,
-   "volume": 6616380
-  },
-  {
-   "symbol": "HIMS",
-   "setups": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "price": 15.0,
-   "close_date": "2026-11-27",
-   "rsi": 27.8,
-   "volume": 8735875
-  },
-  {
-   "symbol": "PCG",
+   "symbol": "HDB",
    "setups": [
     "breakout_20d"
    ],
-   "price": 14.43,
-   "close_date": "2026-11-27",
-   "rsi": 67.4,
-   "volume": 8376182
+   "price": 28.75,
+   "close_date": "2026-11-30",
+   "rsi": 81.3,
+   "volume": 12456004
   },
   {
-   "symbol": "GFI",
+   "symbol": "HAL",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 36.4,
-   "close_date": "2026-11-27",
-   "rsi": 52.5,
-   "volume": 3236303
+   "price": 32.44,
+   "close_date": "2026-11-30",
+   "rsi": 49.3,
+   "volume": 10563093
   },
   {
-   "symbol": "ZTO",
+   "symbol": "S",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 25.89,
+   "close_date": "2026-11-30",
+   "rsi": 60.7,
+   "volume": 11646592
+  },
+  {
+   "symbol": "MP",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 20.4,
-   "close_date": "2026-11-27",
-   "rsi": 52.4,
-   "volume": 5379134
-  },
-  {
-   "symbol": "CTVA",
-   "setups": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "price": 8.26,
-   "close_date": "2026-11-27",
-   "rsi": 26.5,
-   "volume": 13082898
+   "price": 37.14,
+   "close_date": "2026-11-30",
+   "rsi": 48.1,
+   "volume": 7097835
   },
   {
    "symbol": "TME",
    "setups": [
     "breakout_20d"
    ],
-   "price": 10.1,
-   "close_date": "2026-11-27",
-   "rsi": 68.4,
-   "volume": 10275360
+   "price": 10.26,
+   "close_date": "2026-11-30",
+   "rsi": 70.2,
+   "volume": 24519372
   },
   {
-   "symbol": "TTD",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 14.44,
-   "close_date": "2026-11-27",
-   "rsi": 53.9,
-   "volume": 7017249
-  },
-  {
-   "symbol": "CSGP",
+   "symbol": "XP",
    "setups": [
     "breakout_20d"
    ],
-   "price": 34.92,
-   "close_date": "2026-11-27",
-   "rsi": 64.3,
-   "volume": 2895829
+   "price": 17.37,
+   "close_date": "2026-11-30",
+   "rsi": 52.6,
+   "volume": 14174295
   },
   {
-   "symbol": "KSS",
+   "symbol": "SAIL",
    "setups": [
     "breakout_20d"
    ],
-   "price": 27.77,
-   "close_date": "2026-11-27",
+   "price": 23.91,
+   "close_date": "2026-11-30",
    "rsi": 65.7,
-   "volume": 3491471
+   "volume": 10041632
   },
   {
-   "symbol": "VERA",
+   "symbol": "ITUB",
    "setups": [
     "breakout_20d"
    ],
-   "price": 34.26,
-   "close_date": "2026-11-27",
-   "rsi": 65.1,
-   "volume": 2804003
+   "price": 7.81,
+   "close_date": "2026-11-30",
+   "rsi": 55.7,
+   "volume": 30059034
   },
   {
-   "symbol": "BZ",
+   "symbol": "CELH",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 15.24,
-   "close_date": "2026-11-27",
-   "rsi": 53.0,
-   "volume": 6150690
+   "price": 32.16,
+   "close_date": "2026-11-30",
+   "rsi": 58.0,
+   "volume": 7136810
   },
   {
-   "symbol": "VFC",
+   "symbol": "YMM",
    "setups": [
     "breakout_20d"
    ],
-   "price": 22.25,
-   "close_date": "2026-11-27",
-   "rsi": 69.3,
-   "volume": 4186435
-  },
-  {
-   "symbol": "RETO",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 5.48,
-   "close_date": "2026-11-27",
-   "rsi": 54.8,
-   "volume": 16420903
-  },
-  {
-   "symbol": "COMP",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 10.95,
-   "close_date": "2026-11-27",
+   "price": 9.19,
+   "close_date": "2026-11-30",
    "rsi": 60.7,
-   "volume": 7516277
+   "volume": 22602659
   },
   {
-   "symbol": "HLN",
+   "symbol": "VIAV",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 30.44,
+   "close_date": "2026-11-30",
+   "rsi": 49.3,
+   "volume": 6206219
+  },
+  {
+   "symbol": "SNAP",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 5.35,
+   "close_date": "2026-11-30",
+   "rsi": 50.4,
+   "volume": 35072463
+  },
+  {
+   "symbol": "ET",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 19.23,
+   "close_date": "2026-11-30",
+   "rsi": 46.8,
+   "volume": 9506256
+  },
+  {
+   "symbol": "SHAZ",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 21.62,
+   "close_date": "2026-11-30",
+   "rsi": 46.3,
+   "volume": 8124922
+  },
+  {
+   "symbol": "HIMS",
+   "setups": [
+    "oversold_bounce"
+   ],
+   "price": 15.42,
+   "close_date": "2026-11-30",
+   "rsi": 30.1,
+   "volume": 11351556
+  },
+  {
+   "symbol": "KVYO",
    "setups": [
     "breakout_20d"
    ],
-   "price": 9.46,
-   "close_date": "2026-11-27",
-   "rsi": 56.0,
-   "volume": 8646167
+   "price": 24.02,
+   "close_date": "2026-11-30",
+   "rsi": 68.2,
+   "volume": 7253721
+  },
+  {
+   "symbol": "COGT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 38.1,
+   "close_date": "2026-11-30",
+   "rsi": 69.8,
+   "volume": 4488926
+  },
+  {
+   "symbol": "YPF",
+   "setups": [
+    "oversold_bounce"
+   ],
+   "price": 33.11,
+   "close_date": "2026-11-30",
+   "rsi": 30.2,
+   "volume": 4531311
+  },
+  {
+   "symbol": "AMKR",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 35.6,
+   "close_date": "2026-11-30",
+   "rsi": 48.1,
+   "volume": 4090836
+  },
+  {
+   "symbol": "INIO",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 14.14,
+   "close_date": "2026-11-30",
+   "rsi": 48.0,
+   "volume": 9716439
+  },
+  {
+   "symbol": "LUNR",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 10.96,
+   "close_date": "2026-11-30",
+   "rsi": 50.6,
+   "volume": 12342266
+  },
+  {
+   "symbol": "VG",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 12.28,
+   "close_date": "2026-11-30",
+   "rsi": 46.9,
+   "volume": 10763631
+  },
+  {
+   "symbol": "PTEN",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 10.63,
+   "close_date": "2026-11-30",
+   "rsi": 50.8,
+   "volume": 12371764
+  },
+  {
+   "symbol": "BROS",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 36.94,
+   "close_date": "2026-11-30",
+   "rsi": 49.3,
+   "volume": 3340704
   }
  ],
- "candidates_day": "2026-11-30",
+ "candidates_day": "2026-12-01",
  "seen": {},
  "bots": {
   "jarvis": {
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-01T12:55:00+00:00"
+   "t": "2026-12-01T13:00:00+00:00"
   },
   "scanner": {
    "status": "working",
-   "text": "30 of 492 liquid stocks are up 3% or more right now.",
-   "t": "2026-11-30T15:35:00+00:00"
+   "text": "Scanned the US market: 310 charts matched a setup, 169 fit your $5-$40 price range. Watching the top 30.",
+   "t": "2026-12-01T13:00:00+00:00"
   },
   "entry": {
    "status": "idle",
-   "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-01T12:55:00+00:00"
+   "text": "Waiting for the opening bell (1:00 AM your time).",
+   "t": "2026-12-01T13:00:00+00:00"
   },
   "oracle": {
    "status": "working",
@@ -14511,8 +14508,8 @@
   },
   "news": {
    "status": "working",
-   "text": "Read 6 headlines and filings for 8 stocks.",
-   "t": "2026-11-30T13:00:01+00:00"
+   "text": "Read 18 headlines and filings for 8 stocks.",
+   "t": "2026-12-01T13:00:00+00:00"
   },
   "risk": {
    "status": "working",
@@ -22098,13 +22095,9 @@
  },
  "telegram_health": {
   "sent_ok": 1,
-  "at": "2026-11-30T21:00:00+00:00"
+  "at": "2026-12-01T13:00:00+00:00"
  },
  "telegram_log": [
-  {
-   "sent_ok": 1,
-   "at": "2026-11-24T14:50:00+00:00"
-  },
   {
    "updates_error": "<urlopen error [Errno 104] Connection reset by peer>",
    "at": "2026-11-24T15:55:00+00:00"
@@ -22180,68 +22173,76 @@
   {
    "sent_ok": 1,
    "at": "2026-11-30T21:00:00+00:00"
+  },
+  {
+   "sent_ok": 1,
+   "at": "2026-12-01T13:00:00+00:00"
   }
  ],
  "news": {
-  "CMCSA": {
-   "headlines": [
-    {
-     "title": "These 3 Dividend Stocks Yield More Than 5%, but Their Core Businesses Are Shrinking",
-     "url": "https://247wallst.com/investing/2026/11/30/these-3-dividend-stocks-yield-more-than-5-but-their-core-businesses-are-shrinking/?.tsrc=rss",
-     "tags": [
-      "capital"
-     ]
-    },
-    {
-     "title": "Disney Flops at Holiday Box Office. Movie Studios Are Still Eyeing a Record Year.",
-     "url": "https://finance.yahoo.com/m/3f141ada-e3d3-33ec-9b49-f9354816f2ea/disney-flops-at-holiday-box.html?.tsrc=rss",
-     "tags": []
-    }
-   ]
+  "HAL": {
+   "headlines": []
   },
   "HDB": {
    "headlines": []
   },
-  "HPQ": {
+  "NOK": {
    "headlines": [
     {
-     "title": "Amazon stock climbs as AWS takes on Microsoft and Google at work",
-     "url": "https://finance.yahoo.com/technology/ai/articles/amazon-stock-climbs-aws-takes-113137082.html?.tsrc=rss",
-     "tags": []
-    }
-   ]
-  },
-  "ITUB": {
-   "headlines": []
-  },
-  "JD": {
-   "headlines": []
-  },
-  "PBR": {
-   "headlines": [
-    {
-     "title": "Petrobras Stock And Oil Supply Signals That Could Shift Integrated Energy Shares",
-     "url": "https://finance.yahoo.com/energy/articles/petrobras-stock-oil-supply-signals-110728531.html?.tsrc=rss",
-     "tags": []
-    }
-   ]
-  },
-  "T": {
-   "headlines": [
-    {
-     "title": "Telecom Stocks Face SpaceX Threat \u2014 Arete Sees New Entrant Taking 8% Of US Postpaid Phone Gross Adds By 2030",
-     "url": "https://stocktwits.com/news-articles/markets/equity/telecom-stocks-face-space-x-threat-arete-sees-new-entrant-taking-8-of-us-postpaid-phone-gross-adds-by-2030/cNR4gH4R9Fq?.tsrc=rss",
+     "title": "Nokia and NVIDIA validate AI-RAN for real-world Physical AI applications with T-Mobile",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nokia-nvidia-validate-ai-ran-100000107.html?.tsrc=rss",
      "tags": []
     },
     {
-     "title": "EchoStar's Return on Capital Looks Incredible. Look Closer.",
-     "url": "https://www.fool.com/investing/2026/11/29/echostar-s-return-on-capital-looks-incredible-look-closer/?.tsrc=rss",
+     "title": "Serve Robotics, NVIDIA, T-Mobile, and Nokia Demonstrate Real-Time Conversational AI in 5G AI-RAN Field Trial",
+     "url": "https://finance.yahoo.com/technology/ai/articles/serve-robotics-nvidia-t-mobile-100000391.html?.tsrc=rss",
+     "tags": []
+    },
+    {
+     "title": "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-accelerates-us-leadership-infrastructure-100000178.html?.tsrc=rss",
      "tags": []
     }
    ]
   },
-  "XP": {
+  "NTSK": {
    "headlines": []
+  },
+  "RETO": {
+   "headlines": []
+  },
+  "RIOT": {
+   "headlines": []
+  },
+  "SMMT": {
+   "headlines": [
+    {
+     "title": "Own Merck Stock? It Rose As Summit Beat Keytruda",
+     "url": "https://www.trefis.com/stock/smmt/articles/629985/own-merck-stock-it-rose-as-summit-beat-keytruda/2026-12-01?.tsrc=rss",
+     "tags": []
+    },
+    {
+     "title": "Summit Therapeutics Eyes Regulatory Talks After Lung Cancer Drug Beats Keytruda in Trial Endpoint",
+     "url": "https://www.marketbeat.com/instant-alerts/event-summit-therapeutics-eyes-regulatory-talks-after-lung-cancer-drug-beats-keytruda-in-trial-endpoint-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "tags": [
+      "earnings"
+     ]
+    },
+    {
+     "title": "Company News for Dec 1, 2026",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-1-2026-080400529.html?.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  "WULF": {
+   "headlines": [
+    {
+     "title": "Terawulf (WULF) Is Making Double-Digit Gains Look Easy",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-making-double-digit-021635697.html?.tsrc=rss",
+     "tags": []
+    }
+   ]
   }
  },
  "managed": [

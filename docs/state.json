@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-01T12:55:00+00:00",
- "updated_local": "Tue 1 Dec 11:25 PM",
+ "updated_utc": "2026-12-01T13:00:00+00:00",
+ "updated_local": "Tue 1 Dec 11:30 PM",
  "timezone": "Adelaide",
  "tz": "Australia/Adelaide",
  "mode": "PAPER",
@@ -5896,7 +5896,7 @@
   }
  ],
  "market_open": false,
- "next_checkin_utc": "2026-12-01T13:00:00+00:00",
+ "next_checkin_utc": "2026-12-01T13:05:00+00:00",
  "settings": {
   "auto": "ON for high and medium confidence",
   "target": "2R",
@@ -6516,31 +6516,31 @@
    "role": "Your buddy. Messages you, takes your yes.",
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-01T12:55:00+00:00"
+   "t": "2026-12-01T13:00:00+00:00"
   },
   {
    "id": "scanner",
    "name": "Scout",
    "role": "Scans ~6,000 US stocks before the open, then finds the ones in play after it.",
-   "status": "idle",
-   "text": "30 of 492 liquid stocks are up 3% or more right now.",
-   "t": "2026-11-30T15:35:00+00:00"
+   "status": "working",
+   "text": "Scanned the US market: 310 charts matched a setup, 169 fit your $5-$40 price range. Watching the top 30.",
+   "t": "2026-12-01T13:00:00+00:00"
   },
   {
    "id": "news",
    "name": "Herald",
    "role": "Reads headlines and SEC filings for the watchlist.",
-   "status": "idle",
-   "text": "Read 6 headlines and filings for 8 stocks.",
-   "t": "2026-11-30T13:00:01+00:00"
+   "status": "working",
+   "text": "Read 18 headlines and filings for 8 stocks.",
+   "t": "2026-12-01T13:00:00+00:00"
   },
   {
    "id": "entry",
    "name": "Spotter",
    "role": "Watches each chart for a breakout above the opening range.",
    "status": "idle",
-   "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-01T12:55:00+00:00"
+   "text": "Waiting for the opening bell (1:00 AM your time).",
+   "t": "2026-12-01T13:00:00+00:00"
   },
   {
    "id": "oracle",
@@ -6569,246 +6569,51 @@
  ],
  "watchlist": [
   {
-   "symbol": "T",
-   "price": 23.21,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": [
-    {
-     "title": "Telecom Stocks Face SpaceX Threat \u2014 Arete Sees New Entrant Taking 8% Of US Postpaid Phone Gross Adds By 2030",
-     "url": "https://stocktwits.com/news-articles/markets/equity/telecom-stocks-face-space-x-threat-arete-sees-new-entrant-taking-8-of-us-postpaid-phone-gross-adds-by-2030/cNR4gH4R9Fq?.tsrc=rss",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "symbol": "XP",
-   "price": 16.99,
+   "symbol": "SMMT",
+   "price": 20.41,
    "setups": [
     "breakout_20d",
     "reclaim_ma20"
    ],
-   "news": []
-  },
-  {
-   "symbol": "HPQ",
-   "price": 32.15,
-   "setups": [
-    "breakout_20d"
-   ],
    "news": [
     {
-     "title": "Amazon stock climbs as AWS takes on Microsoft and Google at work",
-     "url": "https://finance.yahoo.com/technology/ai/articles/amazon-stock-climbs-aws-takes-113137082.html?.tsrc=rss",
+     "title": "Own Merck Stock? It Rose As Summit Beat Keytruda",
+     "url": "https://www.trefis.com/stock/smmt/articles/629985/own-merck-stock-it-rose-as-summit-beat-keytruda/2026-12-01?.tsrc=rss",
      "tags": []
     }
    ]
   },
   {
-   "symbol": "PBR",
-   "price": 16.84,
+   "symbol": "WULF",
+   "price": 11.91,
    "setups": [
-    "oversold_bounce"
+    "reclaim_ma20"
    ],
    "news": [
     {
-     "title": "Petrobras Stock And Oil Supply Signals That Could Shift Integrated Energy Shares",
-     "url": "https://finance.yahoo.com/energy/articles/petrobras-stock-oil-supply-signals-110728531.html?.tsrc=rss",
+     "title": "Terawulf (WULF) Is Making Double-Digit Gains Look Easy",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-making-double-digit-021635697.html?.tsrc=rss",
      "tags": []
     }
    ]
   },
   {
-   "symbol": "CMCSA",
-   "price": 26.08,
+   "symbol": "NOK",
+   "price": 7.91,
    "setups": [
-    "breakout_20d"
+    "reclaim_ma20"
    ],
    "news": [
     {
-     "title": "These 3 Dividend Stocks Yield More Than 5%, but Their Core Businesses Are Shrinking",
-     "url": "https://247wallst.com/investing/2026/11/30/these-3-dividend-stocks-yield-more-than-5-but-their-core-businesses-are-shrinking/?.tsrc=rss",
-     "tags": [
-      "capital"
-     ]
+     "title": "Nokia and NVIDIA validate AI-RAN for real-world Physical AI applications with T-Mobile",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nokia-nvidia-validate-ai-ran-100000107.html?.tsrc=rss",
+     "tags": []
     }
    ]
-  },
-  {
-   "symbol": "ITUB",
-   "price": 7.66,
-   "setups": [
-    "breakout_20d",
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "HDB",
-   "price": 28.53,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "JD",
-   "price": 27.35,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "PBR.A",
-   "price": 14.99,
-   "setups": [
-    "oversold_bounce"
-   ],
-   "news": []
   },
   {
    "symbol": "NTSK",
-   "price": 28.5,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "INFY",
-   "price": 13.07,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "CPRT",
-   "price": 33.2,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "IP",
-   "price": 34.29,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "AGNC",
-   "price": 8.36,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "WY",
-   "price": 20.83,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "HIMS",
-   "price": 15.0,
-   "setups": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "PCG",
-   "price": 14.43,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "GFI",
-   "price": 36.4,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "ZTO",
-   "price": 20.4,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "CTVA",
-   "price": 8.26,
-   "setups": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "TME",
-   "price": 10.1,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "TTD",
-   "price": 14.44,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "CSGP",
-   "price": 34.92,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "KSS",
-   "price": 27.77,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "VERA",
-   "price": 34.26,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "BZ",
-   "price": 15.24,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "VFC",
-   "price": 22.25,
+   "price": 28.64,
    "setups": [
     "breakout_20d"
    ],
@@ -6816,25 +6621,209 @@
   },
   {
    "symbol": "RETO",
-   "price": 5.48,
+   "price": 11.85,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "RIOT",
+   "price": 18.83,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "HDB",
+   "price": 28.75,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "HAL",
+   "price": 32.44,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "COMP",
-   "price": 10.95,
+   "symbol": "S",
+   "price": 25.89,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "HLN",
-   "price": 9.46,
+   "symbol": "MP",
+   "price": 37.14,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "TME",
+   "price": 10.26,
    "setups": [
     "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "XP",
+   "price": 17.37,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "SAIL",
+   "price": 23.91,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "ITUB",
+   "price": 7.81,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "CELH",
+   "price": 32.16,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "YMM",
+   "price": 9.19,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "VIAV",
+   "price": 30.44,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "SNAP",
+   "price": 5.35,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "ET",
+   "price": 19.23,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "SHAZ",
+   "price": 21.62,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "HIMS",
+   "price": 15.42,
+   "setups": [
+    "oversold_bounce"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "KVYO",
+   "price": 24.02,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "COGT",
+   "price": 38.1,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "YPF",
+   "price": 33.11,
+   "setups": [
+    "oversold_bounce"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "AMKR",
+   "price": 35.6,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "INIO",
+   "price": 14.14,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "LUNR",
+   "price": 10.96,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "VG",
+   "price": 12.28,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "PTEN",
+   "price": 10.63,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "BROS",
+   "price": 36.94,
+   "setups": [
+    "reclaim_ma20"
    ],
    "news": []
   }
@@ -7617,6 +7606,21 @@
  ],
  "events": [
   {
+   "t": "2026-12-01T13:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Sent the morning brief."
+  },
+  {
+   "t": "2026-12-01T13:00:00+00:00",
+   "bot": "news",
+   "text": "Read 18 headlines and filings for 8 stocks."
+  },
+  {
+   "t": "2026-12-01T13:00:00+00:00",
+   "bot": "scanner",
+   "text": "Scanned the US market: 310 charts matched a setup, 169 fit your $5-$40 price range. Watching the top 30."
+  },
+  {
    "t": "2026-11-30T21:00:00+00:00",
    "bot": "jarvis",
    "text": "Sent the day's recap."
@@ -7800,21 +7804,6 @@
    "t": "2026-11-30T14:55:00+00:00",
    "bot": "jarvis",
    "text": "Passed on APLD: not in play (opening volume is 1.0x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-11-30T14:55:00+00:00",
-   "bot": "entry",
-   "text": "APLD broke out at $14.07 (9:55 AM)."
-  },
-  {
-   "t": "2026-11-30T14:55:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on WULF: not in play (opening volume is 0.8x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-11-30T14:55:00+00:00",
-   "bot": "entry",
-   "text": "WULF broke out at $11.70 (9:55 AM)."
   }
  ],
  "errors": []

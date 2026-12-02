@@ -13159,16 +13159,6 @@
   {
    "t": "2026-12-02T14:50:01+00:00",
    "bot": "entry",
-   "text": "AGEN broke out at $7.51 (9:50 AM)."
-  },
-  {
-   "t": "2026-12-02T14:50:01+00:00",
-   "bot": "jarvis",
-   "text": "Passed on AGEN: not in play (opening volume is 1.1x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-02T14:50:01+00:00",
-   "bot": "entry",
    "text": "NVCR broke out at $11.66 (9:50 AM)."
   },
   {
@@ -13555,6 +13545,16 @@
    "t": "2026-12-02T20:55:00+00:00",
    "bot": "broker",
    "text": "Closed 3 NWL before the bell (+$0.38)."
+  },
+  {
+   "t": "2026-12-02T21:00:00+00:00",
+   "bot": "oracle",
+   "text": "Scored 43 breakout signals for the shadow book."
+  },
+  {
+   "t": "2026-12-02T21:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Sent the day's recap."
   }
  ],
  "trades": [
@@ -14196,9 +14196,12 @@
    "source": "auto: high confidence",
    "confidence": "high",
    "paper": true,
-   "result": null,
+   "result": 0.39,
    "order_id": "48898dfa-4aff-4d68-9362-c12a944af73e",
-   "strategy": "in_play"
+   "strategy": "in_play",
+   "fill": 6.74,
+   "exit_fill": 6.87,
+   "slip_pct": 0.149
   },
   {
    "date": "2026-12-02",
@@ -14213,14 +14216,17 @@
    "source": "auto: medium confidence",
    "confidence": "medium",
    "paper": true,
-   "result": null,
+   "result": -0.46,
    "order_id": "dcdc2199-70fe-4616-a25f-fb01b16540ee",
-   "strategy": "in_play"
+   "strategy": "in_play",
+   "fill": 9.77,
+   "exit_fill": 9.54,
+   "slip_pct": 0.205
   }
  ],
  "done": {
   "daily_goal": "2026-11-09",
-  "recap": "2026-12-01",
+  "recap": "2026-12-02",
   "brief": "2026-12-02",
   "overnight_warning": "2026-11-27"
  },
@@ -14586,7 +14592,7 @@
   "jarvis": {
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-02T20:55:00+00:00"
+   "t": "2026-12-02T21:00:00+00:00"
   },
   "scanner": {
    "status": "working",
@@ -14595,13 +14601,13 @@
   },
   "entry": {
    "status": "idle",
-   "text": "Entry window closed (breakouts after 10:30 New York lose more than they make). Watching open trades.",
-   "t": "2026-12-02T20:50:00+00:00"
+   "text": "Market closed. Back tomorrow.",
+   "t": "2026-12-02T21:00:00+00:00"
   },
   "oracle": {
    "status": "working",
-   "text": "LFTO: target first 0%, stop first 7%, neither 93% (5000 replays). History: 16 fired, 1 won, 7 lost.",
-   "t": "2026-12-02T15:05:00+00:00"
+   "text": "Scored 43 breakout signals for the shadow book.",
+   "t": "2026-12-02T21:00:00+00:00"
   },
   "broker": {
    "status": "working",
@@ -14658,10 +14664,6 @@
   "start": 49.25
  },
  "equity_history": [
-  {
-   "t": "2026-11-16T16:10:00+00:00",
-   "eq": 53.91
-  },
   {
    "t": "2026-11-16T16:15:00+00:00",
    "eq": 53.81
@@ -17857,11 +17859,15 @@
   {
    "t": "2026-12-02T20:55:00+00:00",
    "eq": 48.56
+  },
+  {
+   "t": "2026-12-02T21:00:00+00:00",
+   "eq": 48.57
   }
  ],
  "charts": {
   "date": "2026-12-02",
-  "updated": "2026-12-02T20:55:00+00:00",
+  "updated": "2026-12-02T21:00:00+00:00",
   "symbols": {
    "BKD": {
     "bars": [
@@ -18405,10 +18411,10 @@
       9.53
      ],
      [
-      1796244912,
+      1796244900,
       9.53,
       9.53,
-      9.53,
+      9.49,
       9.53
      ]
     ],
@@ -18984,11 +18990,11 @@
       6.89
      ],
      [
-      1796244914,
+      1796244900,
       6.88,
-      6.88,
-      6.88,
-      6.88
+      6.9,
+      6.86,
+      6.89
      ]
     ],
     "or_high": 6.62,
@@ -19003,6 +19009,14 @@
      }
     ],
     "fills": [
+     {
+      "symbol": "NWL",
+      "side": "sell",
+      "price": 6.87,
+      "qty": 3.0,
+      "t": "2026-12-02T20:55:15.267004Z",
+      "type": "market"
+     },
      {
       "symbol": "NWL",
       "side": "buy",
@@ -19555,11 +19569,11 @@
       667.48
      ],
      [
-      1796244915,
-      667.1,
-      667.1,
-      667.1,
-      667.1
+      1796244900,
+      667.47,
+      667.47,
+      666.3,
+      666.31
      ]
     ],
     "or_high": 667.3,
@@ -20089,9 +20103,9 @@
      ],
      [
       1796244000,
-      740.1,
-      740.27,
-      740.09,
+      740.07,
+      740.28,
+      740.07,
       740.12
      ],
      [
@@ -20109,11 +20123,11 @@
       739.48
      ],
      [
-      1796244915,
-      739.36,
-      739.36,
-      739.36,
-      739.36
+      1796244900,
+      739.48,
+      739.48,
+      738.92,
+      738.95
      ]
     ],
     "or_high": 739.27,
@@ -20663,11 +20677,11 @@
       426.01
      ],
      [
-      1796244913,
-      425.86,
-      425.86,
-      425.86,
-      425.86
+      1796244900,
+      426.01,
+      426.09,
+      424.9,
+      425.07
      ]
     ],
     "or_high": 422.0,
@@ -21217,11 +21231,11 @@
       152.76
      ],
      [
-      1796244916,
-      152.46,
-      152.46,
-      152.46,
-      152.46
+      1796244900,
+      152.31,
+      152.77,
+      151.35,
+      151.44
      ]
     ],
     "or_high": 153.27,
@@ -21771,11 +21785,11 @@
       351.0
      ],
      [
-      1796244916,
-      350.85,
-      350.85,
-      350.85,
-      350.85
+      1796244900,
+      351.05,
+      351.48,
+      350.48,
+      351.08
      ]
     ],
     "or_high": 352.3,
@@ -22325,11 +22339,11 @@
       27.25
      ],
      [
-      1796244913,
-      27.27,
-      27.27,
-      27.27,
-      27.27
+      1796244900,
+      27.25,
+      27.3,
+      27.25,
+      27.3
      ]
     ],
     "or_high": 27.42,
@@ -22856,13 +22870,9 @@
  },
  "telegram_health": {
   "sent_ok": 1,
-  "at": "2026-12-02T20:55:00+00:00"
+  "at": "2026-12-02T21:00:00+00:00"
  },
  "telegram_log": [
-  {
-   "sent_ok": 1,
-   "at": "2026-11-27T14:30:01+00:00"
-  },
   {
    "sent_ok": 1,
    "at": "2026-11-27T15:05:00+00:00"
@@ -22938,6 +22948,10 @@
   {
    "sent_ok": 1,
    "at": "2026-12-02T20:55:00+00:00"
+  },
+  {
+   "sent_ok": 1,
+   "at": "2026-12-02T21:00:00+00:00"
   }
  ],
  "news": {
@@ -29239,7 +29253,9 @@
    "rvol": 1.38,
    "in_play": false,
    "why": "it's up -0.3% on the day, I need 4%; the stop would be only 0.8% away (costs eat stops under 1%); opening volume is 1.4x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": -1.213,
+   "r_new": -1.127
   },
   {
    "date": "2026-12-02",
@@ -29255,7 +29271,9 @@
    "rvol": 0.46,
    "in_play": false,
    "why": "it's up 0.2% on the day, I need 4%; the stop would be only 0.5% away (costs eat stops under 1%); opening volume is 0.5x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": -1.321,
+   "r_new": -0.441
   },
   {
    "date": "2026-12-02",
@@ -29271,7 +29289,9 @@
    "rvol": 14.17,
    "in_play": true,
    "why": "",
-   "took": true
+   "took": true,
+   "r_old": 0.613,
+   "r_new": 0.393
   },
   {
    "date": "2026-12-02",
@@ -29287,7 +29307,9 @@
    "rvol": 1.04,
    "in_play": false,
    "why": "opening volume is 1.0x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 0.225,
+   "r_new": 0.145
   },
   {
    "date": "2026-12-02",
@@ -29303,7 +29325,9 @@
    "rvol": 1.02,
    "in_play": false,
    "why": "opening volume is 1.0x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": -0.137,
+   "r_new": -0.081
   },
   {
    "date": "2026-12-02",
@@ -29319,7 +29343,9 @@
    "rvol": 1.02,
    "in_play": false,
    "why": "opening volume is 1.0x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 0.841,
+   "r_new": 0.459
   },
   {
    "date": "2026-12-02",
@@ -29335,7 +29361,9 @@
    "rvol": 1.1,
    "in_play": false,
    "why": "opening volume is 1.1x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 1.987,
+   "r_new": 0.08
   },
   {
    "date": "2026-12-02",
@@ -29351,7 +29379,9 @@
    "rvol": 2.58,
    "in_play": true,
    "why": "",
-   "took": true
+   "took": true,
+   "r_old": -1.179,
+   "r_new": -1.094
   },
   {
    "date": "2026-12-02",
@@ -29367,7 +29397,9 @@
    "rvol": 1.02,
    "in_play": false,
    "why": "opening volume is 1.0x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 1.98,
+   "r_new": 1.987
   },
   {
    "date": "2026-12-02",
@@ -29383,7 +29415,9 @@
    "rvol": 0.5,
    "in_play": false,
    "why": "opening volume is 0.5x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": -1.016,
+   "r_new": -0.37
   },
   {
    "date": "2026-12-02",
@@ -29399,7 +29433,9 @@
    "rvol": 1.15,
    "in_play": false,
    "why": "opening volume is 1.1x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": -0.99,
+   "r_new": -0.471
   },
   {
    "date": "2026-12-02",
@@ -29415,7 +29451,9 @@
    "rvol": 2.26,
    "in_play": true,
    "why": "",
-   "took": false
+   "took": false,
+   "r_old": -0.286,
+   "r_new": -0.156
   },
   {
    "date": "2026-12-02",
@@ -29431,7 +29469,9 @@
    "rvol": 0.53,
    "in_play": false,
    "why": "opening volume is 0.5x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 0.907,
+   "r_new": 0.546
   },
   {
    "date": "2026-12-02",
@@ -29447,7 +29487,9 @@
    "rvol": 1.34,
    "in_play": false,
    "why": "opening volume is 1.3x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": -1.023,
+   "r_new": -0.245
   },
   {
    "date": "2026-12-02",
@@ -29463,7 +29505,9 @@
    "rvol": 1.14,
    "in_play": false,
    "why": "opening volume is 1.1x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": -0.958,
+   "r_new": -0.974
   },
   {
    "date": "2026-12-02",
@@ -29479,7 +29523,9 @@
    "rvol": 0.41,
    "in_play": false,
    "why": "opening volume is 0.4x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 1.451,
+   "r_new": 1.027
   },
   {
    "date": "2026-12-02",
@@ -29495,7 +29541,9 @@
    "rvol": 0.19,
    "in_play": false,
    "why": "opening volume is 0.2x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 0.127,
+   "r_new": 0.088
   },
   {
    "date": "2026-12-02",
@@ -29511,7 +29559,9 @@
    "rvol": 0.2,
    "in_play": false,
    "why": "opening volume is 0.2x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 0.347,
+   "r_new": 0.247
   },
   {
    "date": "2026-12-02",
@@ -29527,7 +29577,9 @@
    "rvol": 0.94,
    "in_play": false,
    "why": "opening volume is 0.9x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": -1.001,
+   "r_new": -1.001
   },
   {
    "date": "2026-12-02",
@@ -29543,7 +29595,9 @@
    "rvol": 5.87,
    "in_play": true,
    "why": "",
-   "took": false
+   "took": false,
+   "r_old": 0.015,
+   "r_new": 0.009
   },
   {
    "date": "2026-12-02",
@@ -29559,7 +29613,9 @@
    "rvol": 0.72,
    "in_play": false,
    "why": "opening volume is 0.7x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 2.065,
+   "r_new": 0.385
   },
   {
    "date": "2026-12-02",
@@ -29575,7 +29631,9 @@
    "rvol": 0.82,
    "in_play": false,
    "why": "opening volume is 0.8x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 0.553,
+   "r_new": 0.387
   },
   {
    "date": "2026-12-02",
@@ -29591,7 +29649,9 @@
    "rvol": 0.71,
    "in_play": false,
    "why": "opening volume is 0.7x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": -1.037,
+   "r_new": -0.277
   },
   {
    "date": "2026-12-02",
@@ -29607,7 +29667,9 @@
    "rvol": 0.91,
    "in_play": false,
    "why": "opening volume is 0.9x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 0.75,
+   "r_new": 0.404
   },
   {
    "date": "2026-12-02",
@@ -29623,7 +29685,9 @@
    "rvol": 1.35,
    "in_play": false,
    "why": "opening volume is 1.4x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": -1.035,
+   "r_new": -0.322
   },
   {
    "date": "2026-12-02",
@@ -29639,7 +29703,9 @@
    "rvol": 1.31,
    "in_play": false,
    "why": "it's up 3.4% on the day, I need 4%; opening volume is 1.3x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 0.951,
+   "r_new": 0.554
   },
   {
    "date": "2026-12-02",
@@ -29655,7 +29721,9 @@
    "rvol": 1.78,
    "in_play": true,
    "why": "",
-   "took": false
+   "took": false,
+   "r_old": 0.726,
+   "r_new": 0.493
   },
   {
    "date": "2026-12-02",
@@ -29671,7 +29739,9 @@
    "rvol": null,
    "in_play": false,
    "why": "no opening-volume history to compare with",
-   "took": false
+   "took": false,
+   "r_old": -1.941,
+   "r_new": -1.531
   },
   {
    "date": "2026-12-02",
@@ -29687,7 +29757,9 @@
    "rvol": 2.88,
    "in_play": true,
    "why": "",
-   "took": false
+   "took": false,
+   "r_old": -0.083,
+   "r_new": -0.043
   },
   {
    "date": "2026-12-02",
@@ -29703,7 +29775,9 @@
    "rvol": 0.99,
    "in_play": false,
    "why": "opening volume is 1.0x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 0.907,
+   "r_new": 0.497
   },
   {
    "date": "2026-12-02",
@@ -29719,7 +29793,9 @@
    "rvol": 2.05,
    "in_play": false,
    "why": "it's up 3.2% on the day, I need 4%",
-   "took": false
+   "took": false,
+   "r_old": 1.848,
+   "r_new": 1.866
   },
   {
    "date": "2026-12-02",
@@ -29735,7 +29811,9 @@
    "rvol": 0.91,
    "in_play": false,
    "why": "opening volume is 0.9x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 2.016,
+   "r_new": 1.121
   },
   {
    "date": "2026-12-02",
@@ -29751,7 +29829,9 @@
    "rvol": 0.4,
    "in_play": false,
    "why": "it's up 3.1% on the day, I need 4%; opening volume is 0.4x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 1.965,
+   "r_new": 0.558
   },
   {
    "date": "2026-12-02",
@@ -29767,7 +29847,9 @@
    "rvol": 2.86,
    "in_play": true,
    "why": "",
-   "took": false
+   "took": false,
+   "r_old": 1.25,
+   "r_new": 0.781
   },
   {
    "date": "2026-12-02",
@@ -29783,7 +29865,9 @@
    "rvol": 12.02,
    "in_play": true,
    "why": "",
-   "took": false
+   "took": false,
+   "r_old": -0.093,
+   "r_new": -0.049
   },
   {
    "date": "2026-12-02",
@@ -29799,7 +29883,9 @@
    "rvol": 0.43,
    "in_play": false,
    "why": "opening volume is 0.4x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": -0.098,
+   "r_new": -0.074
   },
   {
    "date": "2026-12-02",
@@ -29815,7 +29901,9 @@
    "rvol": 0.38,
    "in_play": false,
    "why": "opening volume is 0.4x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 0.715,
+   "r_new": 0.524
   },
   {
    "date": "2026-12-02",
@@ -29831,7 +29919,9 @@
    "rvol": 0.85,
    "in_play": false,
    "why": "opening volume is 0.8x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": -0.386,
+   "r_new": -0.277
   },
   {
    "date": "2026-12-02",
@@ -29847,7 +29937,9 @@
    "rvol": 0.43,
    "in_play": false,
    "why": "opening volume is 0.4x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": -0.917,
+   "r_new": -0.324
   },
   {
    "date": "2026-12-02",
@@ -29863,7 +29955,9 @@
    "rvol": 0.64,
    "in_play": false,
    "why": "it's up -0.5% on the day, I need 4%; opening volume is 0.6x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 0.981,
+   "r_new": 0.504
   },
   {
    "date": "2026-12-02",
@@ -29879,7 +29973,9 @@
    "rvol": 0.93,
    "in_play": false,
    "why": "it's up 3.2% on the day, I need 4%; opening volume is 0.9x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": -0.343,
+   "r_new": -0.175
   },
   {
    "date": "2026-12-02",
@@ -29895,7 +29991,9 @@
    "rvol": 0.29,
    "in_play": false,
    "why": "it's up 1.1% on the day, I need 4%; the stop would be only 0.7% away (costs eat stops under 1%); opening volume is 0.3x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": -1.34,
+   "r_new": -1.197
   },
   {
    "date": "2026-12-02",
@@ -29911,7 +30009,9 @@
    "rvol": 0.75,
    "in_play": false,
    "why": "opening volume is 0.8x normal, I need 1.5x",
-   "took": false
+   "took": false,
+   "r_old": 0.244,
+   "r_new": 0.139
   }
  ],
  "leftover_tries": {

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-02T12:55:00+00:00",
- "updated_local": "Wed 2 Dec 11:25 PM",
+ "updated_utc": "2026-12-02T13:00:01+00:00",
+ "updated_local": "Wed 2 Dec 11:30 PM",
  "timezone": "Adelaide",
  "tz": "Australia/Adelaide",
  "mode": "PAPER",
@@ -6546,7 +6546,7 @@
   }
  ],
  "market_open": false,
- "next_checkin_utc": "2026-12-02T13:00:00+00:00",
+ "next_checkin_utc": "2026-12-02T13:05:00+00:00",
  "settings": {
   "auto": "ON for high and medium confidence",
   "target": "2R",
@@ -7170,31 +7170,31 @@
    "role": "Your buddy. Messages you, takes your yes.",
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-02T12:55:00+00:00"
+   "t": "2026-12-02T13:00:01+00:00"
   },
   {
    "id": "scanner",
    "name": "Scout",
    "role": "Scans ~6,000 US stocks before the open, then finds the ones in play after it.",
-   "status": "idle",
-   "text": "30 of 889 liquid stocks are up 3% or more right now.",
-   "t": "2026-12-01T15:35:00+00:00"
+   "status": "working",
+   "text": "Scanned the US market: 390 charts matched a setup, 206 fit your $5-$40 price range. Watching the top 30.",
+   "t": "2026-12-02T13:00:01+00:00"
   },
   {
    "id": "news",
    "name": "Herald",
    "role": "Reads headlines and SEC filings for the watchlist.",
-   "status": "idle",
-   "text": "Read 18 headlines and filings for 8 stocks.",
-   "t": "2026-12-01T13:00:00+00:00"
+   "status": "working",
+   "text": "Read 15 headlines and filings for 8 stocks.",
+   "t": "2026-12-02T13:00:01+00:00"
   },
   {
    "id": "entry",
    "name": "Spotter",
    "role": "Watches each chart for a breakout above the opening range.",
    "status": "idle",
-   "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-02T12:55:00+00:00"
+   "text": "Waiting for the opening bell (1:00 AM your time).",
+   "t": "2026-12-02T13:00:01+00:00"
   },
   {
    "id": "oracle",
@@ -7223,155 +7223,156 @@
  ],
  "watchlist": [
   {
-   "symbol": "SMMT",
-   "price": 20.41,
+   "symbol": "JEM",
+   "price": 14.03,
    "setups": [
     "breakout_20d",
     "reclaim_ma20"
    ],
    "news": [
     {
-     "title": "Own Merck Stock? It Rose As Summit Beat Keytruda",
-     "url": "https://www.trefis.com/stock/smmt/articles/629985/own-merck-stock-it-rose-as-summit-beat-keytruda/2026-12-01?.tsrc=rss",
+     "title": "707 Cayman Holdings (Nasdaq: JEM) signs 180-day pilot to explore apparel opportunities in Southeast Asia and South America",
+     "url": "https://finance.yahoo.com/small-business/articles/707-cayman-holdings-nasdaq-jem-085000391.html?.tsrc=rss",
      "tags": []
     }
    ]
   },
   {
-   "symbol": "WULF",
-   "price": 11.91,
+   "symbol": "OMH",
+   "price": 11.22,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "IONQ",
+   "price": 27.89,
    "setups": [
     "reclaim_ma20"
    ],
    "news": [
     {
-     "title": "Terawulf (WULF) Is Making Double-Digit Gains Look Easy",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-making-double-digit-021635697.html?.tsrc=rss",
+     "title": "Rigetti Soars 11%, D-Wave Up 9% as Quantum Stocks Extend Rebound in Tech Rally",
+     "url": "https://www.tikr.com/blog/rigetti-soars-11-d-wave-up-9-as-quantum-stocks-extend-rebound-in-tech-rally?ref=yahoofinance&tlnk=yf-261201-qjvrrp8j&.tsrc=rss",
      "tags": []
     }
    ]
   },
   {
-   "symbol": "NOK",
-   "price": 7.91,
+   "symbol": "CCL",
+   "price": 29.88,
    "setups": [
     "reclaim_ma20"
    ],
    "news": [
     {
-     "title": "Nokia and NVIDIA validate AI-RAN for real-world Physical AI applications with T-Mobile",
-     "url": "https://finance.yahoo.com/technology/ai/articles/nokia-nvidia-validate-ai-ran-100000107.html?.tsrc=rss",
+     "title": "New Holland America Line Shore Excursions Go Beyond Sightseeing With Local-Led Tours and Extended Stays",
+     "url": "https://finance.yahoo.com/media-advertising/articles/holland-america-line-shore-excursions-103200066.html?.tsrc=rss",
      "tags": []
     }
    ]
   },
   {
-   "symbol": "NTSK",
-   "price": 28.64,
+   "symbol": "SMMT",
+   "price": 23.48,
    "setups": [
     "breakout_20d"
    ],
-   "news": []
+   "news": [
+    {
+     "title": "Summit Therapeutics (SMMT) Just Soared 15%. Is it Setting Up for a Pivotal Moment?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/summit-therapeutics-smmt-just-soared-020633559.html?.tsrc=rss",
+     "tags": []
+    }
+   ]
   },
   {
-   "symbol": "RETO",
-   "price": 11.85,
+   "symbol": "NCLH",
+   "price": 19.05,
+   "setups": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "news": [
+    {
+     "title": "Norwegian Cruise Stock Outlook Gets A Lift From Premium Demand And Operational Improvements",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/norwegian-cruise-stock-outlook-gets-001607950.html?.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "symbol": "APLD",
+   "price": 15.29,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": [
+    {
+     "title": "Stock Market Today, Dec. 1: IREN Rallies as Investors Return to AI Infrastructure Names",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-iren-rallies-as-investors-return-to-ai-infrastructure-names/?.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "symbol": "CMG",
+   "price": 38.34,
    "setups": [
     "breakout_20d"
    ],
-   "news": []
+   "news": [
+    {
+     "title": "Chipotle (CMG) Stock May Be Fully Priced After AI Rollout News",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/chipotle-cmg-stock-may-fully-042815149.html?.tsrc=rss",
+     "tags": []
+    }
+   ]
   },
   {
    "symbol": "RIOT",
-   "price": 18.83,
+   "price": 19.89,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "HDB",
-   "price": 28.75,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "HAL",
-   "price": 32.44,
+   "symbol": "CIFR",
+   "price": 6.87,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "S",
-   "price": 25.89,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "MP",
-   "price": 37.14,
+   "symbol": "RIG",
+   "price": 5.21,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "TME",
-   "price": 10.26,
+   "symbol": "CHYM",
+   "price": 34.33,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "XP",
-   "price": 17.37,
+   "symbol": "PINS",
+   "price": 21.29,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "SAIL",
-   "price": 23.91,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "ITUB",
-   "price": 7.81,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "CELH",
-   "price": 32.16,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "YMM",
-   "price": 9.19,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "VIAV",
-   "price": 30.44,
+   "symbol": "ASX",
+   "price": 35.33,
    "setups": [
     "reclaim_ma20"
    ],
@@ -7379,103 +7380,128 @@
   },
   {
    "symbol": "SNAP",
-   "price": 5.35,
+   "price": 5.94,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "MP",
+   "price": 39.23,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "RIVN",
+   "price": 12.46,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "ET",
-   "price": 19.23,
+   "symbol": "S",
+   "price": 25.97,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "FPS",
+   "price": 23.16,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "SHAZ",
-   "price": 21.62,
+   "symbol": "CCC",
+   "price": 7.71,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "HIMS",
-   "price": 15.42,
+   "symbol": "GEN",
+   "price": 30.45,
    "setups": [
-    "oversold_bounce"
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "HST",
+   "price": 25.48,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "RGTI",
+   "price": 9.92,
+   "setups": [
+    "reclaim_ma20"
    ],
    "news": []
   },
   {
    "symbol": "KVYO",
-   "price": 24.02,
+   "price": 24.55,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "COGT",
-   "price": 38.1,
+   "symbol": "COMP",
+   "price": 11.12,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "YPF",
-   "price": 33.11,
+   "symbol": "OKLO",
+   "price": 23.06,
    "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "CTVA",
+   "price": 8.26,
+   "setups": [
+    "oversold",
     "oversold_bounce"
    ],
    "news": []
   },
   {
-   "symbol": "AMKR",
-   "price": 35.6,
+   "symbol": "CLF",
+   "price": 12.53,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "INIO",
-   "price": 14.14,
+   "symbol": "UMC",
+   "price": 14.62,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "LUNR",
-   "price": 10.96,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "VG",
-   "price": 12.28,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "PTEN",
-   "price": 10.63,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "BROS",
-   "price": 36.94,
+   "symbol": "PR",
+   "price": 22.32,
    "setups": [
     "reclaim_ma20"
    ],
@@ -8320,6 +8346,21 @@
  ],
  "events": [
   {
+   "t": "2026-12-02T13:00:01+00:00",
+   "bot": "jarvis",
+   "text": "Sent the morning brief."
+  },
+  {
+   "t": "2026-12-02T13:00:01+00:00",
+   "bot": "news",
+   "text": "Read 15 headlines and filings for 8 stocks."
+  },
+  {
+   "t": "2026-12-02T13:00:01+00:00",
+   "bot": "scanner",
+   "text": "Scanned the US market: 390 charts matched a setup, 206 fit your $5-$40 price range. Watching the top 30."
+  },
+  {
    "t": "2026-12-02T08:30:00+00:00",
    "bot": "risk",
    "text": "Limits resized to your $48.64 account: $1.46 a trade, $4.86 a day, orders up to $43.78."
@@ -8503,21 +8544,6 @@
    "t": "2026-12-01T14:55:01+00:00",
    "bot": "entry",
    "text": "FCEL broke out at $9.30 (9:55 AM)."
-  },
-  {
-   "t": "2026-12-01T14:55:01+00:00",
-   "bot": "broker",
-   "text": "Bought 1 AGLT (auto: medium confidence)."
-  },
-  {
-   "t": "2026-12-01T14:55:01+00:00",
-   "bot": "oracle",
-   "text": "Couldn't replay AGLT: timemachine.py: only 15 full session(s) of AGLT before 2026-12-01 in the data; the time machine needs at least 20"
-  },
-  {
-   "t": "2026-12-01T14:55:01+00:00",
-   "bot": "entry",
-   "text": "AGLT broke out at $9.25 (9:55 AM)."
   }
  ],
  "errors": []

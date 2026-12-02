@@ -13093,21 +13093,6 @@
  "events": [
   {
    "t": "2026-12-01T14:50:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on FRVO: not in play (opening volume is 0.8x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-01T14:50:00+00:00",
-   "bot": "entry",
-   "text": "CLSK broke out at $5.59 (9:50 AM)."
-  },
-  {
-   "t": "2026-12-01T14:50:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on CLSK: not in play (opening volume is 1.2x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-01T14:50:00+00:00",
    "bot": "entry",
    "text": "APLD broke out at $15.17 (9:50 AM)."
   },
@@ -13490,6 +13475,21 @@
    "t": "2026-12-02T08:30:00+00:00",
    "bot": "risk",
    "text": "Limits resized to your $48.64 account: $1.46 a trade, $4.86 a day, orders up to $43.78."
+  },
+  {
+   "t": "2026-12-02T13:00:01+00:00",
+   "bot": "scanner",
+   "text": "Scanned the US market: 390 charts matched a setup, 206 fit your $5-$40 price range. Watching the top 30."
+  },
+  {
+   "t": "2026-12-02T13:00:01+00:00",
+   "bot": "news",
+   "text": "Read 15 headlines and filings for 8 stocks."
+  },
+  {
+   "t": "2026-12-02T13:00:01+00:00",
+   "bot": "jarvis",
+   "text": "Sent the morning brief."
   }
  ],
  "trades": [
@@ -14122,329 +14122,331 @@
  "done": {
   "daily_goal": "2026-11-09",
   "recap": "2026-12-01",
-  "brief": "2026-12-01",
+  "brief": "2026-12-02",
   "overnight_warning": "2026-11-27"
  },
  "candidates": [
   {
-   "symbol": "SMMT",
+   "symbol": "JEM",
    "setups": [
     "breakout_20d",
     "reclaim_ma20"
    ],
-   "price": 20.41,
-   "close_date": "2026-11-30",
-   "rsi": 69.3,
-   "volume": 62980250
+   "price": 14.03,
+   "close_date": "2026-12-01",
+   "rsi": 86.7,
+   "volume": 102619862
   },
   {
-   "symbol": "WULF",
+   "symbol": "OMH",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 11.91,
-   "close_date": "2026-11-30",
-   "rsi": 50.7,
-   "volume": 49961534
+   "price": 11.22,
+   "close_date": "2026-12-01",
+   "rsi": 59.5,
+   "volume": 94776709
   },
   {
-   "symbol": "NOK",
+   "symbol": "IONQ",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 7.91,
-   "close_date": "2026-11-30",
-   "rsi": 47.7,
-   "volume": 62079734
+   "price": 27.89,
+   "close_date": "2026-12-01",
+   "rsi": 49.3,
+   "volume": 23460744
   },
   {
-   "symbol": "NTSK",
+   "symbol": "CCL",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 29.88,
+   "close_date": "2026-12-01",
+   "rsi": 58.4,
+   "volume": 21550718
+  },
+  {
+   "symbol": "SMMT",
    "setups": [
     "breakout_20d"
    ],
-   "price": 28.64,
-   "close_date": "2026-11-30",
-   "rsi": 70.0,
-   "volume": 13607026
+   "price": 23.48,
+   "close_date": "2026-12-01",
+   "rsi": 73.9,
+   "volume": 25299163
   },
   {
-   "symbol": "RETO",
+   "symbol": "NCLH",
+   "setups": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "price": 19.05,
+   "close_date": "2026-12-01",
+   "rsi": 63.4,
+   "volume": 29261994
+  },
+  {
+   "symbol": "APLD",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 15.29,
+   "close_date": "2026-12-01",
+   "rsi": 48.0,
+   "volume": 35824933
+  },
+  {
+   "symbol": "CMG",
    "setups": [
     "breakout_20d"
    ],
-   "price": 11.85,
-   "close_date": "2026-11-30",
-   "rsi": 70.7,
-   "volume": 30820106
+   "price": 38.34,
+   "close_date": "2026-12-01",
+   "rsi": 68.0,
+   "volume": 14200310
   },
   {
    "symbol": "RIOT",
    "setups": [
     "breakout_20d"
    ],
-   "price": 18.83,
-   "close_date": "2026-11-30",
-   "rsi": 59.9,
-   "volume": 19139222
+   "price": 19.89,
+   "close_date": "2026-12-01",
+   "rsi": 63.6,
+   "volume": 23700990
   },
   {
-   "symbol": "HDB",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 28.75,
-   "close_date": "2026-11-30",
-   "rsi": 81.3,
-   "volume": 12456004
-  },
-  {
-   "symbol": "HAL",
+   "symbol": "CIFR",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 32.44,
-   "close_date": "2026-11-30",
-   "rsi": 49.3,
-   "volume": 10563093
+   "price": 6.87,
+   "close_date": "2026-12-01",
+   "rsi": 46.7,
+   "volume": 65656671
+  },
+  {
+   "symbol": "RIG",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 5.21,
+   "close_date": "2026-12-01",
+   "rsi": 47.5,
+   "volume": 84999302
+  },
+  {
+   "symbol": "CHYM",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 34.33,
+   "close_date": "2026-12-01",
+   "rsi": 64.2,
+   "volume": 12606444
+  },
+  {
+   "symbol": "PINS",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 21.29,
+   "close_date": "2026-12-01",
+   "rsi": 60.8,
+   "volume": 19980235
+  },
+  {
+   "symbol": "ASX",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 35.33,
+   "close_date": "2026-12-01",
+   "rsi": 51.3,
+   "volume": 10313638
+  },
+  {
+   "symbol": "SNAP",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 5.94,
+   "close_date": "2026-12-01",
+   "rsi": 59.2,
+   "volume": 54453454
+  },
+  {
+   "symbol": "MP",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 39.23,
+   "close_date": "2026-12-01",
+   "rsi": 54.1,
+   "volume": 8106289
+  },
+  {
+   "symbol": "RIVN",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 12.46,
+   "close_date": "2026-12-01",
+   "rsi": 50.7,
+   "volume": 25253905
   },
   {
    "symbol": "S",
    "setups": [
     "breakout_20d"
    ],
-   "price": 25.89,
-   "close_date": "2026-11-30",
-   "rsi": 60.7,
-   "volume": 11646592
+   "price": 25.97,
+   "close_date": "2026-12-01",
+   "rsi": 61.2,
+   "volume": 11441946
   },
   {
-   "symbol": "MP",
+   "symbol": "FPS",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 37.14,
-   "close_date": "2026-11-30",
-   "rsi": 48.1,
-   "volume": 7097835
+   "price": 23.16,
+   "close_date": "2026-12-01",
+   "rsi": 50.1,
+   "volume": 10992908
   },
   {
-   "symbol": "TME",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 10.26,
-   "close_date": "2026-11-30",
-   "rsi": 70.2,
-   "volume": 24519372
-  },
-  {
-   "symbol": "XP",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 17.37,
-   "close_date": "2026-11-30",
-   "rsi": 52.6,
-   "volume": 14174295
-  },
-  {
-   "symbol": "SAIL",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 23.91,
-   "close_date": "2026-11-30",
-   "rsi": 65.7,
-   "volume": 10041632
-  },
-  {
-   "symbol": "ITUB",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 7.81,
-   "close_date": "2026-11-30",
-   "rsi": 55.7,
-   "volume": 30059034
-  },
-  {
-   "symbol": "CELH",
+   "symbol": "CCC",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 32.16,
-   "close_date": "2026-11-30",
-   "rsi": 58.0,
-   "volume": 7136810
+   "price": 7.71,
+   "close_date": "2026-12-01",
+   "rsi": 58.3,
+   "volume": 32722548
   },
   {
-   "symbol": "YMM",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 9.19,
-   "close_date": "2026-11-30",
-   "rsi": 60.7,
-   "volume": 22602659
-  },
-  {
-   "symbol": "VIAV",
+   "symbol": "GEN",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 30.44,
-   "close_date": "2026-11-30",
-   "rsi": 49.3,
-   "volume": 6206219
+   "price": 30.45,
+   "close_date": "2026-12-01",
+   "rsi": 59.4,
+   "volume": 7542586
   },
   {
-   "symbol": "SNAP",
+   "symbol": "HST",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 5.35,
-   "close_date": "2026-11-30",
-   "rsi": 50.4,
-   "volume": 35072463
+   "price": 25.48,
+   "close_date": "2026-12-01",
+   "rsi": 57.1,
+   "volume": 8454672
   },
   {
-   "symbol": "ET",
+   "symbol": "RGTI",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 19.23,
-   "close_date": "2026-11-30",
-   "rsi": 46.8,
-   "volume": 9506256
-  },
-  {
-   "symbol": "SHAZ",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 21.62,
-   "close_date": "2026-11-30",
-   "rsi": 46.3,
-   "volume": 8124922
-  },
-  {
-   "symbol": "HIMS",
-   "setups": [
-    "oversold_bounce"
-   ],
-   "price": 15.42,
-   "close_date": "2026-11-30",
-   "rsi": 30.1,
-   "volume": 11351556
+   "price": 9.92,
+   "close_date": "2026-12-01",
+   "rsi": 49.6,
+   "volume": 21315345
   },
   {
    "symbol": "KVYO",
    "setups": [
     "breakout_20d"
    ],
-   "price": 24.02,
-   "close_date": "2026-11-30",
-   "rsi": 68.2,
-   "volume": 7253721
+   "price": 24.55,
+   "close_date": "2026-12-01",
+   "rsi": 70.8,
+   "volume": 8155200
   },
   {
-   "symbol": "COGT",
+   "symbol": "COMP",
    "setups": [
     "breakout_20d"
    ],
-   "price": 38.1,
-   "close_date": "2026-11-30",
-   "rsi": 69.8,
-   "volume": 4488926
+   "price": 11.12,
+   "close_date": "2026-12-01",
+   "rsi": 60.6,
+   "volume": 17453028
   },
   {
-   "symbol": "YPF",
+   "symbol": "OKLO",
    "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 23.06,
+   "close_date": "2026-12-01",
+   "rsi": 47.4,
+   "volume": 8361988
+  },
+  {
+   "symbol": "CTVA",
+   "setups": [
+    "oversold",
     "oversold_bounce"
    ],
-   "price": 33.11,
-   "close_date": "2026-11-30",
-   "rsi": 30.2,
-   "volume": 4531311
+   "price": 8.26,
+   "close_date": "2026-12-01",
+   "rsi": 27.8,
+   "volume": 22486982
   },
   {
-   "symbol": "AMKR",
+   "symbol": "CLF",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 35.6,
-   "close_date": "2026-11-30",
-   "rsi": 48.1,
-   "volume": 4090836
+   "price": 12.53,
+   "close_date": "2026-12-01",
+   "rsi": 53.0,
+   "volume": 13921613
   },
   {
-   "symbol": "INIO",
+   "symbol": "UMC",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 14.14,
-   "close_date": "2026-11-30",
-   "rsi": 48.0,
-   "volume": 9716439
+   "price": 14.62,
+   "close_date": "2026-12-01",
+   "rsi": 45.3,
+   "volume": 11867088
   },
   {
-   "symbol": "LUNR",
+   "symbol": "PR",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 10.96,
-   "close_date": "2026-11-30",
-   "rsi": 50.6,
-   "volume": 12342266
-  },
-  {
-   "symbol": "VG",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 12.28,
-   "close_date": "2026-11-30",
-   "rsi": 46.9,
-   "volume": 10763631
-  },
-  {
-   "symbol": "PTEN",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 10.63,
-   "close_date": "2026-11-30",
-   "rsi": 50.8,
-   "volume": 12371764
-  },
-  {
-   "symbol": "BROS",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 36.94,
-   "close_date": "2026-11-30",
-   "rsi": 49.3,
-   "volume": 3340704
+   "price": 22.32,
+   "close_date": "2026-12-01",
+   "rsi": 49.7,
+   "volume": 7717913
   }
  ],
- "candidates_day": "2026-12-01",
+ "candidates_day": "2026-12-02",
  "seen": {},
  "bots": {
   "jarvis": {
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-02T12:55:00+00:00"
+   "t": "2026-12-02T13:00:01+00:00"
   },
   "scanner": {
    "status": "working",
-   "text": "30 of 889 liquid stocks are up 3% or more right now.",
-   "t": "2026-12-01T15:35:00+00:00"
+   "text": "Scanned the US market: 390 charts matched a setup, 206 fit your $5-$40 price range. Watching the top 30.",
+   "t": "2026-12-02T13:00:01+00:00"
   },
   "entry": {
    "status": "idle",
-   "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-02T12:55:00+00:00"
+   "text": "Waiting for the opening bell (1:00 AM your time).",
+   "t": "2026-12-02T13:00:01+00:00"
   },
   "oracle": {
    "status": "working",
@@ -14458,8 +14460,8 @@
   },
   "news": {
    "status": "working",
-   "text": "Read 18 headlines and filings for 8 stocks.",
-   "t": "2026-12-01T13:00:00+00:00"
+   "text": "Read 15 headlines and filings for 8 stocks.",
+   "t": "2026-12-02T13:00:01+00:00"
   },
   "risk": {
    "status": "working",
@@ -22738,13 +22740,9 @@
  },
  "telegram_health": {
   "sent_ok": 1,
-  "at": "2026-12-01T21:00:00+00:00"
+  "at": "2026-12-02T13:00:01+00:00"
  },
  "telegram_log": [
-  {
-   "sent_ok": 1,
-   "at": "2026-11-25T13:00:00+00:00"
-  },
   {
    "sent_ok": 2,
    "at": "2026-11-25T15:00:00+00:00"
@@ -22820,70 +22818,119 @@
   {
    "sent_ok": 1,
    "at": "2026-12-01T21:00:00+00:00"
+  },
+  {
+   "sent_ok": 1,
+   "at": "2026-12-02T13:00:01+00:00"
   }
  ],
  "news": {
-  "HAL": {
-   "headlines": []
-  },
-  "HDB": {
-   "headlines": []
-  },
-  "NOK": {
+  "APLD": {
    "headlines": [
     {
-     "title": "Nokia and NVIDIA validate AI-RAN for real-world Physical AI applications with T-Mobile",
-     "url": "https://finance.yahoo.com/technology/ai/articles/nokia-nvidia-validate-ai-ran-100000107.html?.tsrc=rss",
+     "title": "Stock Market Today, Dec. 1: IREN Rallies as Investors Return to AI Infrastructure Names",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-iren-rallies-as-investors-return-to-ai-infrastructure-names/?.tsrc=rss",
      "tags": []
     },
     {
-     "title": "Serve Robotics, NVIDIA, T-Mobile, and Nokia Demonstrate Real-Time Conversational AI in 5G AI-RAN Field Trial",
-     "url": "https://finance.yahoo.com/technology/ai/articles/serve-robotics-nvidia-t-mobile-100000391.html?.tsrc=rss",
+     "title": "Applied Digital Soars 10% as Lake Street Calls Its ChronoScale Spin-Off a \u201cRapidly Scaling Neocloud\u201d",
+     "url": "https://www.tikr.com/blog/applied-digital-soars-10-as-lake-street-calls-its-chronoscale-spin-off-a-rapidly-scaling-neocloud?ref=yahoofinance&tlnk=yf-261201-q2vwhvw4&.tsrc=rss",
      "tags": []
     },
     {
-     "title": "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
-     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-accelerates-us-leadership-infrastructure-100000178.html?.tsrc=rss",
+     "title": "Why Applied Digital Stock Skyrocketed Today",
+     "url": "https://www.fool.com/investing/2026/12/01/why-applied-digital-stock-skyrocketed-today/?.tsrc=rss",
      "tags": []
     }
    ]
   },
-  "NTSK": {
-   "headlines": []
+  "CCL": {
+   "headlines": [
+    {
+     "title": "New Holland America Line Shore Excursions Go Beyond Sightseeing With Local-Led Tours and Extended Stays",
+     "url": "https://finance.yahoo.com/media-advertising/articles/holland-america-line-shore-excursions-103200066.html?.tsrc=rss",
+     "tags": []
+    },
+    {
+     "title": "Learn Why The Bull Case For Carnival (CCL) Could Change Following Earnings Outlook Raise",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-carnival-231456047.html?.tsrc=rss",
+     "tags": [
+      "earnings",
+      "analyst"
+     ]
+    },
+    {
+     "title": "Buy Carnival Stock For Its $3 Billion Cash Flow?",
+     "url": "https://www.trefis.com/stock/ccl/articles/630131/buy-carnival-stock-for-its-3-billion-cash-flow/2026-12-01?.tsrc=rss",
+     "tags": []
+    }
+   ]
   },
-  "RETO": {
-   "headlines": []
+  "CMG": {
+   "headlines": [
+    {
+     "title": "Chipotle (CMG) Stock May Be Fully Priced After AI Rollout News",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/chipotle-cmg-stock-may-fully-042815149.html?.tsrc=rss",
+     "tags": []
+    },
+    {
+     "title": "What Is Behind Chipotle Mexican Grill (CMG) Stock's Latest Move?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/behind-chipotle-mexican-grill-cmg-031119468.html?.tsrc=rss",
+     "tags": [
+      "capital",
+      "macro"
+     ]
+    }
+   ]
   },
-  "RIOT": {
+  "IONQ": {
+   "headlines": [
+    {
+     "title": "Rigetti Soars 11%, D-Wave Up 9% as Quantum Stocks Extend Rebound in Tech Rally",
+     "url": "https://www.tikr.com/blog/rigetti-soars-11-d-wave-up-9-as-quantum-stocks-extend-rebound-in-tech-rally?ref=yahoofinance&tlnk=yf-261201-qjvrrp8j&.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  "JEM": {
+   "headlines": [
+    {
+     "title": "707 Cayman Holdings (Nasdaq: JEM) signs 180-day pilot to explore apparel opportunities in Southeast Asia and South America",
+     "url": "https://finance.yahoo.com/small-business/articles/707-cayman-holdings-nasdaq-jem-085000391.html?.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  "NCLH": {
+   "headlines": [
+    {
+     "title": "Norwegian Cruise Stock Outlook Gets A Lift From Premium Demand And Operational Improvements",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/norwegian-cruise-stock-outlook-gets-001607950.html?.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  "OMH": {
    "headlines": []
   },
   "SMMT": {
    "headlines": [
     {
-     "title": "Own Merck Stock? It Rose As Summit Beat Keytruda",
-     "url": "https://www.trefis.com/stock/smmt/articles/629985/own-merck-stock-it-rose-as-summit-beat-keytruda/2026-12-01?.tsrc=rss",
+     "title": "Summit Therapeutics (SMMT) Just Soared 15%. Is it Setting Up for a Pivotal Moment?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/summit-therapeutics-smmt-just-soared-020633559.html?.tsrc=rss",
      "tags": []
     },
     {
-     "title": "Summit Therapeutics Eyes Regulatory Talks After Lung Cancer Drug Beats Keytruda in Trial Endpoint",
-     "url": "https://www.marketbeat.com/instant-alerts/event-summit-therapeutics-eyes-regulatory-talks-after-lung-cancer-drug-beats-keytruda-in-trial-endpoint-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "title": "Summit Therapeutics Stock Skyrockets After Its Lung Cancer Drug Outperforms Keytruda",
+     "url": "https://www.fool.com/investing/2026/12/01/summit-therapeutics-stock-skyrockets-after-its-lung-cancer-drug-outperforms-keytruda/?.tsrc=rss",
+     "tags": []
+    },
+    {
+     "title": "Hancock Whitney And 2 High Growth Stocks To Watch",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/hancock-whitney-2-high-growth-221039285.html?.tsrc=rss",
      "tags": [
       "earnings"
      ]
-    },
-    {
-     "title": "Company News for Dec 1, 2026",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-1-2026-080400529.html?.tsrc=rss",
-     "tags": []
-    }
-   ]
-  },
-  "WULF": {
-   "headlines": [
-    {
-     "title": "Terawulf (WULF) Is Making Double-Digit Gains Look Easy",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-making-double-digit-021635697.html?.tsrc=rss",
-     "tags": []
     }
    ]
   }

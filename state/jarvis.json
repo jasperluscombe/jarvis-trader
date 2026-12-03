@@ -13158,11 +13158,6 @@
  "events": [
   {
    "t": "2026-12-02T14:50:01+00:00",
-   "bot": "entry",
-   "text": "NVCR broke out at $11.66 (9:50 AM)."
-  },
-  {
-   "t": "2026-12-02T14:50:01+00:00",
    "bot": "oracle",
    "text": "NVCR: target first 0%, stop first 8%, neither 92% (5000 replays). History: 31 fired, 1 won, 9 lost."
   },
@@ -13555,6 +13550,11 @@
    "t": "2026-12-02T21:00:00+00:00",
    "bot": "jarvis",
    "text": "Sent the day's recap."
+  },
+  {
+   "t": "2026-12-03T08:30:00+00:00",
+   "bot": "risk",
+   "text": "Limits resized to your $48.55 account: $1.46 a trade, $4.86 a day, orders up to $43.70."
   }
  ],
  "trades": [
@@ -14541,7 +14541,7 @@
   "jarvis": {
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-03T08:00:00+00:00"
+   "t": "2026-12-03T08:30:00+00:00"
   },
   "scanner": {
    "status": "working",
@@ -14551,7 +14551,7 @@
   "entry": {
    "status": "idle",
    "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-03T08:00:00+00:00"
+   "t": "2026-12-03T08:30:00+00:00"
   },
   "oracle": {
    "status": "working",
@@ -14570,8 +14570,8 @@
   },
   "risk": {
    "status": "working",
-   "text": "Skipped LFTO: one share risks $1.95 (entry 26.41 minus stop 24.46), more than your $1.46 max loss per trade. No order. Skip this trade, or plan a closer stop with trader-exit.",
-   "t": "2026-12-02T15:05:00+00:00"
+   "text": "Limits resized to your $48.55 account: $1.46 a trade, $4.86 a day, orders up to $43.70.",
+   "t": "2026-12-03T08:30:00+00:00"
   }
  },
  "seen_day": "2026-12-03",
@@ -14613,10 +14613,6 @@
   "start": 49.25
  },
  "equity_history": [
-  {
-   "t": "2026-11-16T16:20:00+00:00",
-   "eq": 53.64
-  },
   {
    "t": "2026-11-16T16:25:00+00:00",
    "eq": 53.45
@@ -17812,6 +17808,10 @@
   {
    "t": "2026-12-03T03:00:00+00:00",
    "eq": 48.57
+  },
+  {
+   "t": "2026-12-03T08:30:00+00:00",
+   "eq": 48.55
   }
  ],
  "charts": {

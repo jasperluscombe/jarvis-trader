@@ -13233,11 +13233,6 @@
  "events": [
   {
    "t": "2026-12-03T14:55:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on FSLY: not in play (opening volume is 1.4x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-03T14:55:00+00:00",
    "bot": "entry",
    "text": "BBNX broke out at $16.19 (9:50 AM)."
   },
@@ -13630,6 +13625,11 @@
    "t": "2026-12-03T21:00:01+00:00",
    "bot": "jarvis",
    "text": "Sent the day's recap."
+  },
+  {
+   "t": "2026-12-04T09:30:00+00:00",
+   "bot": "risk",
+   "text": "Limits resized to your $48.71 account: $1.46 a trade, $4.87 a day, orders up to $43.84."
   }
  ],
  "trades": [
@@ -14674,7 +14674,7 @@
   "jarvis": {
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-04T09:00:01+00:00"
+   "t": "2026-12-04T09:30:00+00:00"
   },
   "scanner": {
    "status": "working",
@@ -14684,7 +14684,7 @@
   "entry": {
    "status": "idle",
    "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-04T09:00:01+00:00"
+   "t": "2026-12-04T09:30:00+00:00"
   },
   "oracle": {
    "status": "working",
@@ -14703,8 +14703,8 @@
   },
   "risk": {
    "status": "working",
-   "text": "Skipped S: one share of S costs $27.48, more than your cash limit (cash $6.96 in trader/portfolio.json minus the $4.86 buffer = $2.10 / 27.48). No order.",
-   "t": "2026-12-03T15:30:00+00:00"
+   "text": "Limits resized to your $48.71 account: $1.46 a trade, $4.87 a day, orders up to $43.84.",
+   "t": "2026-12-04T09:30:00+00:00"
   }
  },
  "seen_day": "2026-12-04",
@@ -14746,10 +14746,6 @@
   "start": 49.25
  },
  "equity_history": [
-  {
-   "t": "2026-11-17T16:45:00+00:00",
-   "eq": 53.0
-  },
   {
    "t": "2026-11-17T16:50:00+00:00",
    "eq": 53.21
@@ -17945,6 +17941,10 @@
   {
    "t": "2026-12-04T03:30:00+00:00",
    "eq": 48.73
+  },
+  {
+   "t": "2026-12-04T09:30:00+00:00",
+   "eq": 48.71
   }
  ],
  "charts": {

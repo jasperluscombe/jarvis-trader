@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-07T12:55:00+00:00",
- "updated_local": "Mon 7 Dec 11:25 PM",
+ "updated_utc": "2026-12-07T13:00:00+00:00",
+ "updated_local": "Mon 7 Dec 11:30 PM",
  "timezone": "Adelaide",
  "tz": "Australia/Adelaide",
  "mode": "PAPER",
@@ -6570,7 +6570,7 @@
   }
  ],
  "market_open": false,
- "next_checkin_utc": "2026-12-07T13:00:00+00:00",
+ "next_checkin_utc": "2026-12-07T13:05:00+00:00",
  "settings": {
   "auto": "ON for high and medium confidence",
   "target": "2R",
@@ -7206,31 +7206,31 @@
    "role": "Your buddy. Messages you, takes your yes.",
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-07T12:55:00+00:00"
+   "t": "2026-12-07T13:00:00+00:00"
   },
   {
    "id": "scanner",
    "name": "Scout",
    "role": "Scans ~6,000 US stocks before the open, then finds the ones in play after it.",
-   "status": "idle",
-   "text": "30 of 823 liquid stocks are up 3% or more right now.",
-   "t": "2026-12-04T15:35:00+00:00"
+   "status": "working",
+   "text": "Scanned the US market: 342 charts matched a setup, 180 fit your $5-$40 price range. Watching the top 30.",
+   "t": "2026-12-07T13:00:00+00:00"
   },
   {
    "id": "news",
    "name": "Herald",
    "role": "Reads headlines and SEC filings for the watchlist.",
-   "status": "idle",
-   "text": "Read 28 headlines and filings for 8 stocks.",
-   "t": "2026-12-04T13:00:00+00:00"
+   "status": "working",
+   "text": "Read 7 headlines and filings for 8 stocks.",
+   "t": "2026-12-07T13:00:00+00:00"
   },
   {
    "id": "entry",
    "name": "Spotter",
    "role": "Watches each chart for a breakout above the opening range.",
    "status": "idle",
-   "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-07T12:55:00+00:00"
+   "text": "Waiting for the opening bell (1:00 AM your time).",
+   "t": "2026-12-07T13:00:00+00:00"
   },
   {
    "id": "oracle",
@@ -7259,132 +7259,104 @@
  ],
  "watchlist": [
   {
-   "symbol": "NTSK",
-   "price": 37.03,
+   "symbol": "S",
+   "price": 31.89,
    "setups": [
     "breakout_20d"
    ],
    "news": [
     {
-     "title": "Netskope Stocks Surge 28.09% After 27% Revenue Growth and Raised Outlook",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/netskope-stocks-surge-28-09-121016843.html?.tsrc=rss",
-     "tags": [
-      "people"
-     ]
+     "title": "SentinelOne (S) Brings Prompt Security Guardrails To Enterprise AI Across AWS",
+     "url": "https://finance.yahoo.com/technology/ai/articles/sentinelone-brings-prompt-security-guardrails-080914439.html?.tsrc=rss",
+     "tags": []
     }
    ]
   },
   {
-   "symbol": "SMCI",
-   "price": 25.93,
+   "symbol": "PFE",
+   "price": 28.86,
    "setups": [
     "reclaim_ma20"
    ],
    "news": [
     {
-     "title": "Super Micro Computer Has Fallen 11% in 2026: This Pro Analyst Expects 120% Gains Within a Year",
-     "url": "https://247wallst.com/investing/2026/12/04/super-micro-computer-has-fallen-11-in-2026-this-pro-analyst-expects-120-gains-within-a-year/?.tsrc=rss",
-     "tags": [
-      "earnings"
-     ]
+     "title": "SN BioScience Showcases Proprietary Obesity Delivery Platforms at Pfizer APAC Innovation Summit",
+     "url": "https://finance.yahoo.com/healthcare/articles/sn-bioscience-showcases-proprietary-obesity-075700984.html?.tsrc=rss",
+     "tags": []
     }
    ]
   },
   {
-   "symbol": "S",
-   "price": 26.58,
+   "symbol": "F",
+   "price": 11.98,
    "setups": [
-    "breakout_20d"
+    "reclaim_ma20"
    ],
    "news": [
     {
-     "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
-     "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
-     "tags": [
-      "macro"
-     ]
+     "title": "Ford commits to invest US$1bn in Thailand",
+     "url": "https://www.just-auto.com/news/ford-commits-to-invest-us1bn-in-thailand/?.tsrc=rss",
+     "tags": []
     }
    ]
   },
   {
-   "symbol": "HL",
-   "price": 12.89,
+   "symbol": "CDE",
+   "price": 13.38,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "CIFR",
-   "price": 7.39,
+   "symbol": "CMG",
+   "price": 38.65,
    "setups": [
     "breakout_20d"
+   ],
+   "news": [
+    {
+     "title": "Live Blog: Retail, restaurant, tech, and stock market news (Dec. 6)",
+     "url": "https://www.thestreet.com/retail/live-business-news-dec-6-retail-restaurant-tech-and-stock-market-updates?.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "symbol": "PCG",
+   "price": 14.57,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "RIVN",
+   "price": 12.31,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "HPQ",
+   "price": 31.5,
+   "setups": [
+    "bull_flag"
    ],
    "news": []
   },
   {
    "symbol": "SMMT",
-   "price": 28.32,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": [
-    {
-     "title": "Could Summit Therapeutics Become a $40 Billion Company by 2031?",
-     "url": "https://www.fool.com/investing/2026/12/03/could-summit-therapeutics-become-a-usd40-billion-company-by-2031/?.tsrc=rss",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "symbol": "TOST",
-   "price": 35.63,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": [
-    {
-     "title": "Toast (TOST) Stock May Be 14% Undervalued On Hotel Tech Deal",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/toast-tost-stock-may-14-081528584.html?.tsrc=rss",
-     "tags": [
-      "deal"
-     ]
-    }
-   ]
-  },
-  {
-   "symbol": "CMG",
-   "price": 38.6,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": [
-    {
-     "title": "Why Should Starbucks Stock Holders Watch One Number Closely?",
-     "url": "https://www.trefis.com/stock/sbux/articles/630985/why-should-starbucks-stock-holders-watch-one-number-closely/2026-12-03?.tsrc=rss",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "symbol": "B",
-   "price": 37.04,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "PINS",
-   "price": 21.53,
+   "price": 29.05,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "CHYM",
-   "price": 35.51,
+   "symbol": "GEN",
+   "price": 32.27,
    "setups": [
     "breakout_20d"
    ],
@@ -7392,57 +7364,7 @@
   },
   {
    "symbol": "CELH",
-   "price": 33.58,
-   "setups": [
-    "breakout_20d",
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "SAIL",
-   "price": 27.46,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "CCTG",
-   "price": 12.31,
-   "setups": [
-    "breakout_20d",
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "BB",
-   "price": 10.83,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "ELAN",
-   "price": 27.27,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "ARQQ",
-   "price": 26.05,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "INFQ",
-   "price": 10.1,
+   "price": 33.84,
    "setups": [
     "breakout_20d"
    ],
@@ -7450,98 +7372,154 @@
   },
   {
    "symbol": "DBX",
-   "price": 36.83,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "IONS",
-   "price": 30.16,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "KGC",
-   "price": 20.03,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "QXO",
-   "price": 12.22,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "CTVA",
-   "price": 8.29,
-   "setups": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "SARO",
-   "price": 29.71,
+   "price": 37.86,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "KVYO",
-   "price": 23.49,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "AGI",
-   "price": 29.21,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "KTOS",
-   "price": 32.15,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "HIMS",
-   "price": 15.39,
-   "setups": [
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "TNGX",
-   "price": 27.09,
+   "symbol": "IBN",
+   "price": 37.42,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "UMC",
-   "price": 14.47,
+   "symbol": "UDR",
+   "price": 37.37,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "HRL",
+   "price": 20.3,
+   "setups": [
+    "oversold_bounce"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "GOVX",
+   "price": 8.31,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "HDB",
+   "price": 28.63,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "ELAN",
+   "price": 27.61,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "NLY",
+   "price": 17.73,
    "setups": [
     "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "COGT",
+   "price": 39.99,
+   "setups": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "PAAS",
+   "price": 35.81,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "BAX",
+   "price": 26.57,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "BRX",
+   "price": 30.75,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "VTRS",
+   "price": 20.46,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "JBS",
+   "price": 13.18,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "HLN",
+   "price": 9.64,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "LFST",
+   "price": 14.43,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "SIRI",
+   "price": 33.6,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "ERAS",
+   "price": 19.1,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "ATEN",
+   "price": 35.21,
+   "setups": [
+    "breakout_20d"
    ],
    "news": []
   }
@@ -8464,6 +8442,21 @@
  ],
  "events": [
   {
+   "t": "2026-12-07T13:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Sent the morning brief."
+  },
+  {
+   "t": "2026-12-07T13:00:00+00:00",
+   "bot": "news",
+   "text": "Read 7 headlines and filings for 8 stocks."
+  },
+  {
+   "t": "2026-12-07T13:00:00+00:00",
+   "bot": "scanner",
+   "text": "Scanned the US market: 342 charts matched a setup, 180 fit your $5-$40 price range. Watching the top 30."
+  },
+  {
    "t": "2026-12-05T08:30:00+00:00",
    "bot": "risk",
    "text": "Limits resized to your $47.59 account: $1.43 a trade, $4.76 a day, orders up to $42.83."
@@ -8647,21 +8640,6 @@
    "t": "2026-12-04T15:00:00+00:00",
    "bot": "entry",
    "text": "TLS broke out at $9.95 (9:55 AM)."
-  },
-  {
-   "t": "2026-12-04T15:00:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on ARLO: not in play (opening volume is 0.5x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-04T15:00:00+00:00",
-   "bot": "entry",
-   "text": "ARLO broke out at $14.63 (9:55 AM)."
-  },
-  {
-   "t": "2026-12-04T15:00:00+00:00",
-   "bot": "risk",
-   "text": "Skipped QFIN: one share of QFIN costs $5.49, more than your cash limit (cash $5.46 in trader/portfolio.json minus the $4.87 buffer = $0.59 / 5.49). No order."
   }
  ],
  "errors": []

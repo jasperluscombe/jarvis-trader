@@ -1,37 +1,37 @@
 {
- "updated_utc": "2026-12-07T20:55:00+00:00",
- "updated_local": "Tue 8 Dec 7:25 AM",
+ "updated_utc": "2026-12-07T21:00:00+00:00",
+ "updated_local": "Tue 8 Dec 7:30 AM",
  "timezone": "Adelaide",
  "tz": "Australia/Adelaide",
  "mode": "PAPER",
  "paused": false,
  "auto_trade": true,
  "account": {
-  "equity": 46.32,
-  "cash": 21.91,
-  "day_pl": -1.27,
+  "equity": 46.3,
+  "cash": 46.3,
+  "day_pl": -1.29,
   "start": 50.0
  },
  "perf": {
   "start": 50.0,
-  "now": 46.32,
-  "return_usd": -3.68,
-  "return_pct": -7.36,
-  "realised": -2.01,
-  "unrealised": -0.01,
-  "trades": 44,
-  "win_rate": 0.409,
-  "profit_factor": 0.85,
+  "now": 46.3,
+  "return_usd": -3.7,
+  "return_pct": -7.4,
+  "realised": -3.3,
+  "unrealised": 0,
+  "trades": 46,
+  "win_rate": 0.391,
+  "profit_factor": 0.78,
   "avg_win": 0.65,
-  "avg_loss": -0.53,
-  "avg_r": 0.053,
+  "avg_loss": -0.54,
+  "avg_r": 0.027,
   "max_dd_pct": -11.51,
   "max_dd_usd": -5.98,
   "sharpe": -8.49,
   "sharpe_days": 18,
   "fees": 0.0,
-  "avg_slip_pct": 0.245,
-  "slip_trades": 21,
+  "avg_slip_pct": 0.24,
+  "slip_trades": 23,
   "by_strategy": [
    {
     "name": "classic",
@@ -42,10 +42,10 @@
    },
    {
     "name": "in_play",
-    "trades": 21,
+    "trades": 23,
     "wins": 7,
-    "total": -4.05,
-    "avg_r": -0.183
+    "total": -5.34,
+    "avg_r": -0.215
    }
   ],
   "by_symbol": [
@@ -176,6 +176,13 @@
     "avg_r": 0.036
    },
    {
+    "name": "UPWK",
+    "trades": 1,
+    "wins": 0,
+    "total": -0.03,
+    "avg_r": -0.028
+   },
+   {
     "name": "CMPS",
     "trades": 1,
     "wins": 0,
@@ -230,13 +237,6 @@
     "wins": 0,
     "total": -0.24,
     "avg_r": -0.293
-   },
-   {
-    "name": "MNTN",
-    "trades": 1,
-    "wins": 0,
-    "total": -0.27,
-    "avg_r": -0.375
    },
    {
     "name": "PAGS",
@@ -328,6 +328,13 @@
     "wins": 0,
     "total": -1.45,
     "avg_r": -1.098
+   },
+   {
+    "name": "MNTN",
+    "trades": 2,
+    "wins": 0,
+    "total": -1.53,
+    "avg_r": -0.726
    }
   ]
  },
@@ -345,18 +352,14 @@
   "risk_used": 2.25
  },
  "goals": {
-  "day_pl": -1.27,
-  "week_pl": -1.27,
+  "day_pl": -1.29,
+  "week_pl": -1.29,
   "daily_goal": 0.95,
   "weekly_goal": 3.81,
   "day_hit": false,
   "week_hit": false
  },
  "equity_history": [
-  {
-   "t": "2026-11-27T17:35:00+00:00",
-   "eq": 49.46
-  },
   {
    "t": "2026-11-27T17:40:00+00:00",
    "eq": 49.4
@@ -1952,15 +1955,19 @@
   {
    "t": "2026-12-07T20:55:00+00:00",
    "eq": 46.32
+  },
+  {
+   "t": "2026-12-07T21:00:00+00:00",
+   "eq": 46.3
   }
  ],
  "stats": {
-  "trades": 44,
+  "trades": 46,
   "wins": 18,
-  "losses": 26,
-  "win_rate": 0.409,
+  "losses": 28,
+  "win_rate": 0.391,
   "avg_win": 0.65,
-  "avg_loss": -0.53,
+  "avg_loss": -0.54,
   "best": 1.92,
   "worst": -1.45,
   "auto": 46,
@@ -1969,7 +1976,7 @@
  },
  "charts": {
   "date": "2026-12-07",
-  "updated": "2026-12-07T20:55:00+00:00",
+  "updated": "2026-12-07T21:00:00+00:00",
   "symbols": {
    "MNTN": {
     "bars": [
@@ -2495,7 +2502,7 @@
       1796676000,
       5.66,
       5.67,
-      5.66,
+      5.65,
       5.66
      ],
      [
@@ -2513,10 +2520,10 @@
       5.64
      ],
      [
-      1796676905,
+      1796676900,
       5.64,
-      5.64,
-      5.64,
+      5.65,
+      5.61,
       5.64
      ]
     ],
@@ -3092,10 +3099,10 @@
       8.15
      ],
      [
-      1796676907,
+      1796676900,
+      8.13,
       8.14,
-      8.14,
-      8.14,
+      8.11,
       8.14
      ]
     ],
@@ -3111,6 +3118,14 @@
      }
     ],
     "fills": [
+     {
+      "symbol": "UPWK",
+      "side": "sell",
+      "price": 8.13,
+      "qty": 3.0,
+      "t": "2026-12-07T20:55:17.497756Z",
+      "type": "market"
+     },
      {
       "symbol": "UPWK",
       "side": "buy",
@@ -3663,11 +3678,11 @@
       643.63
      ],
      [
-      1796676913,
-      643.76,
-      643.76,
-      643.76,
-      643.76
+      1796676900,
+      643.62,
+      644.16,
+      643.33,
+      644.1
      ]
     ],
     "or_high": 647.53,
@@ -4197,7 +4212,7 @@
      ],
      [
       1796676000,
-      720.46,
+      720.47,
       721.0,
       720.28,
       720.35
@@ -4217,11 +4232,11 @@
       720.42
      ],
      [
-      1796676911,
-      720.59,
-      720.59,
-      720.59,
-      720.59
+      1796676900,
+      720.41,
+      720.89,
+      720.15,
+      720.83
      ]
     ],
     "or_high": 725.64,
@@ -4771,11 +4786,11 @@
       368.07
      ],
      [
-      1796676912,
-      369.23,
-      369.23,
-      369.23,
-      369.23
+      1796676900,
+      368.03,
+      369.95,
+      367.91,
+      368.86
      ]
     ],
     "or_high": 371.43,
@@ -5325,11 +5340,18 @@
       130.92
      ],
      [
-      1796676914,
-      130.82,
-      130.82,
-      130.82,
-      130.82
+      1796676900,
+      130.91,
+      131.13,
+      130.7,
+      130.91
+     ],
+     [
+      1796677188,
+      130.84,
+      130.84,
+      130.84,
+      130.84
      ]
     ],
     "or_high": 130.28,
@@ -5879,11 +5901,11 @@
       348.84
      ],
      [
-      1796676914,
-      348.76,
-      348.76,
-      348.76,
-      348.76
+      1796676900,
+      348.84,
+      349.61,
+      348.61,
+      349.2
      ]
     ],
     "or_high": 352.16,
@@ -6433,11 +6455,11 @@
       28.24
      ],
      [
-      1796676914,
-      28.25,
-      28.25,
-      28.25,
-      28.25
+      1796676900,
+      28.26,
+      28.26,
+      28.23,
+      28.23
      ]
     ],
     "or_high": 28.32,
@@ -6512,8 +6534,8 @@
    "t": "2026-12-07T15:35:00+00:00"
   }
  ],
- "market_open": true,
- "next_checkin_utc": "2026-12-07T21:00:00+00:00",
+ "market_open": false,
+ "next_checkin_utc": "2026-12-07T21:05:00+00:00",
  "settings": {
   "auto": "ON for high and medium confidence",
   "target": "2R",
@@ -6756,24 +6778,24 @@
  },
  "lab": {
   "since": "2026-11-16",
-  "days": 14,
+  "days": 15,
   "in_play": {
-   "n": 89,
-   "win": 0.27,
-   "avg_r": -0.219,
-   "total_r": -19.48
+   "n": 96,
+   "win": 0.26,
+   "avg_r": -0.229,
+   "total_r": -22.02
   },
   "not_in_play": {
-   "n": 352,
-   "win": 0.381,
-   "avg_r": -0.099,
-   "total_r": -34.85
+   "n": 376,
+   "win": 0.375,
+   "avg_r": -0.121,
+   "total_r": -45.38
   },
   "all_old_rules": {
-   "n": 441,
-   "win": 0.358,
-   "avg_r": -0.131,
-   "total_r": -57.9
+   "n": 472,
+   "win": 0.352,
+   "avg_r": -0.152,
+   "total_r": -71.67
   },
   "curve": [
    [
@@ -6831,6 +6853,10 @@
    [
     "2026-12-04",
     -19.48
+   ],
+   [
+    "2026-12-07",
+    -22.02
    ]
   ],
   "recent": [
@@ -6844,8 +6870,8 @@
     "in_play": false,
     "took": false,
     "why": "it broke out after 10:30 New York",
-    "r_old": null,
-    "r_new": null
+    "r_old": -1.037,
+    "r_new": -1.02
    },
    {
     "date": "2026-12-07",
@@ -6857,8 +6883,8 @@
     "in_play": false,
     "took": false,
     "why": "opening volume is 0.5x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": 0.602,
+    "r_new": 0.309
    },
    {
     "date": "2026-12-07",
@@ -6870,8 +6896,8 @@
     "in_play": false,
     "took": false,
     "why": "it's up -6.0% on the day, I need 4%",
-    "r_old": null,
-    "r_new": null
+    "r_old": 0.325,
+    "r_new": 0.168
    },
    {
     "date": "2026-12-07",
@@ -6883,8 +6909,8 @@
     "in_play": false,
     "took": false,
     "why": "it's up 2.4% on the day, I need 4%; opening volume is 0.2x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": -1.084,
+    "r_new": -0.15
    },
    {
     "date": "2026-12-07",
@@ -6896,8 +6922,8 @@
     "in_play": false,
     "took": false,
     "why": "it's up 3.3% on the day, I need 4%; opening volume is 0.4x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": -0.857,
+    "r_new": -0.289
    },
    {
     "date": "2026-12-07",
@@ -6909,8 +6935,8 @@
     "in_play": false,
     "took": false,
     "why": "opening volume is 0.8x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": 0.196,
+    "r_new": 0.104
    },
    {
     "date": "2026-12-07",
@@ -6922,8 +6948,8 @@
     "in_play": true,
     "took": false,
     "why": "",
-    "r_old": null,
-    "r_new": null
+    "r_old": -0.517,
+    "r_new": -0.279
    },
    {
     "date": "2026-12-07",
@@ -6935,8 +6961,8 @@
     "in_play": true,
     "took": false,
     "why": "",
-    "r_old": null,
-    "r_new": null
+    "r_old": -1.041,
+    "r_new": -0.835
    },
    {
     "date": "2026-12-07",
@@ -6948,8 +6974,8 @@
     "in_play": false,
     "took": false,
     "why": "it's up 2.5% on the day, I need 4%; opening volume is 1.4x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": 1.962,
+    "r_new": 1.979
    },
    {
     "date": "2026-12-07",
@@ -6961,8 +6987,8 @@
     "in_play": false,
     "took": false,
     "why": "opening volume is 1.4x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": -1.049,
+    "r_new": -0.678
    },
    {
     "date": "2026-12-07",
@@ -6974,8 +7000,8 @@
     "in_play": false,
     "took": false,
     "why": "it's up 3.5% on the day, I need 4%",
-    "r_old": null,
-    "r_new": null
+    "r_old": -0.935,
+    "r_new": -0.164
    },
    {
     "date": "2026-12-07",
@@ -6987,8 +7013,8 @@
     "in_play": false,
     "took": false,
     "why": "it's up 3.3% on the day, I need 4%; opening volume is 0.2x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": -1.049,
+    "r_new": -0.985
    },
    {
     "date": "2026-12-07",
@@ -7000,8 +7026,8 @@
     "in_play": false,
     "took": false,
     "why": "opening volume is 0.4x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": -1.045,
+    "r_new": -1.032
    },
    {
     "date": "2026-12-07",
@@ -7013,8 +7039,8 @@
     "in_play": true,
     "took": false,
     "why": "",
-    "r_old": null,
-    "r_new": null
+    "r_old": 1.045,
+    "r_new": 0.551
    },
    {
     "date": "2026-12-07",
@@ -7026,8 +7052,8 @@
     "in_play": false,
     "took": false,
     "why": "it's up 4.0% on the day, I need 4%; opening volume is 0.6x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": -1.09,
+    "r_new": -1.053
    },
    {
     "date": "2026-12-07",
@@ -7039,8 +7065,8 @@
     "in_play": false,
     "took": false,
     "why": "it's up 3.1% on the day, I need 4%; opening volume is 1.0x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": -1.173,
+    "r_new": -0.548
    },
    {
     "date": "2026-12-07",
@@ -7052,8 +7078,8 @@
     "in_play": false,
     "took": false,
     "why": "opening volume is 0.5x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": 0.54,
+    "r_new": 0.281
    },
    {
     "date": "2026-12-07",
@@ -7065,8 +7091,8 @@
     "in_play": false,
     "took": false,
     "why": "opening volume is 0.7x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": -1.049,
+    "r_new": -1.028
    },
    {
     "date": "2026-12-07",
@@ -7078,8 +7104,8 @@
     "in_play": false,
     "took": false,
     "why": "opening volume is 0.8x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": 1.867,
+    "r_new": 1.621
    },
    {
     "date": "2026-12-07",
@@ -7091,8 +7117,8 @@
     "in_play": false,
     "took": false,
     "why": "opening volume is 0.7x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": -0.115,
+    "r_new": -0.075
    },
    {
     "date": "2026-12-07",
@@ -7104,8 +7130,8 @@
     "in_play": true,
     "took": false,
     "why": "",
-    "r_old": null,
-    "r_new": null
+    "r_old": -1.001,
+    "r_new": -0.561
    },
    {
     "date": "2026-12-07",
@@ -7117,8 +7143,8 @@
     "in_play": true,
     "took": true,
     "why": "",
-    "r_old": null,
-    "r_new": null
+    "r_old": -0.985,
+    "r_new": -0.989
    },
    {
     "date": "2026-12-07",
@@ -7130,8 +7156,8 @@
     "in_play": true,
     "took": false,
     "why": "",
-    "r_old": null,
-    "r_new": null
+    "r_old": -0.607,
+    "r_new": -0.342
    },
    {
     "date": "2026-12-07",
@@ -7143,8 +7169,8 @@
     "in_play": false,
     "took": false,
     "why": "it's up 3.3% on the day, I need 4%; opening volume is 0.7x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": -0.934,
+    "r_new": -0.964
    },
    {
     "date": "2026-12-07",
@@ -7156,8 +7182,8 @@
     "in_play": false,
     "took": false,
     "why": "it's up 3.7% on the day, I need 4%; opening volume is 1.0x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": -1.06,
+    "r_new": -1.031
    },
    {
     "date": "2026-12-07",
@@ -7169,8 +7195,8 @@
     "in_play": false,
     "took": false,
     "why": "opening volume is 0.6x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": -1.037,
+    "r_new": -0.703
    },
    {
     "date": "2026-12-07",
@@ -7182,8 +7208,8 @@
     "in_play": false,
     "took": false,
     "why": "opening volume is 1.0x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": -0.633,
+    "r_new": -0.326
    },
    {
     "date": "2026-12-07",
@@ -7195,8 +7221,8 @@
     "in_play": false,
     "took": false,
     "why": "opening volume is 0.9x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": -1.185,
+    "r_new": -1.098
    },
    {
     "date": "2026-12-07",
@@ -7208,8 +7234,8 @@
     "in_play": false,
     "took": false,
     "why": "opening volume is 0.5x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": -1.062,
+    "r_new": -0.317
    },
    {
     "date": "2026-12-07",
@@ -7221,8 +7247,8 @@
     "in_play": true,
     "took": true,
     "why": "",
-    "r_old": null,
-    "r_new": null
+    "r_old": -0.144,
+    "r_new": -0.078
    },
    {
     "date": "2026-12-07",
@@ -7234,8 +7260,8 @@
     "in_play": false,
     "took": false,
     "why": "opening volume is 1.1x normal, I need 1.5x",
-    "r_old": null,
-    "r_new": null
+    "r_old": 0.378,
+    "r_new": 0.213
    },
    {
     "date": "2026-12-04",
@@ -7356,15 +7382,7 @@
    }
   ]
  },
- "positions": [
-  {
-   "symbol": "UPWK",
-   "qty": 3.0,
-   "value": 24.405,
-   "pl": -0.015,
-   "entry": 8.14
-  }
- ],
+ "positions": [],
  "bots": [
   {
    "id": "jarvis",
@@ -7372,7 +7390,7 @@
    "role": "Your buddy. Messages you, takes your yes.",
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-07T20:55:00+00:00"
+   "t": "2026-12-07T21:00:00+00:00"
   },
   {
    "id": "scanner",
@@ -7395,16 +7413,16 @@
    "name": "Spotter",
    "role": "Watches each chart for a breakout above the opening range.",
    "status": "idle",
-   "text": "Entry window closed (breakouts after 10:30 New York lose more than they make). Watching open trades.",
-   "t": "2026-12-07T20:50:00+00:00"
+   "text": "Market closed. Back tomorrow.",
+   "t": "2026-12-07T21:00:00+00:00"
   },
   {
    "id": "oracle",
    "name": "Oracle",
    "role": "Replays the rest of the day thousands of times, and scores every signal after the close.",
-   "status": "idle",
-   "text": "TAL: target first 0%, stop first 0%, neither 100% (5000 replays). History: 20 fired, 1 won, 2 lost.",
-   "t": "2026-12-07T15:10:01+00:00"
+   "status": "working",
+   "text": "Scored 31 breakout signals for the shadow book.",
+   "t": "2026-12-07T21:00:00+00:00"
   },
   {
    "id": "risk",
@@ -7418,7 +7436,7 @@
    "id": "broker",
    "name": "Trader",
    "role": "Sends approved orders to Alpaca and closes by the bell.",
-   "status": "working",
+   "status": "idle",
    "text": "Closing anything still open before the bell.",
    "t": "2026-12-07T20:55:00+00:00"
   }
@@ -7871,9 +7889,12 @@
    "source": "auto: medium confidence",
    "confidence": "medium",
    "paper": true,
-   "result": null,
+   "result": -1.26,
    "order_id": "c2944d0a-4474-434a-8f15-1b96a17761be",
-   "strategy": "in_play"
+   "strategy": "in_play",
+   "fill": 6.1,
+   "exit_fill": 5.68,
+   "slip_pct": 0.494
   },
   {
    "date": "2026-12-07",
@@ -7888,9 +7909,12 @@
    "source": "auto: medium confidence",
    "confidence": "medium",
    "paper": true,
-   "result": null,
+   "result": -0.03,
    "order_id": "c2e896c0-b40d-4e22-bbfc-68e7aea709ce",
-   "strategy": "in_play"
+   "strategy": "in_play",
+   "fill": 8.14,
+   "exit_fill": 8.13,
+   "slip_pct": -0.123
   },
   {
    "date": "2026-12-04",
@@ -8569,9 +8593,9 @@
   }
  ],
  "record": {
-  "trades": 44,
+  "trades": 46,
   "wins": 18,
-  "total": -2.01
+  "total": -3.3
  },
  "sessions": [
   {
@@ -8611,6 +8635,16 @@
   }
  ],
  "events": [
+  {
+   "t": "2026-12-07T21:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Sent the day's recap."
+  },
+  {
+   "t": "2026-12-07T21:00:00+00:00",
+   "bot": "oracle",
+   "text": "Scored 31 breakout signals for the shadow book."
+  },
   {
    "t": "2026-12-07T20:55:00+00:00",
    "bot": "broker",
@@ -8800,16 +8834,6 @@
    "t": "2026-12-07T14:55:00+00:00",
    "bot": "jarvis",
    "text": "Passed on RELY: not in play (it's up 3.1% on the day, I need 4%; opening volume is 1.0x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-07T14:55:00+00:00",
-   "bot": "entry",
-   "text": "RELY broke out at $24.92 (9:50 AM)."
-  },
-  {
-   "t": "2026-12-07T14:55:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on CRCT: not in play (opening volume is 0.5x normal, I need 1.5x)."
   }
  ],
  "errors": []

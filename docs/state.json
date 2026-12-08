@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-08T12:55:00+00:00",
- "updated_local": "Tue 8 Dec 11:25 PM",
+ "updated_utc": "2026-12-08T13:00:00+00:00",
+ "updated_local": "Tue 8 Dec 11:30 PM",
  "timezone": "Adelaide",
  "tz": "Australia/Adelaide",
  "mode": "PAPER",
@@ -6577,7 +6577,7 @@
   }
  ],
  "market_open": false,
- "next_checkin_utc": "2026-12-08T13:00:00+00:00",
+ "next_checkin_utc": "2026-12-08T13:05:00+00:00",
  "settings": {
   "auto": "ON for high and medium confidence",
   "target": "2R",
@@ -7217,31 +7217,31 @@
    "role": "Your buddy. Messages you, takes your yes.",
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-08T12:55:00+00:00"
+   "t": "2026-12-08T13:00:00+00:00"
   },
   {
    "id": "scanner",
    "name": "Scout",
    "role": "Scans ~6,000 US stocks before the open, then finds the ones in play after it.",
-   "status": "idle",
-   "text": "30 of 761 liquid stocks are up 3% or more right now.",
-   "t": "2026-12-07T15:35:00+00:00"
+   "status": "working",
+   "text": "Scanned the US market: 230 charts matched a setup, 143 fit your $5-$40 price range. Watching the top 30.",
+   "t": "2026-12-08T13:00:00+00:00"
   },
   {
    "id": "news",
    "name": "Herald",
    "role": "Reads headlines and SEC filings for the watchlist.",
-   "status": "idle",
-   "text": "Read 7 headlines and filings for 8 stocks.",
-   "t": "2026-12-07T13:00:00+00:00"
+   "status": "working",
+   "text": "Read 8 headlines and filings for 8 stocks.",
+   "t": "2026-12-08T13:00:00+00:00"
   },
   {
    "id": "entry",
    "name": "Spotter",
    "role": "Watches each chart for a breakout above the opening range.",
    "status": "idle",
-   "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-08T12:55:00+00:00"
+   "text": "Waiting for the opening bell (1:00 AM your time).",
+   "t": "2026-12-08T13:00:00+00:00"
   },
   {
    "id": "oracle",
@@ -7270,104 +7270,30 @@
  ],
  "watchlist": [
   {
+   "symbol": "CMCSA",
+   "price": 25.16,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": [
+    {
+     "title": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-comcast-rises-as-management-outlines-2027-reset-at-ubs-conference/?.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  {
    "symbol": "S",
-   "price": 31.89,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": [
-    {
-     "title": "SentinelOne (S) Brings Prompt Security Guardrails To Enterprise AI Across AWS",
-     "url": "https://finance.yahoo.com/technology/ai/articles/sentinelone-brings-prompt-security-guardrails-080914439.html?.tsrc=rss",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "symbol": "PFE",
-   "price": 28.86,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": [
-    {
-     "title": "SN BioScience Showcases Proprietary Obesity Delivery Platforms at Pfizer APAC Innovation Summit",
-     "url": "https://finance.yahoo.com/healthcare/articles/sn-bioscience-showcases-proprietary-obesity-075700984.html?.tsrc=rss",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "symbol": "F",
-   "price": 11.98,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": [
-    {
-     "title": "Ford commits to invest US$1bn in Thailand",
-     "url": "https://www.just-auto.com/news/ford-commits-to-invest-us1bn-in-thailand/?.tsrc=rss",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "symbol": "CDE",
-   "price": 13.38,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "CMG",
-   "price": 38.65,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": [
-    {
-     "title": "Live Blog: Retail, restaurant, tech, and stock market news (Dec. 6)",
-     "url": "https://www.thestreet.com/retail/live-business-news-dec-6-retail-restaurant-tech-and-stock-market-updates?.tsrc=rss",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "symbol": "PCG",
-   "price": 14.57,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "RIVN",
-   "price": 12.31,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "HPQ",
-   "price": 31.5,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "SMMT",
-   "price": 29.05,
+   "price": 32.22,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "GEN",
-   "price": 32.27,
+   "symbol": "CHYM",
+   "price": 36.13,
    "setups": [
     "breakout_20d"
    ],
@@ -7375,7 +7301,7 @@
   },
   {
    "symbol": "CELH",
-   "price": 33.84,
+   "price": 35.69,
    "setups": [
     "breakout_20d"
    ],
@@ -7383,111 +7309,52 @@
   },
   {
    "symbol": "DBX",
-   "price": 37.86,
+   "price": 38.01,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "IBN",
-   "price": 37.42,
+   "symbol": "MDLN",
+   "price": 39.7,
    "setups": [
-    "breakout_20d"
+    "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "UDR",
-   "price": 37.37,
+   "symbol": "SM",
+   "price": 31.74,
    "setups": [
-    "breakout_20d"
+    "reclaim_ma20"
    ],
-   "news": []
-  },
-  {
-   "symbol": "HRL",
-   "price": 20.3,
-   "setups": [
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "GOVX",
-   "price": 8.31,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "HDB",
-   "price": 28.63,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
+   "news": [
+    {
+     "title": "SM Energy to sell South Texas assets to BKV for $2bn",
+     "url": "https://www.offshore-technology.com/news/sm-energy-sell-south-texas-assets-bkv-2bn/?.tsrc=rss",
+     "tags": []
+    }
+   ]
   },
   {
    "symbol": "ELAN",
-   "price": 27.61,
+   "price": 28.02,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "NLY",
-   "price": 17.73,
+   "symbol": "MAT",
+   "price": 14.78,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "COGT",
-   "price": 39.99,
-   "setups": [
-    "breakout_20d",
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "PAAS",
-   "price": 35.81,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "BAX",
-   "price": 26.57,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "BRX",
-   "price": 30.75,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "VTRS",
-   "price": 20.46,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "JBS",
+   "symbol": "INFY",
    "price": 13.18,
    "setups": [
     "breakout_20d"
@@ -7495,8 +7362,33 @@
    "news": []
   },
   {
+   "symbol": "MGNI",
+   "price": 30.25,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "JLHL",
+   "price": 9.42,
+   "setups": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "COGT",
+   "price": 38.47,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
    "symbol": "HLN",
-   "price": 9.64,
+   "price": 9.8,
    "setups": [
     "breakout_20d"
    ],
@@ -7504,23 +7396,23 @@
   },
   {
    "symbol": "LFST",
-   "price": 14.43,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "SIRI",
-   "price": 33.6,
+   "price": 14.63,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "ERAS",
-   "price": 19.1,
+   "symbol": "HDB",
+   "price": 28.49,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "GTX",
+   "price": 22.21,
    "setups": [
     "breakout_20d"
    ],
@@ -7528,9 +7420,106 @@
   },
   {
    "symbol": "ATEN",
-   "price": 35.21,
+   "price": 36.66,
    "setups": [
     "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "VEEA",
+   "price": 7.19,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "AG",
+   "price": 12.76,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "WY",
+   "price": 20.45,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "VVV",
+   "price": 39.52,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "MBGL",
+   "price": 24.98,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "RARE",
+   "price": 19.27,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "VRDN",
+   "price": 38.99,
+   "setups": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "TDS",
+   "price": 34.67,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "CZR",
+   "price": 29.45,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "BZ",
+   "price": 14.31,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "NAVN",
+   "price": 29.21,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "GPK",
+   "price": 11.47,
+   "setups": [
+    "bull_flag"
    ],
    "news": []
   }
@@ -8463,6 +8452,21 @@
  ],
  "events": [
   {
+   "t": "2026-12-08T13:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Sent the morning brief."
+  },
+  {
+   "t": "2026-12-08T13:00:00+00:00",
+   "bot": "news",
+   "text": "Read 8 headlines and filings for 8 stocks."
+  },
+  {
+   "t": "2026-12-08T13:00:00+00:00",
+   "bot": "scanner",
+   "text": "Scanned the US market: 230 charts matched a setup, 143 fit your $5-$40 price range. Watching the top 30."
+  },
+  {
    "t": "2026-12-08T08:30:00+00:00",
    "bot": "risk",
    "text": "Limits resized to your $46.28 account: $1.39 a trade, $4.63 a day, orders up to $41.65."
@@ -8646,21 +8650,6 @@
    "t": "2026-12-07T15:00:00+00:00",
    "bot": "oracle",
    "text": "FUBO: target first 0%, stop first 14%, neither 86% (5000 replays). History: 31 fired, 3 won, 11 lost."
-  },
-  {
-   "t": "2026-12-07T15:00:00+00:00",
-   "bot": "entry",
-   "text": "FUBO broke out at $6.15 (10:00 AM)."
-  },
-  {
-   "t": "2026-12-07T14:55:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on CPRT: not in play (it's up 4.0% on the day, I need 4%; opening volume is 0.6x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-07T14:55:00+00:00",
-   "bot": "entry",
-   "text": "CPRT broke out at $29.51 (9:55 AM)."
   }
  ],
  "errors": []

@@ -1,22 +1,22 @@
 {
- "updated_utc": "2026-12-08T08:00:00+00:00",
- "updated_local": "Tue 8 Dec 6:30 PM",
+ "updated_utc": "2026-12-08T08:30:00+00:00",
+ "updated_local": "Tue 8 Dec 7:00 PM",
  "timezone": "Adelaide",
  "tz": "Australia/Adelaide",
  "mode": "PAPER",
  "paused": false,
  "auto_trade": true,
  "account": {
-  "equity": 46.3,
-  "cash": 46.3,
-  "day_pl": -1.29,
+  "equity": 46.28,
+  "cash": 46.28,
+  "day_pl": 0.0,
   "start": 50.0
  },
  "perf": {
   "start": 50.0,
-  "now": 46.3,
-  "return_usd": -3.7,
-  "return_pct": -7.4,
+  "now": 46.28,
+  "return_usd": -3.72,
+  "return_pct": -7.44,
   "realised": -3.3,
   "unrealised": 0,
   "trades": 46,
@@ -27,8 +27,8 @@
   "avg_r": 0.027,
   "max_dd_pct": -11.51,
   "max_dd_usd": -5.98,
-  "sharpe": -8.49,
-  "sharpe_days": 18,
+  "sharpe": -8.25,
+  "sharpe_days": 19,
   "fees": 0.0,
   "avg_slip_pct": 0.24,
   "slip_trades": 23,
@@ -339,8 +339,8 @@
   ]
  },
  "limits": {
-  "max_loss_per_trade_usd": 1.43,
-  "max_daily_loss_usd": 4.76,
+  "max_loss_per_trade_usd": 1.39,
+  "max_daily_loss_usd": 4.63,
   "max_trades_per_day": 10,
   "min_reward_risk": 1.5,
   "no_entries_before": "09:45",
@@ -352,18 +352,14 @@
   "risk_used": 0
  },
  "goals": {
-  "day_pl": -1.29,
-  "week_pl": -1.29,
-  "daily_goal": 0.95,
+  "day_pl": 0.0,
+  "week_pl": -1.31,
+  "daily_goal": 0.93,
   "weekly_goal": 3.81,
   "day_hit": false,
   "week_hit": false
  },
  "equity_history": [
-  {
-   "t": "2026-11-27T17:45:00+00:00",
-   "eq": 49.34
-  },
   {
    "t": "2026-11-27T17:50:00+00:00",
    "eq": 49.29
@@ -1959,6 +1955,10 @@
   {
    "t": "2026-12-08T03:00:00+00:00",
    "eq": 46.3
+  },
+  {
+   "t": "2026-12-08T08:30:00+00:00",
+   "eq": 46.28
   }
  ],
  "stats": {
@@ -6577,7 +6577,7 @@
   }
  ],
  "market_open": false,
- "next_checkin_utc": "2026-12-08T08:30:00+00:00",
+ "next_checkin_utc": "2026-12-08T09:00:00+00:00",
  "settings": {
   "auto": "ON for high and medium confidence",
   "target": "2R",
@@ -7217,7 +7217,7 @@
    "role": "Your buddy. Messages you, takes your yes.",
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-08T08:00:00+00:00"
+   "t": "2026-12-08T08:30:00+00:00"
   },
   {
    "id": "scanner",
@@ -7241,7 +7241,7 @@
    "role": "Watches each chart for a breakout above the opening range.",
    "status": "idle",
    "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-08T08:00:00+00:00"
+   "t": "2026-12-08T08:30:00+00:00"
   },
   {
    "id": "oracle",
@@ -7255,9 +7255,9 @@
    "id": "risk",
    "name": "Guard",
    "role": "Sizes the trade to your $ limits and blocks anything over them.",
-   "status": "idle",
-   "text": "Skipped TAL: one share of TAL costs $9.56, more than your cash limit (cash $4.87 in trader/portfolio.json minus the $4.76 buffer = $0.11 / 9.56). No order.",
-   "t": "2026-12-07T15:10:01+00:00"
+   "status": "working",
+   "text": "Limits resized to your $46.28 account: $1.39 a trade, $4.63 a day, orders up to $41.65.",
+   "t": "2026-12-08T08:30:00+00:00"
   },
   {
    "id": "broker",
@@ -8463,6 +8463,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-08T08:30:00+00:00",
+   "bot": "risk",
+   "text": "Limits resized to your $46.28 account: $1.39 a trade, $4.63 a day, orders up to $41.65."
+  },
+  {
    "t": "2026-12-07T21:00:00+00:00",
    "bot": "jarvis",
    "text": "Sent the day's recap."
@@ -8656,11 +8661,6 @@
    "t": "2026-12-07T14:55:00+00:00",
    "bot": "entry",
    "text": "CPRT broke out at $29.51 (9:55 AM)."
-  },
-  {
-   "t": "2026-12-07T14:55:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on RELY: not in play (it's up 3.1% on the day, I need 4%; opening volume is 1.0x normal, I need 1.5x)."
   }
  ],
  "errors": []

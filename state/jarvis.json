@@ -13288,11 +13288,6 @@
  ],
  "events": [
   {
-   "t": "2026-12-04T21:00:00+00:00",
-   "bot": "jarvis",
-   "text": "Sent the day's recap."
-  },
-  {
    "t": "2026-12-05T08:30:00+00:00",
    "bot": "risk",
    "text": "Limits resized to your $47.59 account: $1.43 a trade, $4.76 a day, orders up to $42.83."
@@ -13686,6 +13681,11 @@
    "t": "2026-12-07T21:00:00+00:00",
    "bot": "jarvis",
    "text": "Sent the day's recap."
+  },
+  {
+   "t": "2026-12-08T08:30:00+00:00",
+   "bot": "risk",
+   "text": "Limits resized to your $46.28 account: $1.39 a trade, $4.63 a day, orders up to $41.65."
   }
  ],
  "trades": [
@@ -14810,7 +14810,7 @@
   "jarvis": {
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-08T08:00:00+00:00"
+   "t": "2026-12-08T08:30:00+00:00"
   },
   "scanner": {
    "status": "working",
@@ -14820,7 +14820,7 @@
   "entry": {
    "status": "idle",
    "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-08T08:00:00+00:00"
+   "t": "2026-12-08T08:30:00+00:00"
   },
   "oracle": {
    "status": "working",
@@ -14839,8 +14839,8 @@
   },
   "risk": {
    "status": "working",
-   "text": "Skipped TAL: one share of TAL costs $9.56, more than your cash limit (cash $4.87 in trader/portfolio.json minus the $4.76 buffer = $0.11 / 9.56). No order.",
-   "t": "2026-12-07T15:10:01+00:00"
+   "text": "Limits resized to your $46.28 account: $1.39 a trade, $4.63 a day, orders up to $41.65.",
+   "t": "2026-12-08T08:30:00+00:00"
   }
  },
  "seen_day": "2026-12-08",
@@ -14882,10 +14882,6 @@
   "start": 47.59
  },
  "equity_history": [
-  {
-   "t": "2026-11-19T17:10:00+00:00",
-   "eq": 51.44
-  },
   {
    "t": "2026-11-19T17:15:00+00:00",
    "eq": 51.47
@@ -18081,6 +18077,10 @@
   {
    "t": "2026-12-08T03:00:00+00:00",
    "eq": 46.3
+  },
+  {
+   "t": "2026-12-08T08:30:00+00:00",
+   "eq": 46.28
   }
  ],
  "charts": {

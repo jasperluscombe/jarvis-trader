@@ -13310,71 +13310,6 @@
  ],
  "events": [
   {
-   "t": "2026-12-07T15:15:00+00:00",
-   "bot": "entry",
-   "text": "QMCO broke out 20 min ago: too late to chase."
-  },
-  {
-   "t": "2026-12-07T15:15:00+00:00",
-   "bot": "entry",
-   "text": "VITL broke out at $9.34 (10:05 AM)."
-  },
-  {
-   "t": "2026-12-07T15:15:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on VITL: not in play (it's up 3.3% on the day, I need 4%; opening volume is 0.4x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-07T15:15:00+00:00",
-   "bot": "entry",
-   "text": "LFTO broke out at $24.85 (10:00 AM)."
-  },
-  {
-   "t": "2026-12-07T15:15:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on LFTO: not in play (it's up 2.4% on the day, I need 4%; opening volume is 0.2x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-07T15:20:00+00:00",
-   "bot": "entry",
-   "text": "NVDA broke out at $130.41 (10:20 AM)."
-  },
-  {
-   "t": "2026-12-07T15:20:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on NVDA: not in play (it's up -6.0% on the day, I need 4%)."
-  },
-  {
-   "t": "2026-12-07T15:25:00+00:00",
-   "bot": "entry",
-   "text": "BNAI broke out at $13.24 (10:25 AM)."
-  },
-  {
-   "t": "2026-12-07T15:25:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on BNAI: not in play (opening volume is 0.5x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-07T15:25:00+00:00",
-   "bot": "entry",
-   "text": "WYFI broke out 35 min ago: too late to chase."
-  },
-  {
-   "t": "2026-12-07T15:25:00+00:00",
-   "bot": "entry",
-   "text": "SKM broke out 30 min ago: too late to chase."
-  },
-  {
-   "t": "2026-12-07T15:35:00+00:00",
-   "bot": "entry",
-   "text": "BYND broke out at $8.34 (10:35 AM)."
-  },
-  {
-   "t": "2026-12-07T15:35:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on BYND: not in play (it broke out after 10:30 New York)."
-  },
-  {
    "t": "2026-12-07T20:55:00+00:00",
    "bot": "broker",
    "text": "Sell order for 3 UPWK sent but not filled yet (status new). I'll check again."
@@ -13708,6 +13643,71 @@
    "t": "2026-12-08T14:55:00+00:00",
    "bot": "jarvis",
    "text": "Passed on CLBT: not in play (it's up 3.0% on the day, I need 4%; opening volume is 0.8x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T15:00:00+00:00",
+   "bot": "entry",
+   "text": "CMCSA broke out at $27.11 (10:00 AM)."
+  },
+  {
+   "t": "2026-12-08T15:00:00+00:00",
+   "bot": "oracle",
+   "text": "CMCSA: target first 0%, stop first 1%, neither 99% (5000 replays). History: 35 fired, 1 won, 7 lost."
+  },
+  {
+   "t": "2026-12-08T15:00:00+00:00",
+   "bot": "risk",
+   "text": "Skipped CMCSA: one share of CMCSA costs $27.11, more than your cash limit (cash $25.92 in trader/portfolio.json minus the $4.63 buffer = $21.29 / 27.11). No order."
+  },
+  {
+   "t": "2026-12-08T15:00:00+00:00",
+   "bot": "entry",
+   "text": "DBX broke out at $39.14 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T15:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on DBX: not in play (it's up 3.0% on the day, I need 4%; opening volume is 1.4x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T15:00:00+00:00",
+   "bot": "entry",
+   "text": "PATH broke out at $10.64 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T15:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on PATH: not in play (it's up 3.1% on the day, I need 4%; opening volume is 0.6x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T15:00:00+00:00",
+   "bot": "entry",
+   "text": "PD broke out at $17.40 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T15:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on PD: not in play (it's up 3.1% on the day, I need 4%; opening volume is 0.6x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T15:00:00+00:00",
+   "bot": "entry",
+   "text": "PEGA broke out at $29.35 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T15:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on PEGA: not in play (it's up 2.2% on the day, I need 4%; opening volume is 0.7x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T15:00:00+00:00",
+   "bot": "entry",
+   "text": "BBWI broke out at $17.49 (9:55 AM)."
+  },
+  {
+   "t": "2026-12-08T15:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on BBWI: not in play (it's up 2.7% on the day, I need 4%; opening volume is 0.5x normal, I need 1.5x)."
   }
  ],
  "trades": [
@@ -14874,28 +14874,34 @@
   "OCTV": "triggered",
   "NIQ": "triggered",
   "KVYO": "triggered",
-  "CLBT": "triggered"
+  "CLBT": "triggered",
+  "CMCSA": "triggered",
+  "DBX": "triggered",
+  "PATH": "triggered",
+  "PD": "triggered",
+  "PEGA": "triggered",
+  "BBWI": "triggered"
  },
  "bots": {
   "jarvis": {
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-08T14:55:00+00:00"
+   "t": "2026-12-08T15:00:00+00:00"
   },
   "scanner": {
    "status": "working",
    "text": "30 of 789 liquid stocks are up 3% or more right now.",
-   "t": "2026-12-08T14:55:00+00:00"
+   "t": "2026-12-08T15:00:00+00:00"
   },
   "entry": {
    "status": "working",
-   "text": "Checked 17 charts at 9:55 AM New York: 7 breakouts.",
-   "t": "2026-12-08T14:55:00+00:00"
+   "text": "Checked 15 charts at 10:00 AM New York: 6 breakouts.",
+   "t": "2026-12-08T15:00:00+00:00"
   },
   "oracle": {
    "status": "working",
-   "text": "SAIL: target first 0%, stop first 1%, neither 99% (5000 replays). History: 37 fired, 3 won, 8 lost.",
-   "t": "2026-12-08T14:50:00+00:00"
+   "text": "CMCSA: target first 0%, stop first 1%, neither 99% (5000 replays). History: 35 fired, 1 won, 7 lost.",
+   "t": "2026-12-08T15:00:00+00:00"
   },
   "broker": {
    "status": "working",
@@ -14909,8 +14915,8 @@
   },
   "risk": {
    "status": "working",
-   "text": "Skipped SAIL: one share risks $2.07 (entry 26.48 minus stop 24.41), more than your $1.39 max loss per trade. No order. Skip this trade, or plan a closer stop with trader-exit.",
-   "t": "2026-12-08T14:50:00+00:00"
+   "text": "Skipped CMCSA: one share of CMCSA costs $27.11, more than your cash limit (cash $25.92 in trader/portfolio.json minus the $4.63 buffer = $21.29 / 27.11). No order.",
+   "t": "2026-12-08T15:00:00+00:00"
   }
  },
  "seen_day": "2026-12-08",
@@ -14952,10 +14958,6 @@
   "start": 47.59
  },
  "equity_history": [
-  {
-   "t": "2026-11-19T17:25:01+00:00",
-   "eq": 51.7
-  },
   {
    "t": "2026-11-19T17:35:00+00:00",
    "eq": 51.94
@@ -18151,11 +18153,15 @@
   {
    "t": "2026-12-08T14:55:00+00:00",
    "eq": 45.95
+  },
+  {
+   "t": "2026-12-08T15:00:00+00:00",
+   "eq": 45.67
   }
  ],
  "charts": {
   "date": "2026-12-08",
-  "updated": "2026-12-08T14:55:00+00:00",
+  "updated": "2026-12-08T15:00:00+00:00",
   "symbols": {
    "HNRG": {
     "bars": [
@@ -18195,11 +18201,18 @@
       10.02
      ],
      [
-      1796741717,
+      1796741700,
+      9.98,
       10.05,
-      10.05,
-      10.05,
-      10.05
+      9.82,
+      9.88
+     ],
+     [
+      1796742014,
+      9.91,
+      9.91,
+      9.91,
+      9.91
      ]
     ],
     "or_high": 9.94,
@@ -18262,11 +18275,18 @@
       651.16
      ],
      [
-      1796741720,
-      651.34,
-      651.34,
-      651.34,
-      651.34
+      1796741700,
+      651.13,
+      651.58,
+      647.45,
+      647.45
+     ],
+     [
+      1796742026,
+      648.2,
+      648.2,
+      648.2,
+      648.2
      ]
     ],
     "or_high": 649.92,
@@ -18292,8 +18312,8 @@
      ],
      [
       1796740800,
-      724.26,
-      724.51,
+      724.27,
+      724.52,
       723.68,
       724.41
      ],
@@ -18312,14 +18332,21 @@
       725.4
      ],
      [
-      1796741720,
-      725.51,
-      725.51,
-      725.51,
-      725.51
+      1796741700,
+      725.41,
+      725.6,
+      722.86,
+      722.86
+     ],
+     [
+      1796742018,
+      722.98,
+      722.98,
+      722.98,
+      722.98
      ]
     ],
-    "or_high": 724.51,
+    "or_high": 724.52,
     "or_low": 722.05,
     "plans": [],
     "fills": []
@@ -18362,11 +18389,18 @@
       360.52
      ],
      [
-      1796741721,
-      360.65,
-      360.65,
-      360.65,
-      360.65
+      1796741700,
+      360.52,
+      361.29,
+      356.55,
+      356.6
+     ],
+     [
+      1796742019,
+      356.48,
+      356.48,
+      356.48,
+      356.48
      ]
     ],
     "or_high": 361.18,
@@ -18412,11 +18446,18 @@
       131.82
      ],
      [
-      1796741721,
-      132.17,
-      132.17,
-      132.17,
-      132.17
+      1796741700,
+      131.88,
+      132.28,
+      130.15,
+      130.77
+     ],
+     [
+      1796742027,
+      131.05,
+      131.05,
+      131.05,
+      131.05
      ]
     ],
     "or_high": 132.93,
@@ -18462,11 +18503,18 @@
       352.77
      ],
      [
-      1796741720,
-      352.34,
-      352.34,
-      352.34,
-      352.34
+      1796741700,
+      352.36,
+      352.77,
+      351.68,
+      351.74
+     ],
+     [
+      1796742027,
+      352.26,
+      352.26,
+      352.26,
+      352.26
      ]
     ],
     "or_high": 352.9,
@@ -18492,7 +18540,7 @@
      ],
      [
       1796740800,
-      28.06,
+      28.02,
       28.06,
       27.99,
       28.01
@@ -18512,11 +18560,18 @@
       27.92
      ],
      [
-      1796741721,
+      1796741700,
+      27.93,
+      28.09,
       27.92,
-      27.92,
-      27.92,
-      27.92
+      28.09
+     ],
+     [
+      1796742015,
+      28.08,
+      28.08,
+      28.08,
+      28.08
      ]
     ],
     "or_high": 28.17,
@@ -18542,7 +18597,7 @@
      ],
      [
       1796740800,
-      34.27,
+      34.26,
       34.29,
       34.26,
       34.26
@@ -18562,11 +18617,18 @@
       34.2
      ],
      [
-      1796741719,
+      1796741700,
       34.2,
+      34.33,
       34.2,
-      34.2,
-      34.2
+      34.32
+     ],
+     [
+      1796742015,
+      34.33,
+      34.33,
+      34.33,
+      34.33
      ]
     ],
     "or_high": 34.36,
@@ -18597,42 +18659,42 @@
   "TSLA": {
    "status": "waiting",
    "level": 361.18,
-   "last": 360.52,
-   "vs": -0.18,
-   "reason": "last close $360.52 (9:50 bar), $0.66 under the range high $361.18 (-0.18%)",
-   "t": "2026-12-08T14:55:00+00:00"
+   "last": 356.6,
+   "vs": -1.27,
+   "reason": "last close $356.60 (9:55 bar), $4.58 under the range high $361.18 (-1.27%)",
+   "t": "2026-12-08T15:00:00+00:00"
   },
   "NVDA": {
    "status": "waiting",
    "level": 132.93,
-   "last": 131.82,
-   "vs": -0.83,
-   "reason": "last close $131.82 (9:50 bar), $1.10 under the range high $132.93 (-0.83%)",
-   "t": "2026-12-08T14:55:00+00:00"
+   "last": 130.77,
+   "vs": -1.63,
+   "reason": "last close $130.77 (9:55 bar), $2.16 under the range high $132.93 (-1.63%)",
+   "t": "2026-12-08T15:00:00+00:00"
   },
   "AAPL": {
    "status": "waiting",
    "level": 352.9,
-   "last": 352.77,
-   "vs": -0.04,
-   "reason": "last close $352.77 (9:50 bar), $0.13 under the range high $352.90 (-0.04%)",
-   "t": "2026-12-08T14:55:00+00:00"
+   "last": 351.74,
+   "vs": -0.33,
+   "reason": "last close $351.74 (9:55 bar), $1.16 under the range high $352.90 (-0.33%)",
+   "t": "2026-12-08T15:00:00+00:00"
   },
   "PSQ": {
    "status": "waiting",
    "level": 28.17,
-   "last": 27.92,
-   "vs": -0.9,
-   "reason": "last close $27.92 (9:50 bar), $0.25 under the range high $28.17 (-0.90%)",
-   "t": "2026-12-08T14:55:00+00:00"
+   "last": 28.09,
+   "vs": -0.28,
+   "reason": "last close $28.09 (9:55 bar), $0.08 under the range high $28.17 (-0.28%)",
+   "t": "2026-12-08T15:00:00+00:00"
   },
   "SH": {
    "status": "waiting",
    "level": 34.36,
-   "last": 34.23,
-   "vs": -0.38,
-   "reason": "last close $34.23 (9:45 bar), $0.13 under the range high $34.36 (-0.38%)",
-   "t": "2026-12-08T14:55:00+00:00"
+   "last": 34.32,
+   "vs": -0.12,
+   "reason": "last close $34.32 (9:55 bar), $0.04 under the range high $34.36 (-0.12%)",
+   "t": "2026-12-08T15:00:00+00:00"
   },
   "HNRG": {
    "status": "triggered",
@@ -18651,12 +18713,12 @@
    "t": "2026-12-08T14:50:00+00:00"
   },
   "CMCSA": {
-   "status": "waiting",
+   "status": "triggered",
    "level": 27.08,
-   "last": 27.08,
-   "vs": 0.0,
-   "reason": "last close $27.08 (9:50 bar), $0.00 under the range high $27.08 (+0.00%)",
-   "t": "2026-12-08T14:55:00+00:00"
+   "last": 27.11,
+   "vs": 0.11,
+   "reason": "the 9:55 bar closed above the range high",
+   "t": "2026-12-08T15:00:00+00:00"
   },
   "FSLY": {
    "status": "triggered",
@@ -18701,10 +18763,10 @@
   "INFY": {
    "status": "waiting",
    "level": 13.76,
-   "last": 13.71,
-   "vs": -0.33,
-   "reason": "last close $13.71 (9:50 bar), $0.05 under the range high $13.76 (-0.33%)",
-   "t": "2026-12-08T14:55:00+00:00"
+   "last": 13.72,
+   "vs": -0.29,
+   "reason": "last close $13.72 (9:55 bar), $0.04 under the range high $13.76 (-0.29%)",
+   "t": "2026-12-08T15:00:00+00:00"
   },
   "SONO": {
    "status": "waiting",
@@ -18717,10 +18779,10 @@
   "WNC": {
    "status": "waiting",
    "level": 13.0,
-   "last": 11.79,
-   "vs": -9.28,
-   "reason": "last close $11.79 (9:45 bar), $1.21 under the range high $13.00 (-9.28%)",
-   "t": "2026-12-08T14:50:00+00:00"
+   "last": 11.74,
+   "vs": -9.65,
+   "reason": "last close $11.74 (9:55 bar), $1.26 under the range high $13.00 (-9.65%)",
+   "t": "2026-12-08T15:00:00+00:00"
   },
   "S": {
    "status": "triggered",
@@ -18733,10 +18795,10 @@
   "TAL": {
    "status": "waiting",
    "level": 9.75,
-   "last": 9.75,
-   "vs": 0.0,
-   "reason": "last close $9.75 (9:50 bar), $0.00 under the range high $9.75 (+0.00%)",
-   "t": "2026-12-08T14:55:00+00:00"
+   "last": 9.74,
+   "vs": -0.05,
+   "reason": "last close $9.74 (9:55 bar), $0.01 under the range high $9.75 (-0.05%)",
+   "t": "2026-12-08T15:00:00+00:00"
   },
   "MNTN": {
    "status": "waiting",
@@ -18805,10 +18867,10 @@
   "BILI": {
    "status": "waiting",
    "level": 12.32,
-   "last": 12.31,
-   "vs": -0.08,
-   "reason": "last close $12.31 (9:50 bar), $0.01 under the range high $12.32 (-0.08%)",
-   "t": "2026-12-08T14:55:00+00:00"
+   "last": 12.3,
+   "vs": -0.2,
+   "reason": "last close $12.30 (9:55 bar), $0.02 under the range high $12.32 (-0.20%)",
+   "t": "2026-12-08T15:00:00+00:00"
   },
   "NTSK": {
    "status": "triggered",
@@ -18929,6 +18991,46 @@
    "vs": 0.8,
    "reason": "the 9:45 bar closed above the range high",
    "t": "2026-12-08T14:55:00+00:00"
+  },
+  "DBX": {
+   "status": "triggered",
+   "level": 38.94,
+   "last": 39.37,
+   "vs": 1.1,
+   "reason": "the 9:45 bar closed above the range high",
+   "t": "2026-12-08T15:00:00+00:00"
+  },
+  "PATH": {
+   "status": "triggered",
+   "level": 10.6,
+   "last": 10.65,
+   "vs": 0.42,
+   "reason": "the 9:45 bar closed above the range high",
+   "t": "2026-12-08T15:00:00+00:00"
+  },
+  "PD": {
+   "status": "triggered",
+   "level": 17.27,
+   "last": 17.37,
+   "vs": 0.58,
+   "reason": "the 9:45 bar closed above the range high",
+   "t": "2026-12-08T15:00:00+00:00"
+  },
+  "PEGA": {
+   "status": "triggered",
+   "level": 29.3,
+   "last": 29.6,
+   "vs": 1.04,
+   "reason": "the 9:45 bar closed above the range high",
+   "t": "2026-12-08T15:00:00+00:00"
+  },
+  "BBWI": {
+   "status": "triggered",
+   "level": 17.46,
+   "last": 17.57,
+   "vs": 0.63,
+   "reason": "the 9:50 bar closed above the range high",
+   "t": "2026-12-08T15:00:00+00:00"
   }
  },
  "telegram_health": {
@@ -19107,218 +19209,218 @@
   }
  ],
  "movers": {
-  "t": "2026-12-08T14:55:00+00:00",
+  "t": "2026-12-08T15:00:00+00:00",
   "checked": 789,
   "rows": [
    {
     "symbol": "HNRG",
-    "price": 9.98,
+    "price": 9.9,
     "prev_close": 8.95,
-    "gain_pct": 11.51,
-    "volume": 228389
+    "gain_pct": 10.61,
+    "volume": 327139
    },
    {
     "symbol": "SAIL",
-    "price": 26.26,
+    "price": 26.0,
     "prev_close": 23.57,
-    "gain_pct": 11.41,
-    "volume": 4951145
+    "gain_pct": 10.31,
+    "volume": 5333085
    },
    {
     "symbol": "CMCSA",
-    "price": 27.09,
+    "price": 27.11,
     "prev_close": 25.16,
-    "gain_pct": 7.65,
-    "volume": 9175233
-   },
-   {
-    "symbol": "FIVN",
-    "price": 27.88,
-    "prev_close": 26.08,
-    "gain_pct": 6.89,
-    "volume": 197902
+    "gain_pct": 7.74,
+    "volume": 9740921
    },
    {
     "symbol": "FSLY",
-    "price": 20.19,
+    "price": 20.23,
     "prev_close": 18.91,
-    "gain_pct": 6.77,
-    "volume": 452630
+    "gain_pct": 7.01,
+    "volume": 557539
    },
    {
-    "symbol": "ZETA",
-    "price": 35.68,
-    "prev_close": 33.55,
-    "gain_pct": 6.35,
-    "volume": 331992
-   },
-   {
-    "symbol": "BB",
-    "price": 10.81,
-    "prev_close": 10.23,
-    "gain_pct": 5.62,
-    "volume": 1629680
+    "symbol": "FIVN",
+    "price": 27.73,
+    "prev_close": 26.08,
+    "gain_pct": 6.31,
+    "volume": 209819
    },
    {
     "symbol": "RPD",
-    "price": 18.4,
+    "price": 18.56,
     "prev_close": 17.48,
-    "gain_pct": 5.26,
-    "volume": 116487
-   },
-   {
-    "symbol": "S",
-    "price": 33.88,
-    "prev_close": 32.21,
-    "gain_pct": 5.17,
-    "volume": 2440962
+    "gain_pct": 6.18,
+    "volume": 133925
    },
    {
     "symbol": "ATEN",
-    "price": 38.55,
+    "price": 38.83,
     "prev_close": 36.66,
-    "gain_pct": 5.16,
-    "volume": 228514
+    "gain_pct": 5.92,
+    "volume": 275897
    },
    {
-    "symbol": "CRTO",
-    "price": 23.38,
-    "prev_close": 22.36,
-    "gain_pct": 4.56,
-    "volume": 211761
-   },
-   {
-    "symbol": "FRSH",
-    "price": 13.17,
-    "prev_close": 12.62,
-    "gain_pct": 4.36,
-    "volume": 172873
-   },
-   {
-    "symbol": "SMWB",
-    "price": 8.46,
-    "prev_close": 8.11,
-    "gain_pct": 4.32,
-    "volume": 225891
+    "symbol": "S",
+    "price": 33.91,
+    "prev_close": 32.22,
+    "gain_pct": 5.26,
+    "volume": 2900721
    },
    {
     "symbol": "ASAN",
-    "price": 9.35,
-    "prev_close": 8.96,
-    "gain_pct": 4.3,
-    "volume": 287041
+    "price": 9.37,
+    "prev_close": 8.95,
+    "gain_pct": 4.64,
+    "volume": 382622
    },
    {
-    "symbol": "ZIP",
-    "price": 6.68,
-    "prev_close": 6.41,
-    "gain_pct": 4.21,
-    "volume": 117468
+    "symbol": "ZETA",
+    "price": 35.09,
+    "prev_close": 33.54,
+    "gain_pct": 4.62,
+    "volume": 391063
+   },
+   {
+    "symbol": "BB",
+    "price": 10.68,
+    "prev_close": 10.24,
+    "gain_pct": 4.3,
+    "volume": 1977287
+   },
+   {
+    "symbol": "FIG",
+    "price": 17.98,
+    "prev_close": 17.25,
+    "gain_pct": 4.23,
+    "volume": 866256
+   },
+   {
+    "symbol": "CRTO",
+    "price": 23.29,
+    "prev_close": 22.36,
+    "gain_pct": 4.16,
+    "volume": 231246
+   },
+   {
+    "symbol": "FRSH",
+    "price": 13.14,
+    "prev_close": 12.62,
+    "gain_pct": 4.16,
+    "volume": 255766
    },
    {
     "symbol": "OCTV",
     "price": 22.91,
     "prev_close": 22.0,
-    "gain_pct": 4.14,
-    "volume": 109592
+    "gain_pct": 4.11,
+    "volume": 120686
+   },
+   {
+    "symbol": "NIQ",
+    "price": 18.11,
+    "prev_close": 17.4,
+    "gain_pct": 4.08,
+    "volume": 56732
    },
    {
     "symbol": "INFY",
     "price": 13.71,
     "prev_close": 13.18,
     "gain_pct": 4.06,
-    "volume": 2359050
+    "volume": 2594555
    },
    {
-    "symbol": "SBH",
-    "price": 18.48,
-    "prev_close": 17.78,
-    "gain_pct": 3.94,
-    "volume": 164392
+    "symbol": "WNC",
+    "price": 11.87,
+    "prev_close": 11.41,
+    "gain_pct": 3.99,
+    "volume": 159109
    },
    {
     "symbol": "TAL",
-    "price": 9.75,
+    "price": 9.74,
     "prev_close": 9.4,
-    "gain_pct": 3.72,
-    "volume": 457838
+    "gain_pct": 3.67,
+    "volume": 517624
    },
    {
-    "symbol": "BLZE",
-    "price": 9.11,
-    "prev_close": 8.79,
+    "symbol": "DBX",
+    "price": 39.39,
+    "prev_close": 38.01,
     "gain_pct": 3.63,
-    "volume": 70524
-   },
-   {
-    "symbol": "NIQ",
-    "price": 18.02,
-    "prev_close": 17.4,
-    "gain_pct": 3.56,
-    "volume": 48043
-   },
-   {
-    "symbol": "FIG",
-    "price": 17.85,
-    "prev_close": 17.25,
-    "gain_pct": 3.48,
-    "volume": 761458
-   },
-   {
-    "symbol": "AVPT",
-    "price": 18.69,
-    "prev_close": 18.08,
-    "gain_pct": 3.4,
-    "volume": 81611
-   },
-   {
-    "symbol": "BILI",
-    "price": 12.31,
-    "prev_close": 11.91,
-    "gain_pct": 3.36,
-    "volume": 420794
-   },
-   {
-    "symbol": "SONO",
-    "price": 19.65,
-    "prev_close": 19.02,
-    "gain_pct": 3.31,
-    "volume": 220980
+    "volume": 570120
    },
    {
     "symbol": "TTD",
-    "price": 14.66,
+    "price": 14.69,
     "prev_close": 14.19,
-    "gain_pct": 3.31,
-    "volume": 1356543
+    "gain_pct": 3.52,
+    "volume": 1628465
    },
    {
-    "symbol": "NTSK",
-    "price": 36.08,
-    "prev_close": 34.96,
-    "gain_pct": 3.2,
-    "volume": 1820091
+    "symbol": "PATH",
+    "price": 10.66,
+    "prev_close": 10.32,
+    "gain_pct": 3.29,
+    "volume": 1716196
+   },
+   {
+    "symbol": "BILI",
+    "price": 12.3,
+    "prev_close": 11.91,
+    "gain_pct": 3.27,
+    "volume": 460429
    },
    {
     "symbol": "KVYO",
-    "price": 23.4,
+    "price": 23.42,
     "prev_close": 22.68,
+    "gain_pct": 3.26,
+    "volume": 203890
+   },
+   {
+    "symbol": "NTSK",
+    "price": 36.1,
+    "prev_close": 34.96,
+    "gain_pct": 3.26,
+    "volume": 2069566
+   },
+   {
+    "symbol": "SBH",
+    "price": 18.35,
+    "prev_close": 17.77,
+    "gain_pct": 3.26,
+    "volume": 237821
+   },
+   {
+    "symbol": "PD",
+    "price": 17.42,
+    "prev_close": 16.88,
+    "gain_pct": 3.2,
+    "volume": 178708
+   },
+   {
+    "symbol": "PEGA",
+    "price": 29.65,
+    "prev_close": 28.73,
+    "gain_pct": 3.2,
+    "volume": 58675
+   },
+   {
+    "symbol": "AVPT",
+    "price": 18.66,
+    "prev_close": 18.08,
+    "gain_pct": 3.18,
+    "volume": 103300
+   },
+   {
+    "symbol": "BBWI",
+    "price": 17.57,
+    "prev_close": 17.03,
     "gain_pct": 3.17,
-    "volume": 165040
-   },
-   {
-    "symbol": "CLBT",
-    "price": 11.95,
-    "prev_close": 11.58,
-    "gain_pct": 3.16,
-    "volume": 93385
-   },
-   {
-    "symbol": "APPS",
-    "price": 7.32,
-    "prev_close": 7.1,
-    "gain_pct": 3.1,
-    "volume": 199029
+    "volume": 319027
    }
   ]
  },
@@ -28299,6 +28401,102 @@
    "rvol": 0.81,
    "in_play": false,
    "why": "it's up 3.0% on the day, I need 4%; opening volume is 0.8x normal, I need 1.5x",
+   "took": false
+  },
+  {
+   "date": "2026-12-08",
+   "t": "2026-12-08T15:00:00+00:00",
+   "symbol": "CMCSA",
+   "time": "10:00 AM",
+   "price": 27.11,
+   "or_high": 27.08,
+   "or_low": 26.12,
+   "prev_close": 25.16,
+   "gain_pct": 7.75,
+   "stop_pct": 3.65,
+   "rvol": 4.28,
+   "in_play": true,
+   "why": "",
+   "took": false
+  },
+  {
+   "date": "2026-12-08",
+   "t": "2026-12-08T15:00:00+00:00",
+   "symbol": "DBX",
+   "time": "9:50 AM",
+   "price": 39.14,
+   "or_high": 38.94,
+   "or_low": 37.87,
+   "prev_close": 38.01,
+   "gain_pct": 2.97,
+   "stop_pct": 3.24,
+   "rvol": 1.35,
+   "in_play": false,
+   "why": "it's up 3.0% on the day, I need 4%; opening volume is 1.4x normal, I need 1.5x",
+   "took": false
+  },
+  {
+   "date": "2026-12-08",
+   "t": "2026-12-08T15:00:00+00:00",
+   "symbol": "PATH",
+   "time": "9:50 AM",
+   "price": 10.64,
+   "or_high": 10.6,
+   "or_low": 10.24,
+   "prev_close": 10.32,
+   "gain_pct": 3.1,
+   "stop_pct": 3.76,
+   "rvol": 0.59,
+   "in_play": false,
+   "why": "it's up 3.1% on the day, I need 4%; opening volume is 0.6x normal, I need 1.5x",
+   "took": false
+  },
+  {
+   "date": "2026-12-08",
+   "t": "2026-12-08T15:00:00+00:00",
+   "symbol": "PD",
+   "time": "9:50 AM",
+   "price": 17.4,
+   "or_high": 17.27,
+   "or_low": 16.65,
+   "prev_close": 16.88,
+   "gain_pct": 3.08,
+   "stop_pct": 4.31,
+   "rvol": 0.64,
+   "in_play": false,
+   "why": "it's up 3.1% on the day, I need 4%; opening volume is 0.6x normal, I need 1.5x",
+   "took": false
+  },
+  {
+   "date": "2026-12-08",
+   "t": "2026-12-08T15:00:00+00:00",
+   "symbol": "PEGA",
+   "time": "9:50 AM",
+   "price": 29.35,
+   "or_high": 29.3,
+   "or_low": 28.73,
+   "prev_close": 28.73,
+   "gain_pct": 2.16,
+   "stop_pct": 2.11,
+   "rvol": 0.68,
+   "in_play": false,
+   "why": "it's up 2.2% on the day, I need 4%; opening volume is 0.7x normal, I need 1.5x",
+   "took": false
+  },
+  {
+   "date": "2026-12-08",
+   "t": "2026-12-08T15:00:00+00:00",
+   "symbol": "BBWI",
+   "time": "9:55 AM",
+   "price": 17.49,
+   "or_high": 17.46,
+   "or_low": 17.03,
+   "prev_close": 17.03,
+   "gain_pct": 2.7,
+   "stop_pct": 2.63,
+   "rvol": 0.45,
+   "in_play": false,
+   "why": "it's up 2.7% on the day, I need 4%; opening volume is 0.5x normal, I need 1.5x",
    "took": false
   }
  ],

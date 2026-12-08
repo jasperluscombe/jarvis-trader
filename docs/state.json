@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-08T14:45:00+00:00",
- "updated_local": "Wed 9 Dec 1:15 AM",
+ "updated_utc": "2026-12-08T14:50:00+00:00",
+ "updated_local": "Wed 9 Dec 1:20 AM",
  "timezone": "Adelaide",
  "tz": "Australia/Adelaide",
  "mode": "PAPER",
@@ -8,7 +8,7 @@
  "auto_trade": true,
  "account": {
   "equity": 46.28,
-  "cash": 46.28,
+  "cash": 26.14,
   "day_pl": 0.0,
   "start": 50.0
  },
@@ -348,8 +348,8 @@
   "flat_by": "15:55"
  },
  "today": {
-  "trades": 0,
-  "risk_used": 0
+  "trades": 1,
+  "risk_used": 1.38
  },
  "goals": {
   "day_pl": 0.0,
@@ -1970,14 +1970,74 @@
   "avg_loss": -0.54,
   "best": 1.92,
   "worst": -1.45,
-  "auto": 46,
+  "auto": 47,
   "ideas": 60,
   "passed": 15
  },
  "charts": {
   "date": "2026-12-08",
-  "updated": "2026-12-08T14:45:00+00:00",
+  "updated": "2026-12-08T14:50:00+00:00",
   "symbols": {
+   "HNRG": {
+    "bars": [
+     [
+      1796740200,
+      9.58,
+      9.84,
+      9.38,
+      9.68
+     ],
+     [
+      1796740500,
+      9.84,
+      9.84,
+      9.6,
+      9.67
+     ],
+     [
+      1796740800,
+      9.65,
+      9.94,
+      9.65,
+      9.93
+     ],
+     [
+      1796741100,
+      9.93,
+      10.07,
+      9.82,
+      10.07
+     ],
+     [
+      1796741430,
+      10.18,
+      10.18,
+      10.18,
+      10.18
+     ]
+    ],
+    "or_high": 9.94,
+    "or_low": 9.38,
+    "plans": [
+     {
+      "entry": 10.07,
+      "stop": 9.38,
+      "target": 11.45,
+      "t": "2026-12-08T14:50:00+00:00",
+      "source": "auto: medium confidence"
+     }
+    ],
+    "fills": [
+     {
+      "symbol": "HNRG",
+      "side": "buy",
+      "price": 10.18,
+      "qty": 2.0,
+      "t": "2026-12-08T14:50:22.098485Z",
+      "type": "market"
+     }
+    ]
+   },
    "QQQ": {
     "bars": [
      [
@@ -2002,11 +2062,18 @@
       649.77
      ],
      [
-      1796741123,
-      649.64,
-      649.64,
-      649.64,
-      649.64
+      1796741100,
+      649.83,
+      651.03,
+      649.34,
+      650.92
+     ],
+     [
+      1796741434,
+      651.75,
+      651.75,
+      651.75,
+      651.75
      ]
     ],
     "or_high": 649.92,
@@ -2019,8 +2086,8 @@
      [
       1796740200,
       722.79,
-      724.03,
-      722.07,
+      724.04,
+      722.05,
       723.37
      ],
      [
@@ -2038,15 +2105,22 @@
       724.41
      ],
      [
-      1796741122,
-      724.34,
-      724.34,
-      724.34,
-      724.34
+      1796741100,
+      724.44,
+      725.05,
+      722.1,
+      725.04
+     ],
+     [
+      1796741428,
+      725.44,
+      725.44,
+      725.44,
+      725.44
      ]
     ],
     "or_high": 724.51,
-    "or_low": 722.07,
+    "or_low": 722.05,
     "plans": [],
     "fills": []
    },
@@ -2074,11 +2148,18 @@
       360.95
      ],
      [
-      1796741117,
-      361.09,
-      361.09,
-      361.09,
-      361.09
+      1796741100,
+      360.95,
+      362.4,
+      359.0,
+      359.18
+     ],
+     [
+      1796741435,
+      358.93,
+      358.93,
+      358.93,
+      358.93
      ]
     ],
     "or_high": 361.18,
@@ -2110,11 +2191,18 @@
       131.47
      ],
      [
-      1796741123,
-      131.24,
-      131.24,
-      131.24,
-      131.24
+      1796741100,
+      131.49,
+      131.99,
+      130.62,
+      131.61
+     ],
+     [
+      1796741433,
+      131.69,
+      131.69,
+      131.69,
+      131.69
      ]
     ],
     "or_high": 132.93,
@@ -2146,11 +2234,18 @@
       352.23
      ],
      [
-      1796741123,
-      352.3,
-      352.3,
-      352.3,
-      352.3
+      1796741100,
+      352.23,
+      352.88,
+      352.07,
+      352.81
+     ],
+     [
+      1796741434,
+      352.79,
+      352.79,
+      352.79,
+      352.79
      ]
     ],
     "or_high": 352.9,
@@ -2162,7 +2257,7 @@
     "bars": [
      [
       1796740200,
-      28.15,
+      28.14,
       28.17,
       28.05,
       28.07
@@ -2182,11 +2277,18 @@
       28.01
      ],
      [
-      1796741123,
+      1796741100,
+      27.98,
       28.0,
-      28.0,
-      28.0,
-      28.0
+      27.94,
+      27.94
+     ],
+     [
+      1796741435,
+      27.9,
+      27.9,
+      27.9,
+      27.9
      ]
     ],
     "or_high": 28.17,
@@ -2218,11 +2320,18 @@
       34.26
      ],
      [
-      1796741116,
+      1796741100,
+      34.24,
       34.26,
-      34.26,
-      34.26,
-      34.26
+      34.22,
+      34.23
+     ],
+     [
+      1796741432,
+      34.21,
+      34.21,
+      34.21,
+      34.21
      ]
     ],
     "or_high": 34.36,
@@ -2235,70 +2344,70 @@
  "focus": [
   {
    "symbol": "QQQ",
-   "status": "waiting",
+   "status": "triggered",
    "level": 649.92,
-   "last": 649.77,
-   "vs": -0.02,
-   "reason": "last close $649.77 (9:40 bar), $0.15 under the range high $649.92 (-0.02%)",
-   "t": "2026-12-08T14:45:00+00:00"
+   "last": 650.92,
+   "vs": 0.15,
+   "reason": "the 9:45 bar closed above the range high",
+   "t": "2026-12-08T14:50:00+00:00"
   },
   {
    "symbol": "SPY",
-   "status": "waiting",
+   "status": "triggered",
    "level": 724.51,
-   "last": 724.41,
-   "vs": -0.01,
-   "reason": "last close $724.41 (9:40 bar), $0.10 under the range high $724.51 (-0.01%)",
-   "t": "2026-12-08T14:45:00+00:00"
+   "last": 725.04,
+   "vs": 0.07,
+   "reason": "the 9:45 bar closed above the range high",
+   "t": "2026-12-08T14:50:00+00:00"
   },
   {
    "symbol": "TSLA",
    "status": "waiting",
    "level": 361.18,
-   "last": 360.95,
-   "vs": -0.07,
-   "reason": "last close $360.95 (9:40 bar), $0.23 under the range high $361.18 (-0.07%)",
-   "t": "2026-12-08T14:45:00+00:00"
+   "last": 359.18,
+   "vs": -0.55,
+   "reason": "last close $359.18 (9:45 bar), $2.00 under the range high $361.18 (-0.55%)",
+   "t": "2026-12-08T14:50:00+00:00"
   },
   {
    "symbol": "NVDA",
    "status": "waiting",
    "level": 132.93,
-   "last": 131.47,
-   "vs": -1.1,
-   "reason": "last close $131.47 (9:40 bar), $1.46 under the range high $132.93 (-1.10%)",
-   "t": "2026-12-08T14:45:00+00:00"
+   "last": 131.61,
+   "vs": -0.99,
+   "reason": "last close $131.61 (9:45 bar), $1.32 under the range high $132.93 (-0.99%)",
+   "t": "2026-12-08T14:50:00+00:00"
   },
   {
    "symbol": "AAPL",
    "status": "waiting",
    "level": 352.9,
-   "last": 352.23,
-   "vs": -0.19,
-   "reason": "last close $352.23 (9:40 bar), $0.67 under the range high $352.90 (-0.19%)",
-   "t": "2026-12-08T14:45:00+00:00"
+   "last": 352.81,
+   "vs": -0.03,
+   "reason": "last close $352.81 (9:45 bar), $0.09 under the range high $352.90 (-0.03%)",
+   "t": "2026-12-08T14:50:00+00:00"
   },
   {
    "symbol": "PSQ",
    "status": "waiting",
    "level": 28.17,
-   "last": 28.01,
-   "vs": -0.57,
-   "reason": "last close $28.01 (9:40 bar), $0.16 under the range high $28.17 (-0.57%)",
-   "t": "2026-12-08T14:45:00+00:00"
+   "last": 27.94,
+   "vs": -0.82,
+   "reason": "last close $27.94 (9:45 bar), $0.23 under the range high $28.17 (-0.82%)",
+   "t": "2026-12-08T14:50:00+00:00"
   },
   {
    "symbol": "SH",
    "status": "waiting",
    "level": 34.36,
-   "last": 34.26,
-   "vs": -0.29,
-   "reason": "last close $34.26 (9:40 bar), $0.10 under the range high $34.36 (-0.29%)",
-   "t": "2026-12-08T14:45:00+00:00"
+   "last": 34.23,
+   "vs": -0.38,
+   "reason": "last close $34.23 (9:45 bar), $0.13 under the range high $34.36 (-0.38%)",
+   "t": "2026-12-08T14:50:00+00:00"
   }
  ],
  "market_open": true,
- "next_checkin_utc": "2026-12-08T14:50:00+00:00",
+ "next_checkin_utc": "2026-12-08T14:55:00+00:00",
  "settings": {
   "auto": "ON for high and medium confidence",
   "target": "2R",
@@ -2324,183 +2433,218 @@
   }
  },
  "movers": {
-  "t": "2026-12-08T14:45:00+00:00",
+  "t": "2026-12-08T14:50:00+00:00",
   "checked": 789,
   "rows": [
    {
     "symbol": "HNRG",
-    "price": 9.93,
+    "price": 10.07,
     "prev_close": 8.95,
-    "gain_pct": 10.95,
-    "volume": 71652
+    "gain_pct": 12.51,
+    "volume": 120306
    },
    {
     "symbol": "SAIL",
-    "price": 26.0,
+    "price": 26.48,
     "prev_close": 23.57,
-    "gain_pct": 10.31,
-    "volume": 3510001
+    "gain_pct": 12.35,
+    "volume": 4406922
    },
    {
     "symbol": "CMCSA",
-    "price": 26.94,
+    "price": 27.07,
     "prev_close": 25.16,
-    "gain_pct": 7.09,
-    "volume": 6627309
+    "gain_pct": 7.61,
+    "volume": 8126783
    },
    {
     "symbol": "FSLY",
-    "price": 19.93,
+    "price": 20.29,
     "prev_close": 18.91,
-    "gain_pct": 5.37,
-    "volume": 175600
-   },
-   {
-    "symbol": "JLHL",
-    "price": 9.92,
-    "prev_close": 9.42,
-    "gain_pct": 5.31,
-    "volume": 1237273
-   },
-   {
-    "symbol": "ZETA",
-    "price": 35.1,
-    "prev_close": 33.55,
-    "gain_pct": 4.62,
-    "volume": 196332
-   },
-   {
-    "symbol": "BB",
-    "price": 10.68,
-    "prev_close": 10.23,
-    "gain_pct": 4.35,
-    "volume": 978437
+    "gain_pct": 7.3,
+    "volume": 349974
    },
    {
     "symbol": "FIVN",
-    "price": 27.11,
+    "price": 27.56,
     "prev_close": 26.08,
-    "gain_pct": 3.95,
-    "volume": 79736
+    "gain_pct": 5.67,
+    "volume": 191070
    },
    {
-    "symbol": "INFY",
-    "price": 13.71,
-    "prev_close": 13.2,
-    "gain_pct": 3.87,
-    "volume": 1856041
+    "symbol": "BB",
+    "price": 10.81,
+    "prev_close": 10.24,
+    "gain_pct": 5.62,
+    "volume": 1343424
    },
    {
-    "symbol": "SONO",
-    "price": 19.73,
-    "prev_close": 19.02,
-    "gain_pct": 3.71,
-    "volume": 187545
+    "symbol": "ZETA",
+    "price": 35.42,
+    "prev_close": 33.54,
+    "gain_pct": 5.62,
+    "volume": 260443
    },
    {
-    "symbol": "WNC",
-    "price": 11.84,
-    "prev_close": 11.43,
-    "gain_pct": 3.59,
-    "volume": 121682
+    "symbol": "ATEN",
+    "price": 38.49,
+    "prev_close": 36.66,
+    "gain_pct": 5.01,
+    "volume": 191700
+   },
+   {
+    "symbol": "APPS",
+    "price": 7.45,
+    "prev_close": 7.1,
+    "gain_pct": 4.86,
+    "volume": 129441
    },
    {
     "symbol": "S",
-    "price": 33.35,
+    "price": 33.72,
     "prev_close": 32.21,
+    "gain_pct": 4.67,
+    "volume": 2069576
+   },
+   {
+    "symbol": "FRSH",
+    "price": 13.18,
+    "prev_close": 12.62,
+    "gain_pct": 4.44,
+    "volume": 122445
+   },
+   {
+    "symbol": "RPD",
+    "price": 18.25,
+    "prev_close": 17.48,
+    "gain_pct": 4.41,
+    "volume": 102250
+   },
+   {
+    "symbol": "INFY",
+    "price": 13.72,
+    "prev_close": 13.18,
+    "gain_pct": 4.07,
+    "volume": 2146275
+   },
+   {
+    "symbol": "SMWB",
+    "price": 8.43,
+    "prev_close": 8.11,
+    "gain_pct": 4.01,
+    "volume": 178096
+   },
+   {
+    "symbol": "SBH",
+    "price": 18.48,
+    "prev_close": 17.78,
+    "gain_pct": 3.94,
+    "volume": 164392
+   },
+   {
+    "symbol": "ASAN",
+    "price": 9.3,
+    "prev_close": 8.95,
+    "gain_pct": 3.91,
+    "volume": 167383
+   },
+   {
+    "symbol": "OCTV",
+    "price": 22.85,
+    "prev_close": 22.0,
+    "gain_pct": 3.86,
+    "volume": 98847
+   },
+   {
+    "symbol": "CRTO",
+    "price": 23.2,
+    "prev_close": 22.36,
+    "gain_pct": 3.78,
+    "volume": 137749
+   },
+   {
+    "symbol": "AVPT",
+    "price": 18.72,
+    "prev_close": 18.08,
     "gain_pct": 3.54,
-    "volume": 1667009
+    "volume": 68039
+   },
+   {
+    "symbol": "SONO",
+    "price": 19.69,
+    "prev_close": 19.02,
+    "gain_pct": 3.52,
+    "volume": 211373
    },
    {
     "symbol": "TAL",
     "price": 9.73,
     "prev_close": 9.4,
     "gain_pct": 3.51,
-    "volume": 317471
+    "volume": 398048
+   },
+   {
+    "symbol": "BLSH",
+    "price": 20.68,
+    "prev_close": 19.98,
+    "gain_pct": 3.49,
+    "volume": 139105
+   },
+   {
+    "symbol": "FIG",
+    "price": 17.84,
+    "prev_close": 17.25,
+    "gain_pct": 3.45,
+    "volume": 673328
+   },
+   {
+    "symbol": "NTSK",
+    "price": 36.16,
+    "prev_close": 34.96,
+    "gain_pct": 3.43,
+    "volume": 1511097
    },
    {
     "symbol": "MNTN",
     "price": 5.82,
-    "prev_close": 5.62,
-    "gain_pct": 3.47,
-    "volume": 56958
+    "prev_close": 5.63,
+    "gain_pct": 3.37,
+    "volume": 69606
    },
    {
-    "symbol": "BKV",
-    "price": 11.83,
-    "prev_close": 11.44,
-    "gain_pct": 3.41,
-    "volume": 1701641
-   },
-   {
-    "symbol": "HPQ",
-    "price": 32.3,
-    "prev_close": 31.24,
-    "gain_pct": 3.39,
-    "volume": 561071
-   },
-   {
-    "symbol": "OCTV",
-    "price": 22.75,
-    "prev_close": 22.0,
-    "gain_pct": 3.39,
-    "volume": 80655
-   },
-   {
-    "symbol": "RPD",
-    "price": 18.07,
-    "prev_close": 17.48,
-    "gain_pct": 3.38,
-    "volume": 73014
-   },
-   {
-    "symbol": "ATEN",
-    "price": 37.89,
-    "prev_close": 36.66,
-    "gain_pct": 3.36,
-    "volume": 150451
-   },
-   {
-    "symbol": "SBH",
-    "price": 18.36,
-    "prev_close": 17.78,
-    "gain_pct": 3.29,
-    "volume": 115593
-   },
-   {
-    "symbol": "ZIP",
-    "price": 6.62,
-    "prev_close": 6.41,
-    "gain_pct": 3.28,
-    "volume": 94700
+    "symbol": "WNC",
+    "price": 11.79,
+    "prev_close": 11.41,
+    "gain_pct": 3.37,
+    "volume": 138307
    },
    {
     "symbol": "BILI",
-    "price": 12.29,
+    "price": 12.31,
     "prev_close": 11.91,
-    "gain_pct": 3.23,
-    "volume": 349392
+    "gain_pct": 3.36,
+    "volume": 402354
    },
    {
-    "symbol": "NTSK",
-    "price": 36.08,
-    "prev_close": 34.96,
-    "gain_pct": 3.2,
-    "volume": 1191679
+    "symbol": "TTD",
+    "price": 14.66,
+    "prev_close": 14.19,
+    "gain_pct": 3.31,
+    "volume": 1222357
    },
    {
-    "symbol": "ASAN",
-    "price": 9.24,
-    "prev_close": 8.96,
-    "gain_pct": 3.12,
-    "volume": 122414
+    "symbol": "BLZE",
+    "price": 9.08,
+    "prev_close": 8.79,
+    "gain_pct": 3.3,
+    "volume": 60430
    },
    {
-    "symbol": "FRSH",
-    "price": 13.01,
-    "prev_close": 12.62,
-    "gain_pct": 3.09,
-    "volume": 100938
+    "symbol": "ARLO",
+    "price": 14.25,
+    "prev_close": 13.81,
+    "gain_pct": 3.22,
+    "volume": 32138
    }
   ]
  },
@@ -2588,6 +2732,292 @@
    ]
   ],
   "recent": [
+   {
+    "date": "2026-12-08",
+    "symbol": "ARLO",
+    "time": "9:50 AM",
+    "gain_pct": 3.19,
+    "rvol": 0.11,
+    "stop_pct": 2.88,
+    "in_play": false,
+    "took": false,
+    "why": "it's up 3.2% on the day, I need 4%; opening volume is 0.1x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "BLZE",
+    "time": "9:50 AM",
+    "gain_pct": 3.3,
+    "rvol": 0.38,
+    "stop_pct": 3.08,
+    "in_play": false,
+    "took": false,
+    "why": "it's up 3.3% on the day, I need 4%; opening volume is 0.4x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "TTD",
+    "time": "9:50 AM",
+    "gain_pct": 3.24,
+    "rvol": 0.63,
+    "stop_pct": 3.14,
+    "in_play": false,
+    "took": false,
+    "why": "it's up 3.2% on the day, I need 4%; opening volume is 0.6x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "NTSK",
+    "time": "9:50 AM",
+    "gain_pct": 3.32,
+    "rvol": 1.04,
+    "stop_pct": 4.76,
+    "in_play": false,
+    "took": false,
+    "why": "it's up 3.3% on the day, I need 4%; opening volume is 1.0x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "FIG",
+    "time": "9:50 AM",
+    "gain_pct": 3.48,
+    "rvol": 0.71,
+    "stop_pct": 3.59,
+    "in_play": false,
+    "took": false,
+    "why": "it's up 3.5% on the day, I need 4%; opening volume is 0.7x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "BLSH",
+    "time": "9:50 AM",
+    "gain_pct": 3.5,
+    "rvol": 0.57,
+    "stop_pct": 2.61,
+    "in_play": false,
+    "took": false,
+    "why": "it's up 3.5% on the day, I need 4%; opening volume is 0.6x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "AVPT",
+    "time": "9:50 AM",
+    "gain_pct": 3.54,
+    "rvol": 0.45,
+    "stop_pct": 2.35,
+    "in_play": false,
+    "took": false,
+    "why": "it's up 3.5% on the day, I need 4%; opening volume is 0.5x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "CRTO",
+    "time": "9:50 AM",
+    "gain_pct": 3.76,
+    "rvol": 1.31,
+    "stop_pct": 3.88,
+    "in_play": false,
+    "took": false,
+    "why": "it's up 3.8% on the day, I need 4%; opening volume is 1.3x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "ASAN",
+    "time": "9:50 AM",
+    "gain_pct": 3.91,
+    "rvol": 0.51,
+    "stop_pct": 4.09,
+    "in_play": false,
+    "took": false,
+    "why": "it's up 3.9% on the day, I need 4%; opening volume is 0.5x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "SBH",
+    "time": "9:50 AM",
+    "gain_pct": 3.94,
+    "rvol": 1.61,
+    "stop_pct": 3.79,
+    "in_play": false,
+    "took": false,
+    "why": "it's up 3.9% on the day, I need 4%",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "RPD",
+    "time": "9:50 AM",
+    "gain_pct": 4.12,
+    "rvol": 0.55,
+    "stop_pct": 3.52,
+    "in_play": false,
+    "took": false,
+    "why": "opening volume is 0.6x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "S",
+    "time": "9:50 AM",
+    "gain_pct": 4.5,
+    "rvol": 1.13,
+    "stop_pct": 4.46,
+    "in_play": false,
+    "took": false,
+    "why": "opening volume is 1.1x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "APPS",
+    "time": "9:50 AM",
+    "gain_pct": 4.93,
+    "rvol": 0.49,
+    "stop_pct": 3.22,
+    "in_play": false,
+    "took": false,
+    "why": "opening volume is 0.5x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "ATEN",
+    "time": "9:50 AM",
+    "gain_pct": 4.99,
+    "rvol": 1.39,
+    "stop_pct": 5.56,
+    "in_play": false,
+    "took": false,
+    "why": "opening volume is 1.4x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "ZETA",
+    "time": "9:50 AM",
+    "gain_pct": 5.52,
+    "rvol": 0.5,
+    "stop_pct": 4.89,
+    "in_play": false,
+    "took": false,
+    "why": "opening volume is 0.5x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "BB",
+    "time": "9:50 AM",
+    "gain_pct": 5.66,
+    "rvol": 0.93,
+    "stop_pct": 3.88,
+    "in_play": false,
+    "took": false,
+    "why": "opening volume is 0.9x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "FIVN",
+    "time": "9:50 AM",
+    "gain_pct": 5.71,
+    "rvol": 0.81,
+    "stop_pct": 5.33,
+    "in_play": false,
+    "took": false,
+    "why": "opening volume is 0.8x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "FSLY",
+    "time": "9:50 AM",
+    "gain_pct": 7.09,
+    "rvol": 0.54,
+    "stop_pct": 5.43,
+    "in_play": false,
+    "took": false,
+    "why": "opening volume is 0.5x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "SAIL",
+    "time": "9:50 AM",
+    "gain_pct": 12.35,
+    "rvol": 8.69,
+    "stop_pct": 7.82,
+    "in_play": true,
+    "took": false,
+    "why": "",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "HNRG",
+    "time": "9:50 AM",
+    "gain_pct": 12.51,
+    "rvol": 1.93,
+    "stop_pct": 6.85,
+    "in_play": true,
+    "took": true,
+    "why": "",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "SPY",
+    "time": "9:50 AM",
+    "gain_pct": 0.53,
+    "rvol": 0.4,
+    "stop_pct": 0.41,
+    "in_play": false,
+    "took": false,
+    "why": "it's up 0.5% on the day, I need 4%; the stop would be only 0.4% away (costs eat stops under 1%); opening volume is 0.4x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "QQQ",
+    "time": "9:50 AM",
+    "gain_pct": 1.05,
+    "rvol": 0.48,
+    "stop_pct": 0.83,
+    "in_play": false,
+    "took": false,
+    "why": "it's up 1.1% on the day, I need 4%; the stop would be only 0.8% away (costs eat stops under 1%); opening volume is 0.5x normal, I need 1.5x",
+    "r_old": null,
+    "r_new": null
+   },
    {
     "date": "2026-12-07",
     "symbol": "BYND",
@@ -2821,292 +3251,6 @@
     "why": "opening volume is 0.7x normal, I need 1.5x",
     "r_old": -1.049,
     "r_new": -1.028
-   },
-   {
-    "date": "2026-12-07",
-    "symbol": "BLSH",
-    "time": "9:55 AM",
-    "gain_pct": 4.78,
-    "rvol": 0.75,
-    "stop_pct": 5.46,
-    "in_play": false,
-    "took": false,
-    "why": "opening volume is 0.8x normal, I need 1.5x",
-    "r_old": 1.867,
-    "r_new": 1.621
-   },
-   {
-    "date": "2026-12-07",
-    "symbol": "AGLT",
-    "time": "9:50 AM",
-    "gain_pct": 4.92,
-    "rvol": 0.66,
-    "stop_pct": 8.71,
-    "in_play": false,
-    "took": false,
-    "why": "opening volume is 0.7x normal, I need 1.5x",
-    "r_old": -0.115,
-    "r_new": -0.075
-   },
-   {
-    "date": "2026-12-07",
-    "symbol": "MGNI",
-    "time": "9:55 AM",
-    "gain_pct": 6.62,
-    "rvol": 4.71,
-    "stop_pct": 4.0,
-    "in_play": true,
-    "took": false,
-    "why": "",
-    "r_old": -1.001,
-    "r_new": -0.561
-   },
-   {
-    "date": "2026-12-07",
-    "symbol": "MNTN",
-    "time": "9:55 AM",
-    "gain_pct": 9.37,
-    "rvol": 1.56,
-    "stop_pct": 6.43,
-    "in_play": true,
-    "took": true,
-    "why": "",
-    "r_old": -0.985,
-    "r_new": -0.989
-   },
-   {
-    "date": "2026-12-07",
-    "symbol": "SM",
-    "time": "9:55 AM",
-    "gain_pct": 9.47,
-    "rvol": 11.88,
-    "stop_pct": 6.51,
-    "in_play": true,
-    "took": false,
-    "why": "",
-    "r_old": -0.607,
-    "r_new": -0.342
-   },
-   {
-    "date": "2026-12-07",
-    "symbol": "ASAN",
-    "time": "9:50 AM",
-    "gain_pct": 3.28,
-    "rvol": 0.65,
-    "stop_pct": 3.17,
-    "in_play": false,
-    "took": false,
-    "why": "it's up 3.3% on the day, I need 4%; opening volume is 0.7x normal, I need 1.5x",
-    "r_old": -0.934,
-    "r_new": -0.964
-   },
-   {
-    "date": "2026-12-07",
-    "symbol": "CXM",
-    "time": "9:50 AM",
-    "gain_pct": 3.73,
-    "rvol": 1.01,
-    "stop_pct": 3.15,
-    "in_play": false,
-    "took": false,
-    "why": "it's up 3.7% on the day, I need 4%; opening volume is 1.0x normal, I need 1.5x",
-    "r_old": -1.06,
-    "r_new": -1.031
-   },
-   {
-    "date": "2026-12-07",
-    "symbol": "GENI",
-    "time": "9:50 AM",
-    "gain_pct": 4.02,
-    "rvol": 0.61,
-    "stop_pct": 4.2,
-    "in_play": false,
-    "took": false,
-    "why": "opening volume is 0.6x normal, I need 1.5x",
-    "r_old": -1.037,
-    "r_new": -0.703
-   },
-   {
-    "date": "2026-12-07",
-    "symbol": "LBTYK",
-    "time": "9:50 AM",
-    "gain_pct": 4.01,
-    "rvol": 1.04,
-    "stop_pct": 3.12,
-    "in_play": false,
-    "took": false,
-    "why": "opening volume is 1.0x normal, I need 1.5x",
-    "r_old": -0.633,
-    "r_new": -0.326
-   },
-   {
-    "date": "2026-12-07",
-    "symbol": "NIQ",
-    "time": "9:50 AM",
-    "gain_pct": 4.09,
-    "rvol": 0.93,
-    "stop_pct": 3.22,
-    "in_play": false,
-    "took": false,
-    "why": "opening volume is 0.9x normal, I need 1.5x",
-    "r_old": -1.185,
-    "r_new": -1.098
-   },
-   {
-    "date": "2026-12-07",
-    "symbol": "SONO",
-    "time": "9:50 AM",
-    "gain_pct": 4.11,
-    "rvol": 0.54,
-    "stop_pct": 4.57,
-    "in_play": false,
-    "took": false,
-    "why": "opening volume is 0.5x normal, I need 1.5x",
-    "r_old": -1.062,
-    "r_new": -0.317
-   },
-   {
-    "date": "2026-12-07",
-    "symbol": "UPWK",
-    "time": "9:50 AM",
-    "gain_pct": 5.84,
-    "rvol": 1.74,
-    "stop_pct": 4.42,
-    "in_play": true,
-    "took": true,
-    "why": "",
-    "r_old": -0.144,
-    "r_new": -0.078
-   },
-   {
-    "date": "2026-12-07",
-    "symbol": "PD",
-    "time": "9:50 AM",
-    "gain_pct": 6.44,
-    "rvol": 1.12,
-    "stop_pct": 5.2,
-    "in_play": false,
-    "took": false,
-    "why": "opening volume is 1.1x normal, I need 1.5x",
-    "r_old": 0.378,
-    "r_new": 0.213
-   },
-   {
-    "date": "2026-12-04",
-    "symbol": "FA",
-    "time": "10:20 AM",
-    "gain_pct": 3.85,
-    "rvol": 0.8,
-    "stop_pct": 2.23,
-    "in_play": false,
-    "took": false,
-    "why": "it's up 3.9% on the day, I need 4%; opening volume is 0.8x normal, I need 1.5x",
-    "r_old": 0.152,
-    "r_new": 0.092
-   },
-   {
-    "date": "2026-12-04",
-    "symbol": "CSGP",
-    "time": "10:30 AM",
-    "gain_pct": 4.61,
-    "rvol": 0.59,
-    "stop_pct": 1.91,
-    "in_play": false,
-    "took": false,
-    "why": "opening volume is 0.6x normal, I need 1.5x",
-    "r_old": -1.035,
-    "r_new": -1.021
-   },
-   {
-    "date": "2026-12-04",
-    "symbol": "ACI",
-    "time": "10:15 AM",
-    "gain_pct": 2.92,
-    "rvol": 1.13,
-    "stop_pct": 2.11,
-    "in_play": false,
-    "took": false,
-    "why": "it's up 2.9% on the day, I need 4%; opening volume is 1.1x normal, I need 1.5x",
-    "r_old": 0.045,
-    "r_new": 0.029
-   },
-   {
-    "date": "2026-12-04",
-    "symbol": "CPRT",
-    "time": "10:20 AM",
-    "gain_pct": 4.72,
-    "rvol": 1.27,
-    "stop_pct": 1.65,
-    "in_play": false,
-    "took": false,
-    "why": "opening volume is 1.3x normal, I need 1.5x",
-    "r_old": -1.086,
-    "r_new": -1.06
-   },
-   {
-    "date": "2026-12-04",
-    "symbol": "ZIP",
-    "time": "10:20 AM",
-    "gain_pct": 5.02,
-    "rvol": 0.24,
-    "stop_pct": 4.78,
-    "in_play": false,
-    "took": false,
-    "why": "opening volume is 0.2x normal, I need 1.5x",
-    "r_old": 0.119,
-    "r_new": 0.073
-   },
-   {
-    "date": "2026-12-04",
-    "symbol": "EMBC",
-    "time": "10:15 AM",
-    "gain_pct": 6.52,
-    "rvol": 0.24,
-    "stop_pct": 5.99,
-    "in_play": false,
-    "took": false,
-    "why": "opening volume is 0.2x normal, I need 1.5x",
-    "r_old": -1.12,
-    "r_new": -0.038
-   },
-   {
-    "date": "2026-12-04",
-    "symbol": "TU",
-    "time": "10:10 AM",
-    "gain_pct": 4.3,
-    "rvol": 0.29,
-    "stop_pct": 2.39,
-    "in_play": false,
-    "took": false,
-    "why": "opening volume is 0.3x normal, I need 1.5x",
-    "r_old": -1.003,
-    "r_new": -0.122
-   },
-   {
-    "date": "2026-12-04",
-    "symbol": "NIQ",
-    "time": "9:55 AM",
-    "gain_pct": 3.99,
-    "rvol": 0.47,
-    "stop_pct": 3.16,
-    "in_play": false,
-    "took": false,
-    "why": "it's up 4.0% on the day, I need 4%; opening volume is 0.5x normal, I need 1.5x",
-    "r_old": -0.52,
-    "r_new": -0.353
-   },
-   {
-    "date": "2026-12-04",
-    "symbol": "ABX",
-    "time": "9:55 AM",
-    "gain_pct": 3.67,
-    "rvol": 0.16,
-    "stop_pct": 4.18,
-    "in_play": false,
-    "took": false,
-    "why": "it's up 3.7% on the day, I need 4%; opening volume is 0.2x normal, I need 1.5x",
-    "r_old": -0.749,
-    "r_new": -0.831
    }
   ]
  },
@@ -3118,15 +3262,15 @@
    "role": "Your buddy. Messages you, takes your yes.",
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-08T14:45:00+00:00"
+   "t": "2026-12-08T14:50:00+00:00"
   },
   {
    "id": "scanner",
    "name": "Scout",
    "role": "Scans ~6,000 US stocks before the open, then finds the ones in play after it.",
    "status": "working",
-   "text": "25 of 789 liquid stocks are up 3% or more right now.",
-   "t": "2026-12-08T14:45:00+00:00"
+   "text": "30 of 789 liquid stocks are up 3% or more right now.",
+   "t": "2026-12-08T14:50:00+00:00"
   },
   {
    "id": "news",
@@ -3141,32 +3285,32 @@
    "name": "Spotter",
    "role": "Watches each chart for a breakout above the opening range.",
    "status": "working",
-   "text": "Checked 32 charts at 9:45 AM New York: 0 breakouts.",
-   "t": "2026-12-08T14:45:00+00:00"
+   "text": "Checked 37 charts at 9:50 AM New York: 22 breakouts.",
+   "t": "2026-12-08T14:50:00+00:00"
   },
   {
    "id": "oracle",
    "name": "Oracle",
    "role": "Replays the rest of the day thousands of times, and scores every signal after the close.",
-   "status": "idle",
-   "text": "Scored 31 breakout signals for the shadow book.",
-   "t": "2026-12-07T21:00:00+00:00"
+   "status": "working",
+   "text": "SAIL: target first 0%, stop first 1%, neither 99% (5000 replays). History: 37 fired, 3 won, 8 lost.",
+   "t": "2026-12-08T14:50:00+00:00"
   },
   {
    "id": "risk",
    "name": "Guard",
    "role": "Sizes the trade to your $ limits and blocks anything over them.",
-   "status": "idle",
-   "text": "Limits resized to your $46.28 account: $1.39 a trade, $4.63 a day, orders up to $41.65.",
-   "t": "2026-12-08T08:30:00+00:00"
+   "status": "working",
+   "text": "Skipped SAIL: one share risks $2.07 (entry 26.48 minus stop 24.41), more than your $1.39 max loss per trade. No order. Skip this trade, or plan a closer stop with trader-exit.",
+   "t": "2026-12-08T14:50:00+00:00"
   },
   {
    "id": "broker",
    "name": "Trader",
    "role": "Sends approved orders to Alpaca and closes by the bell.",
-   "status": "idle",
-   "text": "Closing anything still open before the bell.",
-   "t": "2026-12-07T20:55:00+00:00"
+   "status": "working",
+   "text": "Bought 2 HNRG (auto: medium confidence).",
+   "t": "2026-12-08T14:50:00+00:00"
   }
  ],
  "watchlist": [
@@ -3427,6 +3571,17 @@
  ],
  "proposals": [
   {
+   "symbol": "HNRG",
+   "status": "placed",
+   "created": "2026-12-08T14:50:00+00:00",
+   "confidence": "medium",
+   "target_profit": 2.76,
+   "expected": -0.14,
+   "max_loss": 1.38,
+   "p_target": 0.0008,
+   "p_stop": 0.0848
+  },
+  {
    "symbol": "MNTN",
    "status": "placed",
    "created": "2026-12-07T14:55:00+00:00",
@@ -3579,20 +3734,26 @@
    "max_loss": 0.2,
    "p_target": 0.0054,
    "p_stop": 0.1364
-  },
-  {
-   "symbol": "CMPS",
-   "status": "placed",
-   "created": "2026-11-27T15:05:00+00:00",
-   "confidence": "medium",
-   "target_profit": 1.14,
-   "expected": 0.0,
-   "max_loss": 0.57,
-   "p_target": 0.0,
-   "p_stop": 0.0168
   }
  ],
  "trades": [
+  {
+   "date": "2026-12-08",
+   "t": "2026-12-08T14:50:00+00:00",
+   "symbol": "HNRG",
+   "qty": 2,
+   "entry": 10.07,
+   "stop": 9.38,
+   "target": 11.45,
+   "max_loss": 1.38,
+   "target_profit": 2.76,
+   "source": "auto: medium confidence",
+   "confidence": "medium",
+   "paper": true,
+   "result": null,
+   "order_id": "e97d3105-c0d7-4b00-b01c-84be5e607b83",
+   "strategy": "in_play"
+  },
   {
    "date": "2026-12-07",
    "t": "2026-12-07T14:55:00+00:00",
@@ -4292,21 +4453,6 @@
    "confidence": "medium",
    "paper": true,
    "result": 0.59
-  },
-  {
-   "date": "2026-11-10",
-   "t": "2026-11-10T15:55:00+00:00",
-   "symbol": "SH",
-   "qty": 1,
-   "entry": 33.22,
-   "stop": 33.16,
-   "target": 33.34,
-   "max_loss": 0.06,
-   "target_profit": 0.12,
-   "source": "auto: medium confidence",
-   "confidence": "medium",
-   "paper": true,
-   "result": -0.08
   }
  ],
  "record": {
@@ -4353,204 +4499,204 @@
  ],
  "events": [
   {
-   "t": "2026-12-08T13:00:00+00:00",
+   "t": "2026-12-08T14:50:00+00:00",
    "bot": "jarvis",
-   "text": "Sent the morning brief."
+   "text": "Passed on ARLO: not in play (it's up 3.2% on the day, I need 4%; opening volume is 0.1x normal, I need 1.5x)."
   },
   {
-   "t": "2026-12-08T13:00:00+00:00",
-   "bot": "news",
-   "text": "Read 8 headlines and filings for 8 stocks."
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "ARLO broke out at $14.25 (9:50 AM)."
   },
   {
-   "t": "2026-12-08T13:00:00+00:00",
-   "bot": "scanner",
-   "text": "Scanned the US market: 230 charts matched a setup, 143 fit your $5-$40 price range. Watching the top 30."
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on BLZE: not in play (it's up 3.3% on the day, I need 4%; opening volume is 0.4x normal, I need 1.5x)."
   },
   {
-   "t": "2026-12-08T08:30:00+00:00",
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "BLZE broke out at $9.08 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on TTD: not in play (it's up 3.2% on the day, I need 4%; opening volume is 0.6x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "TTD broke out at $14.65 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on NTSK: not in play (it's up 3.3% on the day, I need 4%; opening volume is 1.0x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "NTSK broke out at $36.12 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on FIG: not in play (it's up 3.5% on the day, I need 4%; opening volume is 0.7x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "FIG broke out at $17.85 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on BLSH: not in play (it's up 3.5% on the day, I need 4%; opening volume is 0.6x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "BLSH broke out at $20.68 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on AVPT: not in play (it's up 3.5% on the day, I need 4%; opening volume is 0.5x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "AVPT broke out at $18.72 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on CRTO: not in play (it's up 3.8% on the day, I need 4%; opening volume is 1.3x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "CRTO broke out at $23.20 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on ASAN: not in play (it's up 3.9% on the day, I need 4%; opening volume is 0.5x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "ASAN broke out at $9.30 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on SBH: not in play (it's up 3.9% on the day, I need 4%)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "SBH broke out at $18.48 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on RPD: not in play (opening volume is 0.6x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "RPD broke out at $18.20 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on S: not in play (opening volume is 1.1x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "S broke out at $33.66 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on APPS: not in play (opening volume is 0.5x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "APPS broke out at $7.45 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on ATEN: not in play (opening volume is 1.4x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "ATEN broke out at $38.49 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on ZETA: not in play (opening volume is 0.5x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "ZETA broke out at $35.39 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on BB: not in play (opening volume is 0.9x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "BB broke out at $10.82 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on FIVN: not in play (opening volume is 0.8x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "FIVN broke out at $27.57 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on FSLY: not in play (opening volume is 0.5x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "FSLY broke out at $20.25 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
    "bot": "risk",
-   "text": "Limits resized to your $46.28 account: $1.39 a trade, $4.63 a day, orders up to $41.65."
+   "text": "Skipped SAIL: one share risks $2.07 (entry 26.48 minus stop 24.41), more than your $1.39 max loss per trade. No order. Skip this trade, or plan a closer stop with trader-exit."
   },
   {
-   "t": "2026-12-07T21:00:00+00:00",
-   "bot": "jarvis",
-   "text": "Sent the day's recap."
-  },
-  {
-   "t": "2026-12-07T21:00:00+00:00",
+   "t": "2026-12-08T14:50:00+00:00",
    "bot": "oracle",
-   "text": "Scored 31 breakout signals for the shadow book."
+   "text": "SAIL: target first 0%, stop first 1%, neither 99% (5000 replays). History: 37 fired, 3 won, 8 lost."
   },
   {
-   "t": "2026-12-07T20:55:00+00:00",
+   "t": "2026-12-08T14:50:00+00:00",
+   "bot": "entry",
+   "text": "SAIL broke out at $26.48 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-08T14:50:00+00:00",
    "bot": "broker",
-   "text": "Sell order for 3 UPWK sent but not filled yet (status new). I'll check again."
-  },
-  {
-   "t": "2026-12-07T15:35:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on BYND: not in play (it broke out after 10:30 New York)."
-  },
-  {
-   "t": "2026-12-07T15:35:00+00:00",
-   "bot": "entry",
-   "text": "BYND broke out at $8.34 (10:35 AM)."
-  },
-  {
-   "t": "2026-12-07T15:25:00+00:00",
-   "bot": "entry",
-   "text": "SKM broke out 30 min ago: too late to chase."
-  },
-  {
-   "t": "2026-12-07T15:25:00+00:00",
-   "bot": "entry",
-   "text": "WYFI broke out 35 min ago: too late to chase."
-  },
-  {
-   "t": "2026-12-07T15:25:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on BNAI: not in play (opening volume is 0.5x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-07T15:25:00+00:00",
-   "bot": "entry",
-   "text": "BNAI broke out at $13.24 (10:25 AM)."
-  },
-  {
-   "t": "2026-12-07T15:20:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on NVDA: not in play (it's up -6.0% on the day, I need 4%)."
-  },
-  {
-   "t": "2026-12-07T15:20:00+00:00",
-   "bot": "entry",
-   "text": "NVDA broke out at $130.41 (10:20 AM)."
-  },
-  {
-   "t": "2026-12-07T15:15:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on LFTO: not in play (it's up 2.4% on the day, I need 4%; opening volume is 0.2x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-07T15:15:00+00:00",
-   "bot": "entry",
-   "text": "LFTO broke out at $24.85 (10:00 AM)."
-  },
-  {
-   "t": "2026-12-07T15:15:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on VITL: not in play (it's up 3.3% on the day, I need 4%; opening volume is 0.4x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-07T15:15:00+00:00",
-   "bot": "entry",
-   "text": "VITL broke out at $9.34 (10:05 AM)."
-  },
-  {
-   "t": "2026-12-07T15:15:00+00:00",
-   "bot": "entry",
-   "text": "QMCO broke out 20 min ago: too late to chase."
-  },
-  {
-   "t": "2026-12-07T15:15:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on NUAI: not in play (opening volume is 0.8x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-07T15:15:00+00:00",
-   "bot": "entry",
-   "text": "NUAI broke out at $5.67 (10:15 AM)."
-  },
-  {
-   "t": "2026-12-07T15:10:01+00:00",
-   "bot": "risk",
-   "text": "Skipped TAL: one share of TAL costs $9.56, more than your cash limit (cash $4.87 in trader/portfolio.json minus the $4.76 buffer = $0.11 / 9.56). No order."
-  },
-  {
-   "t": "2026-12-07T15:10:01+00:00",
-   "bot": "oracle",
-   "text": "TAL: target first 0%, stop first 0%, neither 100% (5000 replays). History: 20 fired, 1 won, 2 lost."
-  },
-  {
-   "t": "2026-12-07T15:10:01+00:00",
-   "bot": "entry",
-   "text": "TAL broke out at $9.56 (10:10 AM)."
-  },
-  {
-   "t": "2026-12-07T15:05:00+00:00",
-   "bot": "risk",
-   "text": "Skipped S: one share risks $1.44 (entry 33.33 minus stop 31.89), more than your $1.43 max loss per trade. No order. Skip this trade, or plan a closer stop with trader-exit."
-  },
-  {
-   "t": "2026-12-07T15:05:00+00:00",
-   "bot": "oracle",
-   "text": "S: target first 0%, stop first 6%, neither 94% (5000 replays). History: 33 fired, 4 won, 3 lost."
-  },
-  {
-   "t": "2026-12-07T15:05:00+00:00",
-   "bot": "entry",
-   "text": "S broke out at $33.33 (10:05 AM)."
-  },
-  {
-   "t": "2026-12-07T15:05:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on BHVN: not in play (it's up 2.5% on the day, I need 4%; opening volume is 1.4x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-07T15:05:00+00:00",
-   "bot": "entry",
-   "text": "BHVN broke out at $14.78 (9:50 AM)."
-  },
-  {
-   "t": "2026-12-07T15:05:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on FIGR: not in play (opening volume is 1.4x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-07T15:05:00+00:00",
-   "bot": "entry",
-   "text": "FIGR broke out at $27.90 (10:05 AM)."
-  },
-  {
-   "t": "2026-12-07T15:00:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on LBTYA: not in play (it's up 3.5% on the day, I need 4%)."
-  },
-  {
-   "t": "2026-12-07T15:00:00+00:00",
-   "bot": "entry",
-   "text": "LBTYA broke out at $10.93 (9:55 AM)."
-  },
-  {
-   "t": "2026-12-07T15:00:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on GLBE: not in play (it's up 3.3% on the day, I need 4%; opening volume is 0.2x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-07T15:00:00+00:00",
-   "bot": "entry",
-   "text": "GLBE broke out at $38.62 (9:50 AM)."
-  },
-  {
-   "t": "2026-12-07T15:00:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on FRSH: not in play (opening volume is 0.4x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-07T15:00:00+00:00",
-   "bot": "entry",
-   "text": "FRSH broke out at $13.27 (9:55 AM)."
-  },
-  {
-   "t": "2026-12-07T15:00:00+00:00",
-   "bot": "risk",
-   "text": "Skipped FUBO: one share of FUBO costs $6.15, more than your cash limit (cash $4.87 in trader/portfolio.json minus the $4.76 buffer = $0.11 / 6.15). No order."
-  },
-  {
-   "t": "2026-12-07T15:00:00+00:00",
-   "bot": "oracle",
-   "text": "FUBO: target first 0%, stop first 14%, neither 86% (5000 replays). History: 31 fired, 3 won, 11 lost."
+   "text": "Bought 2 HNRG (auto: medium confidence)."
   }
  ],
  "errors": []

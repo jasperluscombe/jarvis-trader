@@ -13311,11 +13311,6 @@
  "events": [
   {
    "t": "2026-12-08T14:50:00+00:00",
-   "bot": "entry",
-   "text": "ZETA broke out at $35.39 (9:50 AM)."
-  },
-  {
-   "t": "2026-12-08T14:50:00+00:00",
    "bot": "jarvis",
    "text": "Passed on ZETA: not in play (opening volume is 0.5x normal, I need 1.5x)."
   },
@@ -13708,6 +13703,11 @@
    "t": "2026-12-08T21:00:01+00:00",
    "bot": "jarvis",
    "text": "Sent the day's recap."
+  },
+  {
+   "t": "2026-12-09T08:30:00+00:00",
+   "bot": "risk",
+   "text": "Limits resized to your $44.64 account: $1.34 a trade, $4.46 a day, orders up to $40.18."
   }
  ],
  "trades": [
@@ -14853,7 +14853,7 @@
   "jarvis": {
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-09T08:00:00+00:00"
+   "t": "2026-12-09T08:30:00+00:00"
   },
   "scanner": {
    "status": "working",
@@ -14863,7 +14863,7 @@
   "entry": {
    "status": "idle",
    "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-09T08:00:00+00:00"
+   "t": "2026-12-09T08:30:00+00:00"
   },
   "oracle": {
    "status": "working",
@@ -14882,8 +14882,8 @@
   },
   "risk": {
    "status": "working",
-   "text": "Skipped CMCSA: one share of CMCSA costs $27.11, more than your cash limit (cash $25.92 in trader/portfolio.json minus the $4.63 buffer = $21.29 / 27.11). No order.",
-   "t": "2026-12-08T15:00:00+00:00"
+   "text": "Limits resized to your $44.64 account: $1.34 a trade, $4.46 a day, orders up to $40.18.",
+   "t": "2026-12-09T08:30:00+00:00"
   }
  },
  "seen_day": "2026-12-09",
@@ -14925,10 +14925,6 @@
   "start": 47.59
  },
  "equity_history": [
-  {
-   "t": "2026-11-20T16:30:00+00:00",
-   "eq": 51.16
-  },
   {
    "t": "2026-11-20T16:35:00+00:00",
    "eq": 51.06
@@ -18124,6 +18120,10 @@
   {
    "t": "2026-12-09T08:00:00+00:00",
    "eq": 44.66
+  },
+  {
+   "t": "2026-12-09T08:30:00+00:00",
+   "eq": 44.64
   }
  ],
  "charts": {

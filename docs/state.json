@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-09T21:00:00+00:00",
- "updated_local": "Thu 10 Dec 7:30 AM",
+ "updated_utc": "2026-12-09T21:05:00+00:00",
+ "updated_local": "Thu 10 Dec 7:35 AM",
  "timezone": "Adelaide",
  "tz": "Australia/Adelaide",
  "mode": "PAPER",
@@ -2004,7 +2004,7 @@
  },
  "charts": {
   "date": "2026-12-09",
-  "updated": "2026-12-09T21:00:00+00:00",
+  "updated": "2026-12-09T21:05:00+00:00",
   "symbols": {
    "METC": {
     "bars": [
@@ -2552,6 +2552,13 @@
       5.85,
       5.88,
       5.83,
+      5.87
+     ],
+     [
+      1796850000,
+      5.87,
+      5.87,
+      5.87,
       5.87
      ]
     ],
@@ -3131,7 +3138,14 @@
       10.46,
       10.56,
       10.45,
-      10.53
+      10.52
+     ],
+     [
+      1796850000,
+      10.52,
+      10.52,
+      10.52,
+      10.52
      ]
     ],
     "or_high": 11.07,
@@ -3709,8 +3723,15 @@
       1796849700,
       5.18,
       5.22,
-      5.13,
-      5.13
+      5.08,
+      5.16
+     ],
+     [
+      1796850000,
+      5.17,
+      5.17,
+      5.17,
+      5.17
      ]
     ],
     "or_high": 6.57,
@@ -4836,7 +4857,7 @@
       720.5,
       721.49,
       720.38,
-      721.01
+      721.03
      ],
      [
       1796849400,
@@ -5411,7 +5432,7 @@
       350.26,
       350.48,
       348.69,
-      349.02
+      349.0
      ],
      [
       1796850000,
@@ -5972,7 +5993,7 @@
       130.68,
       133.78,
       130.68,
-      132.91
+      132.89
      ],
      [
       1796850000,
@@ -6533,7 +6554,7 @@
       351.32,
       352.73,
       351.32,
-      352.5
+      352.4
      ],
      [
       1796850000,
@@ -6616,7 +6637,7 @@
   }
  ],
  "market_open": false,
- "next_checkin_utc": "2026-12-09T21:05:00+00:00",
+ "next_checkin_utc": "2026-12-09T21:10:00+00:00",
  "settings": {
   "auto": "ON for high and medium confidence",
   "target": "2R",
@@ -7479,7 +7500,7 @@
    "role": "Your buddy. Messages you, takes your yes.",
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-09T21:00:00+00:00"
+   "t": "2026-12-09T21:05:00+00:00"
   },
   {
    "id": "scanner",
@@ -7503,13 +7524,13 @@
    "role": "Watches each chart for a breakout above the opening range.",
    "status": "idle",
    "text": "Market closed. Back tomorrow.",
-   "t": "2026-12-09T21:00:00+00:00"
+   "t": "2026-12-09T21:05:00+00:00"
   },
   {
    "id": "oracle",
    "name": "Oracle",
    "role": "Replays the rest of the day thousands of times, and scores every signal after the close.",
-   "status": "working",
+   "status": "idle",
    "text": "Scored 28 breakout signals for the shadow book.",
    "t": "2026-12-09T21:00:00+00:00"
   },

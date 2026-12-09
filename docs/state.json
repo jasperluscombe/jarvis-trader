@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-09T12:55:00+00:00",
- "updated_local": "Wed 9 Dec 11:25 PM",
+ "updated_utc": "2026-12-09T13:00:00+00:00",
+ "updated_local": "Wed 9 Dec 11:30 PM",
  "timezone": "Adelaide",
  "tz": "Australia/Adelaide",
  "mode": "PAPER",
@@ -6545,7 +6545,7 @@
   }
  ],
  "market_open": false,
- "next_checkin_utc": "2026-12-09T13:00:00+00:00",
+ "next_checkin_utc": "2026-12-09T13:05:00+00:00",
  "settings": {
   "auto": "ON for high and medium confidence",
   "target": "2R",
@@ -7189,31 +7189,31 @@
    "role": "Your buddy. Messages you, takes your yes.",
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-09T12:55:00+00:00"
+   "t": "2026-12-09T13:00:00+00:00"
   },
   {
    "id": "scanner",
    "name": "Scout",
    "role": "Scans ~6,000 US stocks before the open, then finds the ones in play after it.",
-   "status": "idle",
-   "text": "30 of 789 liquid stocks are up 3% or more right now.",
-   "t": "2026-12-08T15:35:00+00:00"
+   "status": "working",
+   "text": "Scanned the US market: 310 charts matched a setup, 171 fit your $5-$40 price range. Watching the top 30.",
+   "t": "2026-12-09T13:00:00+00:00"
   },
   {
    "id": "news",
    "name": "Herald",
    "role": "Reads headlines and SEC filings for the watchlist.",
-   "status": "idle",
-   "text": "Read 8 headlines and filings for 8 stocks.",
-   "t": "2026-12-08T13:00:00+00:00"
+   "status": "working",
+   "text": "Read 18 headlines and filings for 8 stocks.",
+   "t": "2026-12-09T13:00:00+00:00"
   },
   {
    "id": "entry",
    "name": "Spotter",
    "role": "Watches each chart for a breakout above the opening range.",
    "status": "idle",
-   "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-09T12:55:00+00:00"
+   "text": "Waiting for the opening bell (1:00 AM your time).",
+   "t": "2026-12-09T13:00:00+00:00"
   },
   {
    "id": "oracle",
@@ -7243,37 +7243,135 @@
  "watchlist": [
   {
    "symbol": "CMCSA",
-   "price": 25.16,
+   "price": 27.31,
    "setups": [
-    "reclaim_ma20"
+    "breakout_20d"
    ],
    "news": [
     {
-     "title": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-comcast-rises-as-management-outlines-2027-reset-at-ubs-conference/?.tsrc=rss",
-     "tags": []
+     "title": "Comcast (CMCSA) Mirrors Telco Rally Amid M&A Buzz",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/comcast-cmcsa-mirrors-telco-rally-053256838.html?.tsrc=rss",
+     "tags": [
+      "deal"
+     ]
     }
    ]
   },
   {
    "symbol": "S",
-   "price": 32.22,
+   "price": 33.68,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": [
+    {
+     "title": "Fortinet (FTNT) Jumps 10% Ahead of Business Updates Next Week",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-ftnt-jumps-10-ahead-052241877.html?.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "symbol": "NTSK",
+   "price": 37.21,
    "setups": [
     "breakout_20d"
    ],
    "news": []
+  },
+  {
+   "symbol": "CCL",
+   "price": 29.01,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "NOK",
+   "price": 7.84,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": [
+    {
+     "title": "NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom",
+     "url": "https://stocktwits.com/news-articles/markets/equity/nok-stock-eyes-third-straight-annual-gain-nokia-connects-the-dots-on-ai-native-networks-with-nvidia-sk-telecom/cN5jqBGR9v6?.tsrc=rss",
+     "tags": []
+    }
+   ]
   },
   {
    "symbol": "CHYM",
-   "price": 36.13,
+   "price": 36.16,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": [
+    {
+     "title": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/fintech-stock-picks-intuit-visa-201109346.html?.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "symbol": "IBN",
+   "price": 37.89,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": [
+    {
+     "title": "ICICI Life Insurance Launched Global Wealth Accelerator, enabling NRI customers to build wealth in US Dollars through globally diversified investments with life insurance protection.",
+     "url": "https://finance.yahoo.com/healthcare/articles/icici-life-insurance-launched-global-101300274.html?.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "symbol": "INFY",
+   "price": 13.54,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "CELH",
-   "price": 35.69,
+   "symbol": "TTD",
+   "price": 15.35,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "GEN",
+   "price": 32.81,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "CPNG",
+   "price": 17.36,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "ALH",
+   "price": 26.11,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "ELAN",
+   "price": 28.29,
    "setups": [
     "breakout_20d"
    ],
@@ -7281,150 +7379,55 @@
   },
   {
    "symbol": "DBX",
-   "price": 38.01,
+   "price": 39.25,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "MDLN",
-   "price": 39.7,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "SM",
-   "price": 31.74,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": [
-    {
-     "title": "SM Energy to sell South Texas assets to BKV for $2bn",
-     "url": "https://www.offshore-technology.com/news/sm-energy-sell-south-texas-assets-bkv-2bn/?.tsrc=rss",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "symbol": "ELAN",
-   "price": 28.02,
+   "symbol": "BB",
+   "price": 11.12,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "MAT",
-   "price": 14.78,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "INFY",
-   "price": 13.18,
+   "symbol": "HST",
+   "price": 26.04,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "MGNI",
-   "price": 30.25,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "JLHL",
-   "price": 9.42,
-   "setups": [
-    "breakout_20d",
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "COGT",
-   "price": 38.47,
+   "symbol": "NAVN",
+   "price": 28.75,
    "setups": [
     "bull_flag"
    ],
    "news": []
   },
   {
-   "symbol": "HLN",
-   "price": 9.8,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "LFST",
-   "price": 14.63,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "HDB",
-   "price": 28.49,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "GTX",
-   "price": 22.21,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "ATEN",
-   "price": 36.66,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "VEEA",
-   "price": 7.19,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "AG",
-   "price": 12.76,
+   "symbol": "ZETA",
+   "price": 35.13,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "WY",
-   "price": 20.45,
+   "symbol": "IVZ",
+   "price": 28.81,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "VVV",
-   "price": 39.52,
+   "symbol": "DHT",
+   "price": 23.06,
    "setups": [
     "breakout_20d"
    ],
@@ -7432,66 +7435,85 @@
   },
   {
    "symbol": "MBGL",
-   "price": 24.98,
+   "price": 25.2,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "RARE",
-   "price": 19.27,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "VRDN",
-   "price": 38.99,
-   "setups": [
-    "breakout_20d",
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "TDS",
-   "price": 34.67,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "CZR",
-   "price": 29.45,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "BZ",
-   "price": 14.31,
+   "symbol": "VIAV",
+   "price": 31.68,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "NAVN",
-   "price": 29.21,
+   "symbol": "APLE",
+   "price": 20.25,
    "setups": [
-    "bull_flag"
+    "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "GPK",
-   "price": 11.47,
+   "symbol": "BKV",
+   "price": 11.75,
    "setups": [
-    "bull_flag"
+    "oversold",
+    "oversold_bounce"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "FSLY",
+   "price": 20.67,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "EXTR",
+   "price": 30.59,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "MGM",
+   "price": 33.71,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "FNB",
+   "price": 15.99,
+   "setups": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "FHB",
+   "price": 22.32,
+   "setups": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "COLB",
+   "price": 27.17,
+   "setups": [
+    "oversold",
+    "oversold_bounce"
    ],
    "news": []
   }
@@ -8429,6 +8451,21 @@
  ],
  "events": [
   {
+   "t": "2026-12-09T13:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Sent the morning brief."
+  },
+  {
+   "t": "2026-12-09T13:00:00+00:00",
+   "bot": "news",
+   "text": "Read 18 headlines and filings for 8 stocks."
+  },
+  {
+   "t": "2026-12-09T13:00:00+00:00",
+   "bot": "scanner",
+   "text": "Scanned the US market: 310 charts matched a setup, 171 fit your $5-$40 price range. Watching the top 30."
+  },
+  {
    "t": "2026-12-09T08:30:00+00:00",
    "bot": "risk",
    "text": "Limits resized to your $44.64 account: $1.34 a trade, $4.46 a day, orders up to $40.18."
@@ -8612,21 +8649,6 @@
    "t": "2026-12-08T15:00:00+00:00",
    "bot": "entry",
    "text": "CMCSA broke out at $27.11 (10:00 AM)."
-  },
-  {
-   "t": "2026-12-08T14:55:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on CLBT: not in play (it's up 3.0% on the day, I need 4%; opening volume is 0.8x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-08T14:55:00+00:00",
-   "bot": "entry",
-   "text": "CLBT broke out at $11.93 (9:50 AM)."
-  },
-  {
-   "t": "2026-12-08T14:55:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on KVYO: not in play (it's up 2.8% on the day, I need 4%; opening volume is 0.5x normal, I need 1.5x)."
   }
  ],
  "errors": []

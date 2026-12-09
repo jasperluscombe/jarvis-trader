@@ -13311,21 +13311,6 @@
  "events": [
   {
    "t": "2026-12-08T14:50:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on ZETA: not in play (opening volume is 0.5x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-08T14:50:00+00:00",
-   "bot": "entry",
-   "text": "ATEN broke out at $38.49 (9:50 AM)."
-  },
-  {
-   "t": "2026-12-08T14:50:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on ATEN: not in play (opening volume is 1.4x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-08T14:50:00+00:00",
    "bot": "entry",
    "text": "APPS broke out at $7.45 (9:50 AM)."
   },
@@ -13708,6 +13693,21 @@
    "t": "2026-12-09T08:30:00+00:00",
    "bot": "risk",
    "text": "Limits resized to your $44.64 account: $1.34 a trade, $4.46 a day, orders up to $40.18."
+  },
+  {
+   "t": "2026-12-09T13:00:00+00:00",
+   "bot": "scanner",
+   "text": "Scanned the US market: 310 charts matched a setup, 171 fit your $5-$40 price range. Watching the top 30."
+  },
+  {
+   "t": "2026-12-09T13:00:00+00:00",
+   "bot": "news",
+   "text": "Read 18 headlines and filings for 8 stocks."
+  },
+  {
+   "t": "2026-12-09T13:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Sent the morning brief."
   }
  ],
  "trades": [
@@ -14540,330 +14540,332 @@
  "done": {
   "daily_goal": "2026-11-09",
   "recap": "2026-12-08",
-  "brief": "2026-12-08",
+  "brief": "2026-12-09",
   "overnight_warning": "2026-11-27"
  },
  "candidates": [
   {
    "symbol": "CMCSA",
    "setups": [
-    "reclaim_ma20"
+    "breakout_20d"
    ],
-   "price": 25.16,
-   "close_date": "2026-12-07",
-   "rsi": 54.7,
-   "volume": 46050083
+   "price": 27.31,
+   "close_date": "2026-12-08",
+   "rsi": 69.0,
+   "volume": 53646166
   },
   {
    "symbol": "S",
    "setups": [
     "breakout_20d"
    ],
-   "price": 32.22,
-   "close_date": "2026-12-07",
-   "rsi": 76.7,
-   "volume": 32487693
+   "price": 33.68,
+   "close_date": "2026-12-08",
+   "rsi": 79.0,
+   "volume": 19368587
+  },
+  {
+   "symbol": "NTSK",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 37.21,
+   "close_date": "2026-12-08",
+   "rsi": 75.3,
+   "volume": 13486469
+  },
+  {
+   "symbol": "CCL",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 29.01,
+   "close_date": "2026-12-08",
+   "rsi": 52.9,
+   "volume": 14715082
+  },
+  {
+   "symbol": "NOK",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 7.84,
+   "close_date": "2026-12-08",
+   "rsi": 46.8,
+   "volume": 50509438
   },
   {
    "symbol": "CHYM",
    "setups": [
     "breakout_20d"
    ],
-   "price": 36.13,
-   "close_date": "2026-12-07",
-   "rsi": 69.8,
-   "volume": 10448069
+   "price": 36.16,
+   "close_date": "2026-12-08",
+   "rsi": 69.5,
+   "volume": 10888459
   },
   {
-   "symbol": "CELH",
+   "symbol": "IBN",
    "setups": [
     "breakout_20d"
    ],
-   "price": 35.69,
-   "close_date": "2026-12-07",
-   "rsi": 66.1,
-   "volume": 7991032
-  },
-  {
-   "symbol": "DBX",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 38.01,
-   "close_date": "2026-12-07",
-   "rsi": 63.4,
-   "volume": 6662309
-  },
-  {
-   "symbol": "MDLN",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 39.7,
-   "close_date": "2026-12-07",
-   "rsi": 55.2,
-   "volume": 6358877
-  },
-  {
-   "symbol": "SM",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 31.74,
-   "close_date": "2026-12-07",
-   "rsi": 51.2,
-   "volume": 7620360
-  },
-  {
-   "symbol": "ELAN",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 28.02,
-   "close_date": "2026-12-07",
-   "rsi": 69.4,
-   "volume": 8098456
-  },
-  {
-   "symbol": "MAT",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 14.78,
-   "close_date": "2026-12-07",
-   "rsi": 52.2,
-   "volume": 14947987
+   "price": 37.89,
+   "close_date": "2026-12-08",
+   "rsi": 77.6,
+   "volume": 7482216
   },
   {
    "symbol": "INFY",
    "setups": [
     "breakout_20d"
    ],
-   "price": 13.18,
-   "close_date": "2026-12-07",
-   "rsi": 64.2,
-   "volume": 16738648
+   "price": 13.54,
+   "close_date": "2026-12-08",
+   "rsi": 68.9,
+   "volume": 20065911
   },
   {
-   "symbol": "MGNI",
+   "symbol": "TTD",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 15.35,
+   "close_date": "2026-12-08",
+   "rsi": 58.8,
+   "volume": 17374828
+  },
+  {
+   "symbol": "GEN",
    "setups": [
     "breakout_20d"
    ],
-   "price": 30.25,
-   "close_date": "2026-12-07",
-   "rsi": 68.4,
-   "volume": 6142952
+   "price": 32.81,
+   "close_date": "2026-12-08",
+   "rsi": 66.8,
+   "volume": 6779984
   },
   {
-   "symbol": "JLHL",
+   "symbol": "CPNG",
    "setups": [
-    "breakout_20d",
-    "reclaim_ma20"
+    "breakout_20d"
    ],
-   "price": 9.42,
-   "close_date": "2026-12-07",
-   "rsi": 72.6,
-   "volume": 18090386
+   "price": 17.36,
+   "close_date": "2026-12-08",
+   "rsi": 67.1,
+   "volume": 12776872
   },
   {
-   "symbol": "COGT",
+   "symbol": "ALH",
    "setups": [
     "bull_flag"
    ],
-   "price": 38.47,
-   "close_date": "2026-12-07",
-   "rsi": 66.0,
-   "volume": 3777994
+   "price": 26.11,
+   "close_date": "2026-12-08",
+   "rsi": 67.6,
+   "volume": 8452403
   },
   {
-   "symbol": "HLN",
+   "symbol": "ELAN",
    "setups": [
     "breakout_20d"
    ],
-   "price": 9.8,
-   "close_date": "2026-12-07",
-   "rsi": 63.3,
-   "volume": 14140667
+   "price": 28.29,
+   "close_date": "2026-12-08",
+   "rsi": 71.0,
+   "volume": 7430453
   },
   {
-   "symbol": "LFST",
+   "symbol": "DBX",
    "setups": [
     "breakout_20d"
    ],
-   "price": 14.63,
-   "close_date": "2026-12-07",
-   "rsi": 57.4,
-   "volume": 9364983
+   "price": 39.25,
+   "close_date": "2026-12-08",
+   "rsi": 68.2,
+   "volume": 5316973
   },
   {
-   "symbol": "HDB",
-   "setups": [
-    "bull_flag"
-   ],
-   "price": 28.49,
-   "close_date": "2026-12-07",
-   "rsi": 69.6,
-   "volume": 4732764
-  },
-  {
-   "symbol": "GTX",
+   "symbol": "BB",
    "setups": [
     "breakout_20d"
    ],
-   "price": 22.21,
-   "close_date": "2026-12-07",
-   "rsi": 54.1,
-   "volume": 5986789
+   "price": 11.12,
+   "close_date": "2026-12-08",
+   "rsi": 66.8,
+   "volume": 17422024
   },
   {
-   "symbol": "ATEN",
+   "symbol": "HST",
    "setups": [
     "breakout_20d"
    ],
-   "price": 36.66,
-   "close_date": "2026-12-07",
-   "rsi": 74.6,
-   "volume": 3425796
-  },
-  {
-   "symbol": "VEEA",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 7.19,
-   "close_date": "2026-12-07",
-   "rsi": 64.5,
-   "volume": 17231132
-  },
-  {
-   "symbol": "AG",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 12.76,
-   "close_date": "2026-12-07",
-   "rsi": 45.3,
-   "volume": 9610899
-  },
-  {
-   "symbol": "WY",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 20.45,
-   "close_date": "2026-12-07",
-   "rsi": 50.6,
-   "volume": 5639829
-  },
-  {
-   "symbol": "VVV",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 39.52,
-   "close_date": "2026-12-07",
-   "rsi": 67.5,
-   "volume": 2915571
-  },
-  {
-   "symbol": "MBGL",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 24.98,
-   "close_date": "2026-12-07",
-   "rsi": 73.7,
-   "volume": 3898634
-  },
-  {
-   "symbol": "RARE",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 19.27,
-   "close_date": "2026-12-07",
-   "rsi": 67.5,
-   "volume": 4934056
-  },
-  {
-   "symbol": "VRDN",
-   "setups": [
-    "breakout_20d",
-    "bull_flag"
-   ],
-   "price": 38.99,
-   "close_date": "2026-12-07",
-   "rsi": 76.7,
-   "volume": 2222990
-  },
-  {
-   "symbol": "TDS",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 34.67,
-   "close_date": "2026-12-07",
-   "rsi": 59.6,
-   "volume": 2486691
-  },
-  {
-   "symbol": "CZR",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 29.45,
-   "close_date": "2026-12-07",
-   "rsi": 57.1,
-   "volume": 2815026
-  },
-  {
-   "symbol": "BZ",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 14.31,
-   "close_date": "2026-12-07",
-   "rsi": 47.8,
-   "volume": 5509901
+   "price": 26.04,
+   "close_date": "2026-12-08",
+   "rsi": 63.1,
+   "volume": 7140945
   },
   {
    "symbol": "NAVN",
    "setups": [
     "bull_flag"
    ],
-   "price": 29.21,
-   "close_date": "2026-12-07",
-   "rsi": 62.3,
-   "volume": 2664760
+   "price": 28.75,
+   "close_date": "2026-12-08",
+   "rsi": 59.1,
+   "volume": 6035388
   },
   {
-   "symbol": "GPK",
+   "symbol": "ZETA",
    "setups": [
-    "bull_flag"
+    "reclaim_ma20"
    ],
-   "price": 11.47,
-   "close_date": "2026-12-07",
-   "rsi": 59.9,
-   "volume": 6729514
+   "price": 35.13,
+   "close_date": "2026-12-08",
+   "rsi": 53.7,
+   "volume": 4920094
+  },
+  {
+   "symbol": "IVZ",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 28.81,
+   "close_date": "2026-12-08",
+   "rsi": 50.3,
+   "volume": 5891624
+  },
+  {
+   "symbol": "DHT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 23.06,
+   "close_date": "2026-12-08",
+   "rsi": 57.3,
+   "volume": 7289945
+  },
+  {
+   "symbol": "MBGL",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 25.2,
+   "close_date": "2026-12-08",
+   "rsi": 74.9,
+   "volume": 5505973
+  },
+  {
+   "symbol": "VIAV",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 31.68,
+   "close_date": "2026-12-08",
+   "rsi": 51.3,
+   "volume": 4339927
+  },
+  {
+   "symbol": "APLE",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 20.25,
+   "close_date": "2026-12-08",
+   "rsi": 68.1,
+   "volume": 6566870
+  },
+  {
+   "symbol": "BKV",
+   "setups": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "price": 11.75,
+   "close_date": "2026-12-08",
+   "rsi": 19.1,
+   "volume": 10647751
+  },
+  {
+   "symbol": "FSLY",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 20.67,
+   "close_date": "2026-12-08",
+   "rsi": 57.4,
+   "volume": 5985910
+  },
+  {
+   "symbol": "EXTR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 30.59,
+   "close_date": "2026-12-08",
+   "rsi": 69.0,
+   "volume": 3824389
+  },
+  {
+   "symbol": "MGM",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 33.71,
+   "close_date": "2026-12-08",
+   "rsi": 54.0,
+   "volume": 3355570
+  },
+  {
+   "symbol": "FNB",
+   "setups": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "price": 15.99,
+   "close_date": "2026-12-08",
+   "rsi": 28.1,
+   "volume": 6906386
+  },
+  {
+   "symbol": "FHB",
+   "setups": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "price": 22.32,
+   "close_date": "2026-12-08",
+   "rsi": 29.1,
+   "volume": 4817721
+  },
+  {
+   "symbol": "COLB",
+   "setups": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "price": 27.17,
+   "close_date": "2026-12-08",
+   "rsi": 27.3,
+   "volume": 3777988
   }
  ],
- "candidates_day": "2026-12-08",
+ "candidates_day": "2026-12-09",
  "seen": {},
  "bots": {
   "jarvis": {
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-09T12:55:00+00:00"
+   "t": "2026-12-09T13:00:00+00:00"
   },
   "scanner": {
    "status": "working",
-   "text": "30 of 789 liquid stocks are up 3% or more right now.",
-   "t": "2026-12-08T15:35:00+00:00"
+   "text": "Scanned the US market: 310 charts matched a setup, 171 fit your $5-$40 price range. Watching the top 30.",
+   "t": "2026-12-09T13:00:00+00:00"
   },
   "entry": {
    "status": "idle",
-   "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-09T12:55:00+00:00"
+   "text": "Waiting for the opening bell (1:00 AM your time).",
+   "t": "2026-12-09T13:00:00+00:00"
   },
   "oracle": {
    "status": "working",
@@ -14877,8 +14879,8 @@
   },
   "news": {
    "status": "working",
-   "text": "Read 8 headlines and filings for 8 stocks.",
-   "t": "2026-12-08T13:00:00+00:00"
+   "text": "Read 18 headlines and filings for 8 stocks.",
+   "t": "2026-12-09T13:00:00+00:00"
   },
   "risk": {
    "status": "working",
@@ -23141,13 +23143,9 @@
  },
  "telegram_health": {
   "sent_ok": 1,
-  "at": "2026-12-08T21:00:01+00:00"
+  "at": "2026-12-09T13:00:00+00:00"
  },
  "telegram_log": [
-  {
-   "sent_ok": 1,
-   "at": "2026-12-02T20:55:00+00:00"
-  },
   {
    "sent_ok": 1,
    "at": "2026-12-02T21:00:00+00:00"
@@ -23224,57 +23222,96 @@
   {
    "sent_ok": 1,
    "at": "2026-12-08T21:00:01+00:00"
+  },
+  {
+   "sent_ok": 1,
+   "at": "2026-12-09T13:00:00+00:00"
   }
  ],
  "news": {
-  "CELH": {
+  "CCL": {
    "headlines": []
   },
   "CHYM": {
-   "headlines": []
-  },
-  "CMCSA": {
    "headlines": [
     {
-     "title": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-comcast-rises-as-management-outlines-2027-reset-at-ubs-conference/?.tsrc=rss",
+     "title": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/fintech-stock-picks-intuit-visa-201109346.html?.tsrc=rss",
      "tags": []
     }
    ]
   },
-  "DBX": {
-   "headlines": []
-  },
-  "ELAN": {
-   "headlines": []
-  },
-  "MDLN": {
-   "headlines": []
-  },
-  "S": {
-   "headlines": []
-  },
-  "SM": {
+  "CMCSA": {
    "headlines": [
     {
-     "title": "SM Energy to sell South Texas assets to BKV for $2bn",
-     "url": "https://www.offshore-technology.com/news/sm-energy-sell-south-texas-assets-bkv-2bn/?.tsrc=rss",
+     "title": "Comcast (CMCSA) Mirrors Telco Rally Amid M&A Buzz",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/comcast-cmcsa-mirrors-telco-rally-053256838.html?.tsrc=rss",
+     "tags": [
+      "deal"
+     ]
+    },
+    {
+     "title": "Comcast (CMCSA) Wins Top Partner Award As Enterprise Networking Credentials Gain Recognition",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/comcast-cmcsa-wins-top-partner-042659827.html?.tsrc=rss",
      "tags": []
     },
     {
-     "title": "Is SM Energy (SM) Stock Fully Priced After Its $2 Billion Asset Sale?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sm-energy-sm-stock-fully-070752223.html?.tsrc=rss",
-     "tags": [
-      "earnings",
-      "deal"
-     ]
+     "title": "Netflix brings something new to the Las Vegas Strip",
+     "url": "https://www.thestreet.com/travel/netflix-is-coming-to-the-las-vegas-strip?.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  "IBN": {
+   "headlines": [
+    {
+     "title": "ICICI Life Insurance Launched Global Wealth Accelerator, enabling NRI customers to build wealth in US Dollars through globally diversified investments with life insurance protection.",
+     "url": "https://finance.yahoo.com/healthcare/articles/icici-life-insurance-launched-global-101300274.html?.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  "INFY": {
+   "headlines": []
+  },
+  "NOK": {
+   "headlines": [
+    {
+     "title": "NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom",
+     "url": "https://stocktwits.com/news-articles/markets/equity/nok-stock-eyes-third-straight-annual-gain-nokia-connects-the-dots-on-ai-native-networks-with-nvidia-sk-telecom/cN5jqBGR9v6?.tsrc=rss",
+     "tags": []
     },
     {
-     "title": "BKV Corp. (BKV) Shares Sink to an All-Time Low. What\u2019s Going On?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/bkv-corp-bkv-shares-sink-021439153.html?.tsrc=rss",
-     "tags": [
-      "deal"
-     ]
+     "title": "Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nokia-sk-telecom-collaborate-ran-080000942.html?.tsrc=rss",
+     "tags": []
+    },
+    {
+     "title": "Is Nokia Oyj (HLSE:NOKIA) Still Undervalued After New AI Deals?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nokia-oyj-hlse-nokia-still-002505049.html?.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  "NTSK": {
+   "headlines": []
+  },
+  "S": {
+   "headlines": [
+    {
+     "title": "Fortinet (FTNT) Jumps 10% Ahead of Business Updates Next Week",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-ftnt-jumps-10-ahead-052241877.html?.tsrc=rss",
+     "tags": []
+    },
+    {
+     "title": "Fastly (FSLY) Climbs Rebounds 9.3%. Here\u2019s Why",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/fastly-fsly-climbs-rebounds-9-052600790.html?.tsrc=rss",
+     "tags": []
+    },
+    {
+     "title": "SentinelOne, Inc. filed a 8-K: director or officer change",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000067/0001583708-26-000067-index.htm",
+     "tags": []
     }
    ]
   }

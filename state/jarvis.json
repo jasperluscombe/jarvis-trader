@@ -3,480 +3,6 @@
  "paused": false,
  "proposals": [
   {
-   "id": "42349569",
-   "symbol": "KDP",
-   "created": "2026-11-11T14:50:00+00:00",
-   "expires": "2026-11-11T15:10:00+00:00",
-   "status": "failed",
-   "plan": {
-    "entry": 37.67,
-    "stop": 37.32,
-    "target": 38.37,
-    "entry_time": "9:50 AM",
-    "stop_label": "opening-range midpoint",
-    "target_label": "2R (two times the risk)",
-    "flat_by": "15:55"
-   },
-   "sizing": {
-    "symbol": "KDP",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-11-11",
-    "entry_time": "9:50 AM",
-    "entry_plan": 37.67,
-    "entry": 37.67,
-    "entry_from": "plan",
-    "stop": 37.32,
-    "target": 38.37,
-    "risk_per_share": 0.35,
-    "reward_risk": 2.0,
-    "stop_label": "opening-range midpoint",
-    "target_label": "2R (two times the risk)",
-    "budget": 54.73,
-    "cash_buffer_pct": 10.0,
-    "cash_buffer": 5.47,
-    "cash_available": 49.26,
-    "max_loss_per_trade_usd": 1.09,
-    "limits": [
-     {
-      "name": "max loss",
-      "usd": 1.09,
-      "per": 0.35,
-      "shares": 3,
-      "how": "$1.09 max loss / 0.35 risk a share",
-      "binds": false
-     },
-     {
-      "name": "position cap",
-      "usd": 49.26,
-      "per": 37.67,
-      "shares": 1,
-      "how": "90% of $54.73 = $49.26 / 37.67",
-      "binds": true
-     },
-     {
-      "name": "max order",
-      "usd": 49.26,
-      "per": 37.67,
-      "shares": 1,
-      "how": "$49.26 / 37.67",
-      "binds": false
-     },
-     {
-      "name": "cash",
-      "usd": 49.26,
-      "per": 37.67,
-      "shares": 1,
-      "how": "budget $54.73 minus the $5.47 cash buffer = $49.26 / 37.67",
-      "binds": false
-     }
-    ],
-    "qty": 1,
-    "bound_by": "position cap",
-    "cost": 37.67,
-    "max_loss": 0.35,
-    "flat_by": "15:55",
-    "order_type": "market",
-    "refusal": null
-   },
-   "order": {
-    "symbol": "KDP",
-    "side": "buy",
-    "qty": "1",
-    "type": "market",
-    "time_in_force": "day",
-    "order_class": "bracket",
-    "take_profit_limit_price": "38.37",
-    "stop_loss_stop_price": "37.32",
-    "why": "opening-range breakout on KDP: 1 shares, bound by your position cap (1 x 0.35 = $0.35 at the stop)",
-    "plan": {
-     "entry": 37.67,
-     "stop": 37.32,
-     "target": 38.37,
-     "risk_per_share": 0.35,
-     "max_loss": 0.35,
-     "setup": "orb",
-     "entry_time": "9:50 AM",
-     "flat_by": "15:55"
-    }
-   },
-   "odds": {
-    "replays": 5000,
-    "seed": 19,
-    "window": 2,
-    "bars_left": 74,
-    "p_target": 0.2082,
-    "p_stop": 0.3998,
-    "p_neither": 0.392,
-    "p_green": 0.499,
-    "median_close": 37.75,
-    "p5_close": 36.95,
-    "p95_close": 38.59,
-    "avg_R": 0.209,
-    "r_at_target": 2.0,
-    "band_paths": 2000,
-    "hist": {
-     "lo": 36.6,
-     "hi": 38.94,
-     "bins": [
-      57,
-      46,
-      65,
-      95,
-      141,
-      190,
-      216,
-      282,
-      364,
-      329,
-      374,
-      398,
-      385,
-      349,
-      344,
-      327,
-      248,
-      213,
-      148,
-      112,
-      99,
-      65,
-      50,
-      27
-     ]
-    },
-    "until": "16:00",
-    "pool_sessions": 59,
-    "pool_from": "2026-08-19",
-    "pool_to": "2026-11-10",
-    "band_times": [
-     "09:50",
-     "09:55",
-     "10:00",
-     "10:05",
-     "10:10",
-     "10:15",
-     "10:20",
-     "10:25",
-     "10:30",
-     "10:35",
-     "10:40",
-     "10:45",
-     "10:50",
-     "10:55",
-     "11:00",
-     "11:05",
-     "11:10",
-     "11:15",
-     "11:20",
-     "11:25",
-     "11:30",
-     "11:35",
-     "11:40",
-     "11:45",
-     "11:50",
-     "11:55",
-     "12:00",
-     "12:05",
-     "12:10",
-     "12:15",
-     "12:20",
-     "12:25",
-     "12:30",
-     "12:35",
-     "12:40",
-     "12:45",
-     "12:50",
-     "12:55",
-     "13:00",
-     "13:05",
-     "13:10",
-     "13:15",
-     "13:20",
-     "13:25",
-     "13:30",
-     "13:35",
-     "13:40",
-     "13:45",
-     "13:50",
-     "13:55",
-     "14:00",
-     "14:05",
-     "14:10",
-     "14:15",
-     "14:20",
-     "14:25",
-     "14:30",
-     "14:35",
-     "14:40",
-     "14:45",
-     "14:50",
-     "14:55",
-     "15:00",
-     "15:05",
-     "15:10",
-     "15:15",
-     "15:20",
-     "15:25",
-     "15:30",
-     "15:35",
-     "15:40",
-     "15:45",
-     "15:50",
-     "15:55",
-     "16:00"
-    ]
-   },
-   "history": {
-    "sessions": 59,
-    "triggered": 37,
-    "target": 8,
-    "stop": 14,
-    "close": 15,
-    "avg_R": 0.121
-   },
-   "target_profit": 0.7,
-   "expected": 0.07,
-   "confidence": "medium"
-  },
-  {
-   "id": "89f13808",
-   "symbol": "IBN",
-   "created": "2026-11-11T14:50:00+00:00",
-   "expires": "2026-11-11T15:10:00+00:00",
-   "status": "passed",
-   "plan": {
-    "entry": 34.41,
-    "stop": 34.27,
-    "target": 34.69,
-    "entry_time": "9:50 AM",
-    "stop_label": "opening-range midpoint",
-    "target_label": "2R (two times the risk)",
-    "flat_by": "15:55"
-   },
-   "sizing": {
-    "symbol": "IBN",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-11-11",
-    "entry_time": "9:50 AM",
-    "entry_plan": 34.41,
-    "entry": 34.41,
-    "entry_from": "plan",
-    "stop": 34.27,
-    "target": 34.69,
-    "risk_per_share": 0.14,
-    "reward_risk": 2.0,
-    "stop_label": "opening-range midpoint",
-    "target_label": "2R (two times the risk)",
-    "budget": 54.73,
-    "cash_buffer_pct": 10.0,
-    "cash_buffer": 5.47,
-    "cash_available": 49.26,
-    "max_loss_per_trade_usd": 1.09,
-    "limits": [
-     {
-      "name": "max loss",
-      "usd": 1.09,
-      "per": 0.14,
-      "shares": 7,
-      "how": "$1.09 max loss / 0.14 risk a share",
-      "binds": false
-     },
-     {
-      "name": "position cap",
-      "usd": 49.26,
-      "per": 34.41,
-      "shares": 1,
-      "how": "90% of $54.73 = $49.26 / 34.41",
-      "binds": true
-     },
-     {
-      "name": "max order",
-      "usd": 49.26,
-      "per": 34.41,
-      "shares": 1,
-      "how": "$49.26 / 34.41",
-      "binds": false
-     },
-     {
-      "name": "cash",
-      "usd": 49.26,
-      "per": 34.41,
-      "shares": 1,
-      "how": "budget $54.73 minus the $5.47 cash buffer = $49.26 / 34.41",
-      "binds": false
-     }
-    ],
-    "qty": 1,
-    "bound_by": "position cap",
-    "cost": 34.41,
-    "max_loss": 0.14,
-    "flat_by": "15:55",
-    "order_type": "market",
-    "refusal": null
-   },
-   "order": {
-    "symbol": "IBN",
-    "side": "buy",
-    "qty": "1",
-    "type": "market",
-    "time_in_force": "day",
-    "order_class": "bracket",
-    "take_profit_limit_price": "34.69",
-    "stop_loss_stop_price": "34.27",
-    "why": "opening-range breakout on IBN: 1 shares, bound by your position cap (1 x 0.14 = $0.14 at the stop)",
-    "plan": {
-     "entry": 34.41,
-     "stop": 34.27,
-     "target": 34.69,
-     "risk_per_share": 0.14,
-     "max_loss": 0.14,
-     "setup": "orb",
-     "entry_time": "9:50 AM",
-     "flat_by": "15:55"
-    }
-   },
-   "odds": {
-    "replays": 5000,
-    "seed": 19,
-    "window": 2,
-    "bars_left": 74,
-    "p_target": 0.282,
-    "p_stop": 0.5086,
-    "p_neither": 0.2094,
-    "p_green": 0.4428,
-    "median_close": 34.45,
-    "p5_close": 34.05,
-    "p95_close": 34.88,
-    "avg_R": 0.167,
-    "r_at_target": 2.0,
-    "band_paths": 2000,
-    "hist": {
-     "lo": 33.92,
-     "hi": 35.02,
-     "bins": [
-      55,
-      69,
-      98,
-      122,
-      150,
-      197,
-      216,
-      256,
-      329,
-      329,
-      399,
-      369,
-      338,
-      383,
-      298,
-      267,
-      262,
-      209,
-      165,
-      113,
-      111,
-      80,
-      56,
-      44
-     ]
-    },
-    "until": "16:00",
-    "pool_sessions": 59,
-    "pool_from": "2026-08-19",
-    "pool_to": "2026-11-10",
-    "band_times": [
-     "09:50",
-     "09:55",
-     "10:00",
-     "10:05",
-     "10:10",
-     "10:15",
-     "10:20",
-     "10:25",
-     "10:30",
-     "10:35",
-     "10:40",
-     "10:45",
-     "10:50",
-     "10:55",
-     "11:00",
-     "11:05",
-     "11:10",
-     "11:15",
-     "11:20",
-     "11:25",
-     "11:30",
-     "11:35",
-     "11:40",
-     "11:45",
-     "11:50",
-     "11:55",
-     "12:00",
-     "12:05",
-     "12:10",
-     "12:15",
-     "12:20",
-     "12:25",
-     "12:30",
-     "12:35",
-     "12:40",
-     "12:45",
-     "12:50",
-     "12:55",
-     "13:00",
-     "13:05",
-     "13:10",
-     "13:15",
-     "13:20",
-     "13:25",
-     "13:30",
-     "13:35",
-     "13:40",
-     "13:45",
-     "13:50",
-     "13:55",
-     "14:00",
-     "14:05",
-     "14:10",
-     "14:15",
-     "14:20",
-     "14:25",
-     "14:30",
-     "14:35",
-     "14:40",
-     "14:45",
-     "14:50",
-     "14:55",
-     "15:00",
-     "15:05",
-     "15:10",
-     "15:15",
-     "15:20",
-     "15:25",
-     "15:30",
-     "15:35",
-     "15:40",
-     "15:45",
-     "15:50",
-     "15:55",
-     "16:00"
-    ]
-   },
-   "history": {
-    "sessions": 59,
-    "triggered": 30,
-    "target": 2,
-    "stop": 11,
-    "close": 17,
-    "avg_R": -0.189
-   },
-   "target_profit": 0.28,
-   "expected": 0.02,
-   "confidence": "low"
-  },
-  {
    "id": "7b981c04",
    "symbol": "VFC",
    "created": "2026-11-11T14:50:00+00:00",
@@ -13373,69 +12899,495 @@
     "stop_pct": 8.01
    },
    "broker_id": "e8fe60bd-b37e-4482-9eaf-b689987e2c33"
+  },
+  {
+   "id": "14da2286",
+   "symbol": "PL",
+   "created": "2026-12-10T14:50:00+00:00",
+   "expires": "2026-12-10T15:10:00+00:00",
+   "status": "placed",
+   "plan": {
+    "entry": 12.51,
+    "stop": 11.83,
+    "target": 13.87,
+    "entry_time": "9:50 AM",
+    "stop_label": "opening-range low",
+    "target_label": "2R (two times the risk)",
+    "flat_by": "15:55"
+   },
+   "sizing": {
+    "symbol": "PL",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-10",
+    "entry_time": "9:50 AM",
+    "entry_plan": 12.51,
+    "entry": 12.51,
+    "entry_from": "plan",
+    "stop": 11.83,
+    "target": 13.87,
+    "risk_per_share": 0.68,
+    "reward_risk": 2.0,
+    "stop_label": "opening-range low",
+    "target_label": "2R (two times the risk)",
+    "budget": 42.03,
+    "cash_buffer_pct": 10.0,
+    "cash_buffer": 4.2,
+    "cash_available": 37.83,
+    "max_loss_per_trade_usd": 1.26,
+    "limits": [
+     {
+      "name": "max loss",
+      "usd": 1.26,
+      "per": 0.68,
+      "shares": 1,
+      "how": "$1.26 max loss / 0.68 risk a share",
+      "binds": true
+     },
+     {
+      "name": "position cap",
+      "usd": 37.83,
+      "per": 12.51,
+      "shares": 3,
+      "how": "90% of $42.03 = $37.83 / 12.51",
+      "binds": false
+     },
+     {
+      "name": "max order",
+      "usd": 37.83,
+      "per": 12.51,
+      "shares": 3,
+      "how": "$37.83 / 12.51",
+      "binds": false
+     },
+     {
+      "name": "cash",
+      "usd": 37.83,
+      "per": 12.51,
+      "shares": 3,
+      "how": "budget $42.03 minus the $4.20 cash buffer = $37.83 / 12.51",
+      "binds": false
+     }
+    ],
+    "qty": 1,
+    "bound_by": "max loss",
+    "cost": 12.51,
+    "max_loss": 0.68,
+    "flat_by": "15:55",
+    "order_type": "market",
+    "refusal": null
+   },
+   "order": {
+    "symbol": "PL",
+    "side": "buy",
+    "qty": "1",
+    "type": "market",
+    "time_in_force": "day",
+    "order_class": "bracket",
+    "take_profit_limit_price": "13.87",
+    "stop_loss_stop_price": "11.83",
+    "why": "opening-range breakout on PL: 1 shares, bound by your $1.26 max loss per trade (1 x 0.68 = $0.68 at the stop)",
+    "plan": {
+     "entry": 12.51,
+     "stop": 11.83,
+     "target": 13.87,
+     "risk_per_share": 0.68,
+     "max_loss": 0.68,
+     "setup": "orb",
+     "entry_time": "9:50 AM",
+     "flat_by": "15:55"
+    }
+   },
+   "odds": {
+    "replays": 5000,
+    "seed": 19,
+    "window": 2,
+    "bars_left": 74,
+    "p_target": 0.0018,
+    "p_stop": 0.0912,
+    "p_neither": 0.907,
+    "p_green": 0.4322,
+    "median_close": 12.44,
+    "p5_close": 11.83,
+    "p95_close": 13.14,
+    "avg_R": -0.072,
+    "r_at_target": 2.0,
+    "band_paths": 2000,
+    "hist": {
+     "lo": 11.62,
+     "hi": 13.44,
+     "bins": [
+      79,
+      72,
+      94,
+      130,
+      169,
+      229,
+      288,
+      318,
+      357,
+      404,
+      392,
+      376,
+      352,
+      331,
+      306,
+      258,
+      166,
+      175,
+      127,
+      101,
+      84,
+      46,
+      49,
+      19
+     ]
+    },
+    "until": "16:00",
+    "pool_sessions": 58,
+    "pool_from": "2026-09-17",
+    "pool_to": "2026-12-09",
+    "band_times": [
+     "09:50",
+     "09:55",
+     "10:00",
+     "10:05",
+     "10:10",
+     "10:15",
+     "10:20",
+     "10:25",
+     "10:30",
+     "10:35",
+     "10:40",
+     "10:45",
+     "10:50",
+     "10:55",
+     "11:00",
+     "11:05",
+     "11:10",
+     "11:15",
+     "11:20",
+     "11:25",
+     "11:30",
+     "11:35",
+     "11:40",
+     "11:45",
+     "11:50",
+     "11:55",
+     "12:00",
+     "12:05",
+     "12:10",
+     "12:15",
+     "12:20",
+     "12:25",
+     "12:30",
+     "12:35",
+     "12:40",
+     "12:45",
+     "12:50",
+     "12:55",
+     "13:00",
+     "13:05",
+     "13:10",
+     "13:15",
+     "13:20",
+     "13:25",
+     "13:30",
+     "13:35",
+     "13:40",
+     "13:45",
+     "13:50",
+     "13:55",
+     "14:00",
+     "14:05",
+     "14:10",
+     "14:15",
+     "14:20",
+     "14:25",
+     "14:30",
+     "14:35",
+     "14:40",
+     "14:45",
+     "14:50",
+     "14:55",
+     "15:00",
+     "15:05",
+     "15:10",
+     "15:15",
+     "15:20",
+     "15:25",
+     "15:30",
+     "15:35",
+     "15:40",
+     "15:45",
+     "15:50",
+     "15:55",
+     "16:00"
+    ]
+   },
+   "history": {
+    "sessions": 58,
+    "triggered": 26,
+    "target": 1,
+    "stop": 6,
+    "close": 19,
+    "avg_R": 0.002
+   },
+   "target_profit": 1.36,
+   "expected": -0.05,
+   "confidence": "high",
+   "in_play": {
+    "gain_pct": 5.84,
+    "rvol": 3.45,
+    "stop_pct": 5.44
+   },
+   "broker_id": "3b56a34a-7242-44f7-93b5-9cd84c3da45a"
+  },
+  {
+   "id": "44af2d98",
+   "symbol": "DEI",
+   "created": "2026-12-10T14:50:00+00:00",
+   "expires": "2026-12-10T15:10:00+00:00",
+   "status": "placed",
+   "plan": {
+    "entry": 9.77,
+    "stop": 9.56,
+    "target": 10.19,
+    "entry_time": "9:50 AM",
+    "stop_label": "opening-range low",
+    "target_label": "2R (two times the risk)",
+    "flat_by": "15:55"
+   },
+   "sizing": {
+    "symbol": "DEI",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-10",
+    "entry_time": "9:50 AM",
+    "entry_plan": 9.77,
+    "entry": 9.77,
+    "entry_from": "plan",
+    "stop": 9.56,
+    "target": 10.19,
+    "risk_per_share": 0.21,
+    "reward_risk": 2.0,
+    "stop_label": "opening-range low",
+    "target_label": "2R (two times the risk)",
+    "budget": 42.03,
+    "cash_buffer_pct": 10.0,
+    "cash_buffer": 4.2,
+    "cash_available": 25.32,
+    "max_loss_per_trade_usd": 1.26,
+    "limits": [
+     {
+      "name": "max loss",
+      "usd": 1.26,
+      "per": 0.21,
+      "shares": 6,
+      "how": "$1.26 max loss / 0.21 risk a share",
+      "binds": false
+     },
+     {
+      "name": "position cap",
+      "usd": 37.83,
+      "per": 9.77,
+      "shares": 3,
+      "how": "90% of $42.03 = $37.83 / 9.77",
+      "binds": false
+     },
+     {
+      "name": "max order",
+      "usd": 37.83,
+      "per": 9.77,
+      "shares": 3,
+      "how": "$37.83 / 9.77",
+      "binds": false
+     },
+     {
+      "name": "cash",
+      "usd": 25.32,
+      "per": 9.77,
+      "shares": 2,
+      "how": "cash $29.52 in trader/portfolio.json minus the $4.20 buffer = $25.32 / 9.77",
+      "binds": true
+     }
+    ],
+    "qty": 2,
+    "bound_by": "cash",
+    "cost": 19.54,
+    "max_loss": 0.42,
+    "flat_by": "15:55",
+    "order_type": "market",
+    "refusal": null
+   },
+   "order": {
+    "symbol": "DEI",
+    "side": "buy",
+    "qty": "2",
+    "type": "market",
+    "time_in_force": "day",
+    "order_class": "bracket",
+    "take_profit_limit_price": "10.19",
+    "stop_loss_stop_price": "9.56",
+    "why": "opening-range breakout on DEI: 2 shares, bound by your cash after the buffer (2 x 0.21 = $0.42 at the stop)",
+    "plan": {
+     "entry": 9.77,
+     "stop": 9.56,
+     "target": 10.19,
+     "risk_per_share": 0.21,
+     "max_loss": 0.42,
+     "setup": "orb",
+     "entry_time": "9:50 AM",
+     "flat_by": "15:55"
+    }
+   },
+   "odds": {
+    "replays": 5000,
+    "seed": 19,
+    "window": 2,
+    "bars_left": 74,
+    "p_target": 0.0166,
+    "p_stop": 0.222,
+    "p_neither": 0.7614,
+    "p_green": 0.4802,
+    "median_close": 9.76,
+    "p5_close": 9.49,
+    "p95_close": 10.06,
+    "avg_R": -0.014,
+    "r_at_target": 2.0,
+    "band_paths": 2000,
+    "hist": {
+     "lo": 9.37,
+     "hi": 10.18,
+     "bins": [
+      64,
+      51,
+      64,
+      109,
+      125,
+      181,
+      229,
+      292,
+      320,
+      358,
+      410,
+      414,
+      379,
+      363,
+      335,
+      301,
+      247,
+      201,
+      145,
+      114,
+      80,
+      74,
+      42,
+      27
+     ]
+    },
+    "until": "16:00",
+    "pool_sessions": 58,
+    "pool_from": "2026-09-17",
+    "pool_to": "2026-12-09",
+    "band_times": [
+     "09:50",
+     "09:55",
+     "10:00",
+     "10:05",
+     "10:10",
+     "10:15",
+     "10:20",
+     "10:25",
+     "10:30",
+     "10:35",
+     "10:40",
+     "10:45",
+     "10:50",
+     "10:55",
+     "11:00",
+     "11:05",
+     "11:10",
+     "11:15",
+     "11:20",
+     "11:25",
+     "11:30",
+     "11:35",
+     "11:40",
+     "11:45",
+     "11:50",
+     "11:55",
+     "12:00",
+     "12:05",
+     "12:10",
+     "12:15",
+     "12:20",
+     "12:25",
+     "12:30",
+     "12:35",
+     "12:40",
+     "12:45",
+     "12:50",
+     "12:55",
+     "13:00",
+     "13:05",
+     "13:10",
+     "13:15",
+     "13:20",
+     "13:25",
+     "13:30",
+     "13:35",
+     "13:40",
+     "13:45",
+     "13:50",
+     "13:55",
+     "14:00",
+     "14:05",
+     "14:10",
+     "14:15",
+     "14:20",
+     "14:25",
+     "14:30",
+     "14:35",
+     "14:40",
+     "14:45",
+     "14:50",
+     "14:55",
+     "15:00",
+     "15:05",
+     "15:10",
+     "15:15",
+     "15:20",
+     "15:25",
+     "15:30",
+     "15:35",
+     "15:40",
+     "15:45",
+     "15:50",
+     "15:55",
+     "16:00"
+    ]
+   },
+   "history": {
+    "sessions": 58,
+    "triggered": 30,
+    "target": 1,
+    "stop": 10,
+    "close": 19,
+    "avg_R": -0.108
+   },
+   "target_profit": 0.84,
+   "expected": -0.01,
+   "confidence": "high",
+   "in_play": {
+    "gain_pct": 5.39,
+    "rvol": 3.19,
+    "stop_pct": 2.15
+   },
+   "broker_id": "cfebdf3e-0cbf-4a8d-8289-60f01b1ed1a9"
   }
  ],
  "events": [
-  {
-   "t": "2026-12-09T13:00:00+00:00",
-   "bot": "jarvis",
-   "text": "Sent the morning brief."
-  },
-  {
-   "t": "2026-12-09T14:50:00+00:00",
-   "bot": "entry",
-   "text": "SPY broke out at $726.52 (9:50 AM)."
-  },
-  {
-   "t": "2026-12-09T14:50:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on SPY: not in play (it's up 0.3% on the day, I need 4%; the stop would be only 0.6% away (costs eat stops under 1%); opening volume is 0.5x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-09T14:50:00+00:00",
-   "bot": "entry",
-   "text": "SPWR broke out at $6.58 (9:50 AM)."
-  },
-  {
-   "t": "2026-12-09T14:50:00+00:00",
-   "bot": "oracle",
-   "text": "SPWR: target first 2%, stop first 21%, neither 77% (5000 replays). History: 12 fired, 2 won, 5 lost."
-  },
-  {
-   "t": "2026-12-09T14:50:00+00:00",
-   "bot": "broker",
-   "text": "Bought 1 SPWR (auto: high confidence)."
-  },
-  {
-   "t": "2026-12-09T14:50:00+00:00",
-   "bot": "entry",
-   "text": "BNAI broke out at $14.50 (9:50 AM)."
-  },
-  {
-   "t": "2026-12-09T14:50:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on BNAI: not in play (opening volume is 0.4x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-09T14:50:00+00:00",
-   "bot": "entry",
-   "text": "ASST broke out at $11.13 (9:50 AM)."
-  },
-  {
-   "t": "2026-12-09T14:50:00+00:00",
-   "bot": "oracle",
-   "text": "ASST: target first 1%, stop first 25%, neither 74% (5000 replays). History: 30 fired, 2 won, 12 lost."
-  },
-  {
-   "t": "2026-12-09T14:50:00+00:00",
-   "bot": "broker",
-   "text": "Bought 2 ASST (auto: medium confidence)."
-  },
-  {
-   "t": "2026-12-09T14:50:00+00:00",
-   "bot": "entry",
-   "text": "BYND broke out at $8.00 (9:50 AM)."
-  },
   {
    "t": "2026-12-09T14:50:00+00:00",
    "bot": "jarvis",
@@ -13775,6 +13727,66 @@
    "t": "2026-12-10T13:00:00+00:00",
    "bot": "jarvis",
    "text": "Sent the morning brief."
+  },
+  {
+   "t": "2026-12-10T14:50:00+00:00",
+   "bot": "entry",
+   "text": "TSLA broke out at $357.75 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-10T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on TSLA: not in play (it's up 2.5% on the day, I need 4%; opening volume is 1.3x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-10T14:50:00+00:00",
+   "bot": "entry",
+   "text": "PL broke out at $12.51 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-10T14:50:00+00:00",
+   "bot": "oracle",
+   "text": "PL: target first 0%, stop first 9%, neither 91% (5000 replays). History: 26 fired, 1 won, 6 lost."
+  },
+  {
+   "t": "2026-12-10T14:50:00+00:00",
+   "bot": "broker",
+   "text": "Bought 1 PL (auto: high confidence)."
+  },
+  {
+   "t": "2026-12-10T14:50:00+00:00",
+   "bot": "entry",
+   "text": "DEI broke out at $9.77 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-10T14:50:00+00:00",
+   "bot": "oracle",
+   "text": "DEI: target first 2%, stop first 22%, neither 76% (5000 replays). History: 30 fired, 1 won, 10 lost."
+  },
+  {
+   "t": "2026-12-10T14:50:00+00:00",
+   "bot": "broker",
+   "text": "Bought 2 DEI (auto: high confidence)."
+  },
+  {
+   "t": "2026-12-10T14:50:00+00:00",
+   "bot": "entry",
+   "text": "QFIN broke out at $5.52 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-10T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on QFIN: not in play (opening volume is 0.1x normal, I need 1.5x)."
+  },
+  {
+   "t": "2026-12-10T14:50:00+00:00",
+   "bot": "entry",
+   "text": "BYND broke out at $9.05 (9:50 AM)."
+  },
+  {
+   "t": "2026-12-10T14:50:00+00:00",
+   "bot": "jarvis",
+   "text": "Passed on BYND: not in play (it's up 3.3% on the day, I need 4%; opening volume is 1.2x normal, I need 1.5x)."
   }
  ],
  "trades": [
@@ -14662,6 +14674,40 @@
    "fill": 5.98,
    "exit_fill": 5.85,
    "slip_pct": -0.167
+  },
+  {
+   "date": "2026-12-10",
+   "t": "2026-12-10T14:50:00+00:00",
+   "symbol": "PL",
+   "qty": 1,
+   "entry": 12.51,
+   "stop": 11.83,
+   "target": 13.87,
+   "max_loss": 0.68,
+   "target_profit": 1.36,
+   "source": "auto: high confidence",
+   "confidence": "high",
+   "paper": true,
+   "result": null,
+   "order_id": "3b56a34a-7242-44f7-93b5-9cd84c3da45a",
+   "strategy": "in_play"
+  },
+  {
+   "date": "2026-12-10",
+   "t": "2026-12-10T14:50:00+00:00",
+   "symbol": "DEI",
+   "qty": 2,
+   "entry": 9.77,
+   "stop": 9.56,
+   "target": 10.19,
+   "max_loss": 0.42,
+   "target_profit": 0.84,
+   "source": "auto: high confidence",
+   "confidence": "high",
+   "paper": true,
+   "result": null,
+   "order_id": "cfebdf3e-0cbf-4a8d-8289-60f01b1ed1a9",
+   "strategy": "in_play"
   }
  ],
  "done": {
@@ -14977,32 +15023,38 @@
   }
  ],
  "candidates_day": "2026-12-10",
- "seen": {},
+ "seen": {
+  "TSLA": "triggered",
+  "PL": "triggered",
+  "DEI": "triggered",
+  "QFIN": "triggered",
+  "BYND": "triggered"
+ },
  "bots": {
   "jarvis": {
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-10T14:45:00+00:00"
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "scanner": {
    "status": "working",
-   "text": "15 of 821 liquid stocks are up 3% or more right now.",
-   "t": "2026-12-10T14:45:00+00:00"
+   "text": "16 of 821 liquid stocks are up 3% or more right now.",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "entry": {
    "status": "working",
-   "text": "Checked 22 charts at 9:45 AM New York: 0 breakouts.",
-   "t": "2026-12-10T14:45:00+00:00"
+   "text": "Checked 23 charts at 9:50 AM New York: 5 breakouts.",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "oracle": {
    "status": "working",
-   "text": "Scored 28 breakout signals for the shadow book.",
-   "t": "2026-12-09T21:00:00+00:00"
+   "text": "DEI: target first 2%, stop first 22%, neither 76% (5000 replays). History: 30 fired, 1 won, 10 lost.",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "broker": {
    "status": "working",
-   "text": "Closing anything still open before the bell.",
-   "t": "2026-12-09T20:55:00+00:00"
+   "text": "Bought 2 DEI (auto: high confidence).",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "news": {
    "status": "working",
@@ -18257,8 +18309,128 @@
  ],
  "charts": {
   "date": "2026-12-10",
-  "updated": "2026-12-10T14:45:00+00:00",
+  "updated": "2026-12-10T14:50:00+00:00",
   "symbols": {
+   "DEI": {
+    "bars": [
+     [
+      1796913000,
+      9.62,
+      9.66,
+      9.56,
+      9.61
+     ],
+     [
+      1796913300,
+      9.61,
+      9.72,
+      9.61,
+      9.7
+     ],
+     [
+      1796913600,
+      9.69,
+      9.72,
+      9.69,
+      9.69
+     ],
+     [
+      1796913900,
+      9.69,
+      9.77,
+      9.68,
+      9.77
+     ],
+     [
+      1796914220,
+      9.78,
+      9.78,
+      9.78,
+      9.78
+     ]
+    ],
+    "or_high": 9.72,
+    "or_low": 9.56,
+    "plans": [
+     {
+      "entry": 9.77,
+      "stop": 9.56,
+      "target": 10.19,
+      "t": "2026-12-10T14:50:00+00:00",
+      "source": "auto: high confidence"
+     }
+    ],
+    "fills": [
+     {
+      "symbol": "DEI",
+      "side": "buy",
+      "price": 9.79,
+      "qty": 2.0,
+      "t": "2026-12-10T14:50:22.716404Z",
+      "type": "market"
+     }
+    ]
+   },
+   "PL": {
+    "bars": [
+     [
+      1796913000,
+      12.01,
+      12.18,
+      11.83,
+      12.08
+     ],
+     [
+      1796913300,
+      12.06,
+      12.42,
+      12.04,
+      12.26
+     ],
+     [
+      1796913600,
+      12.26,
+      12.46,
+      12.26,
+      12.38
+     ],
+     [
+      1796913900,
+      12.41,
+      12.54,
+      12.0,
+      12.51
+     ],
+     [
+      1796914223,
+      12.6,
+      12.6,
+      12.6,
+      12.6
+     ]
+    ],
+    "or_high": 12.46,
+    "or_low": 11.83,
+    "plans": [
+     {
+      "entry": 12.51,
+      "stop": 11.83,
+      "target": 13.87,
+      "t": "2026-12-10T14:50:00+00:00",
+      "source": "auto: high confidence"
+     }
+    ],
+    "fills": [
+     {
+      "symbol": "PL",
+      "side": "buy",
+      "price": 12.56,
+      "qty": 1.0,
+      "t": "2026-12-10T14:50:18.462282Z",
+      "type": "market"
+     }
+    ]
+   },
    "QQQ": {
     "bars": [
      [
@@ -18283,11 +18455,18 @@
       655.45
      ],
      [
-      1796913913,
-      655.4,
-      655.4,
-      655.4,
-      655.4
+      1796913900,
+      655.42,
+      656.7,
+      653.14,
+      654.17
+     ],
+     [
+      1796914223,
+      654.76,
+      654.76,
+      654.76,
+      654.76
      ]
     ],
     "or_high": 657.37,
@@ -18299,10 +18478,10 @@
     "bars": [
      [
       1796913000,
-      717.95,
-      722.6,
+      719.88,
+      722.62,
       717.85,
-      721.02
+      721.11
      ],
      [
       1796913300,
@@ -18319,11 +18498,18 @@
       723.5
      ],
      [
-      1796913915,
-      723.43,
-      723.43,
-      723.43,
-      723.43
+      1796913900,
+      723.52,
+      724.18,
+      720.37,
+      722.26
+     ],
+     [
+      1796914223,
+      722.42,
+      722.42,
+      722.42,
+      722.42
      ]
     ],
     "or_high": 725.58,
@@ -18355,11 +18541,18 @@
       356.99
      ],
      [
-      1796913916,
-      357.05,
-      357.05,
-      357.05,
-      357.05
+      1796913900,
+      357.02,
+      358.65,
+      356.86,
+      357.75
+     ],
+     [
+      1796914223,
+      358.15,
+      358.15,
+      358.15,
+      358.15
      ]
     ],
     "or_high": 357.18,
@@ -18391,11 +18584,18 @@
       131.66
      ],
      [
-      1796913917,
-      131.85,
-      131.85,
-      131.85,
-      131.85
+      1796913900,
+      131.66,
+      132.49,
+      130.72,
+      130.93
+     ],
+     [
+      1796914213,
+      130.98,
+      130.98,
+      130.98,
+      130.98
      ]
     ],
     "or_high": 132.89,
@@ -18427,11 +18627,18 @@
       350.89
      ],
      [
-      1796913916,
-      351.05,
-      351.05,
-      351.05,
+      1796913900,
+      350.85,
+      351.46,
+      350.78,
       351.05
+     ],
+     [
+      1796914223,
+      350.92,
+      350.92,
+      350.92,
+      350.92
      ]
     ],
     "or_high": 351.78,
@@ -18443,10 +18650,10 @@
     "bars": [
      [
       1796913000,
-      28.13,
+      28.12,
       28.13,
       27.88,
-      27.92
+      27.93
      ],
      [
       1796913300,
@@ -18463,51 +18670,22 @@
       27.76
      ],
      [
-      1796913910,
+      1796913900,
       27.74,
-      27.74,
-      27.74,
-      27.74
+      27.97,
+      27.71,
+      27.81
+     ],
+     [
+      1796914220,
+      27.8,
+      27.8,
+      27.8,
+      27.8
      ]
     ],
     "or_high": 28.13,
     "or_low": 27.68,
-    "plans": [],
-    "fills": []
-   },
-   "SH": {
-    "bars": [
-     [
-      1796913000,
-      34.57,
-      34.58,
-      34.36,
-      34.41
-     ],
-     [
-      1796913300,
-      34.44,
-      34.45,
-      34.28,
-      34.33
-     ],
-     [
-      1796913600,
-      34.31,
-      34.33,
-      34.24,
-      34.31
-     ],
-     [
-      1796913918,
-      34.31,
-      34.31,
-      34.31,
-      34.31
-     ]
-    ],
-    "or_high": 34.58,
-    "or_low": 34.24,
     "plans": [],
     "fills": []
    }
@@ -18518,146 +18696,146 @@
   "QQQ": {
    "status": "waiting",
    "level": 657.37,
-   "last": 655.45,
-   "vs": -0.29,
-   "reason": "last close $655.45 (9:40 bar), $1.92 under the range high $657.37 (-0.29%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "last": 654.17,
+   "vs": -0.49,
+   "reason": "last close $654.17 (9:45 bar), $3.20 under the range high $657.37 (-0.49%)",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "SPY": {
    "status": "waiting",
    "level": 725.58,
-   "last": 723.5,
-   "vs": -0.29,
-   "reason": "last close $723.50 (9:40 bar), $2.08 under the range high $725.58 (-0.29%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "last": 722.26,
+   "vs": -0.46,
+   "reason": "last close $722.26 (9:45 bar), $3.33 under the range high $725.58 (-0.46%)",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "TSLA": {
-   "status": "waiting",
+   "status": "triggered",
    "level": 357.18,
-   "last": 356.99,
-   "vs": -0.05,
-   "reason": "last close $356.99 (9:40 bar), $0.18 under the range high $357.18 (-0.05%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "last": 357.75,
+   "vs": 0.16,
+   "reason": "the 9:45 bar closed above the range high",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "NVDA": {
    "status": "waiting",
    "level": 132.89,
-   "last": 131.66,
-   "vs": -0.93,
-   "reason": "last close $131.66 (9:40 bar), $1.23 under the range high $132.89 (-0.93%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "last": 130.93,
+   "vs": -1.47,
+   "reason": "last close $130.93 (9:45 bar), $1.96 under the range high $132.89 (-1.47%)",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "AAPL": {
    "status": "waiting",
    "level": 351.78,
-   "last": 350.89,
-   "vs": -0.25,
-   "reason": "last close $350.89 (9:40 bar), $0.89 under the range high $351.78 (-0.25%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "last": 351.05,
+   "vs": -0.21,
+   "reason": "last close $351.05 (9:45 bar), $0.73 under the range high $351.78 (-0.21%)",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "PSQ": {
    "status": "waiting",
    "level": 28.13,
-   "last": 27.76,
-   "vs": -1.3,
-   "reason": "last close $27.76 (9:40 bar), $0.36 under the range high $28.13 (-1.30%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "last": 27.81,
+   "vs": -1.16,
+   "reason": "last close $27.81 (9:45 bar), $0.32 under the range high $28.13 (-1.16%)",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "SH": {
    "status": "waiting",
    "level": 34.58,
-   "last": 34.31,
-   "vs": -0.75,
-   "reason": "last close $34.31 (9:40 bar), $0.26 under the range high $34.58 (-0.75%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "last": 34.37,
+   "vs": -0.59,
+   "reason": "last close $34.37 (9:45 bar), $0.21 under the range high $34.58 (-0.59%)",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "SPWR": {
    "status": "waiting",
    "level": 6.07,
-   "last": 5.97,
-   "vs": -1.65,
-   "reason": "last close $5.97 (9:40 bar), $0.10 under the range high $6.07 (-1.65%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "last": 6.0,
+   "vs": -1.15,
+   "reason": "last close $6.00 (9:45 bar), $0.07 under the range high $6.07 (-1.15%)",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "XHG": {
    "status": "waiting",
    "level": 9.8,
-   "last": 9.06,
-   "vs": -7.55,
-   "reason": "last close $9.06 (9:40 bar), $0.74 under the range high $9.80 (-7.55%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "last": 9.1,
+   "vs": -7.14,
+   "reason": "last close $9.10 (9:45 bar), $0.70 under the range high $9.80 (-7.14%)",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "GLUE": {
    "status": "waiting",
    "level": 11.76,
-   "last": 11.09,
-   "vs": -5.74,
-   "reason": "last close $11.09 (9:40 bar), $0.67 under the range high $11.76 (-5.74%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "last": 11.16,
+   "vs": -5.1,
+   "reason": "last close $11.16 (9:45 bar), $0.60 under the range high $11.76 (-5.10%)",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "XPEV": {
    "status": "waiting",
    "level": 8.6,
    "last": 8.58,
    "vs": -0.23,
-   "reason": "last close $8.58 (9:40 bar), $0.02 under the range high $8.60 (-0.23%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "reason": "last close $8.58 (9:45 bar), $0.02 under the range high $8.60 (-0.23%)",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "SMDS": {
    "status": "waiting",
    "level": 10.66,
-   "last": 10.26,
-   "vs": -3.8,
-   "reason": "last close $10.26 (9:40 bar), $0.40 under the range high $10.66 (-3.80%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "last": 10.25,
+   "vs": -3.85,
+   "reason": "last close $10.25 (9:45 bar), $0.41 under the range high $10.66 (-3.85%)",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "SKYD": {
    "status": "waiting",
    "level": 6.88,
-   "last": 6.78,
-   "vs": -1.53,
-   "reason": "last close $6.78 (9:40 bar), $0.11 under the range high $6.88 (-1.53%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "last": 6.81,
+   "vs": -0.97,
+   "reason": "last close $6.81 (9:45 bar), $0.07 under the range high $6.88 (-0.97%)",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "CIFR": {
    "status": "waiting",
    "level": 7.95,
-   "last": 7.89,
-   "vs": -0.75,
-   "reason": "last close $7.89 (9:40 bar), $0.06 under the range high $7.95 (-0.75%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "last": 7.94,
+   "vs": -0.12,
+   "reason": "last close $7.94 (9:45 bar), $0.01 under the range high $7.95 (-0.12%)",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "PL": {
-   "status": "waiting",
+   "status": "triggered",
    "level": 12.46,
-   "last": 12.38,
-   "vs": -0.64,
-   "reason": "last close $12.38 (9:40 bar), $0.08 under the range high $12.46 (-0.64%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "last": 12.51,
+   "vs": 0.4,
+   "reason": "the 9:45 bar closed above the range high",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "RIVN": {
    "status": "waiting",
    "level": 11.37,
-   "last": 11.36,
-   "vs": -0.04,
-   "reason": "last close $11.36 (9:40 bar), $0.01 under the range high $11.37 (-0.04%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "last": 11.3,
+   "vs": -0.66,
+   "reason": "last close $11.30 (9:45 bar), $0.07 under the range high $11.37 (-0.66%)",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "DEI": {
-   "status": "waiting",
+   "status": "triggered",
    "level": 9.72,
-   "last": 9.69,
-   "vs": -0.36,
-   "reason": "last close $9.69 (9:40 bar), $0.03 under the range high $9.72 (-0.36%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "last": 9.77,
+   "vs": 0.51,
+   "reason": "the 9:45 bar closed above the range high",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "JACK": {
    "status": "waiting",
-   "level": 12.65,
-   "last": 12.44,
-   "vs": -1.66,
-   "reason": "last close $12.44 (9:35 bar), $0.21 under the range high $12.65 (-1.66%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "level": 13.43,
+   "last": 12.91,
+   "vs": -3.87,
+   "reason": "last close $12.91 (9:45 bar), $0.52 under the range high $13.43 (-3.87%)",
+   "t": "2026-12-10T14:50:00+00:00"
   },
   "AVEX": {
    "status": "waiting",
@@ -18686,21 +18864,49 @@
   "ARQQ": {
    "status": "waiting",
    "level": 19.25,
-   "last": 18.6,
-   "vs": -3.38,
-   "reason": "last close $18.60 (9:40 bar), $0.65 under the range high $19.25 (-3.38%)",
-   "t": "2026-12-10T14:45:00+00:00"
+   "last": 18.96,
+   "vs": -1.51,
+   "reason": "last close $18.96 (9:45 bar), $0.29 under the range high $19.25 (-1.51%)",
+   "t": "2026-12-10T14:50:00+00:00"
+  },
+  "QFIN": {
+   "status": "triggered",
+   "level": 5.41,
+   "last": 5.52,
+   "vs": 2.03,
+   "reason": "the 9:45 bar closed above the range high",
+   "t": "2026-12-10T14:50:00+00:00"
+  },
+  "BYND": {
+   "status": "triggered",
+   "level": 8.95,
+   "last": 9.05,
+   "vs": 1.12,
+   "reason": "the 9:45 bar closed above the range high",
+   "t": "2026-12-10T14:50:00+00:00"
+  },
+  "ARDT": {
+   "status": "waiting",
+   "level": 17.51,
+   "last": 17.02,
+   "vs": -2.77,
+   "reason": "last close $17.02 (9:40 bar), $0.49 under the range high $17.51 (-2.77%)",
+   "t": "2026-12-10T14:50:00+00:00"
+  },
+  "GPRE": {
+   "status": "waiting",
+   "level": 12.86,
+   "last": 12.77,
+   "vs": -0.7,
+   "reason": "last close $12.77 (9:45 bar), $0.09 under the range high $12.86 (-0.70%)",
+   "t": "2026-12-10T14:50:00+00:00"
   }
  },
  "telegram_health": {
-  "updates_error": "<urlopen error [Errno 104] Connection reset by peer>",
-  "at": "2026-12-10T14:35:00+00:00"
+  "sent_ok": 2,
+  "at": "2026-12-10T14:50:00+00:00"
  },
  "telegram_log": [
-  {
-   "sent_ok": 1,
-   "at": "2026-12-07T14:50:00+00:00"
-  },
   {
    "sent_ok": 1,
    "at": "2026-12-07T14:55:00+00:00"
@@ -18777,6 +18983,10 @@
   {
    "updates_error": "<urlopen error [Errno 104] Connection reset by peer>",
    "at": "2026-12-10T14:35:00+00:00"
+  },
+  {
+   "sent_ok": 2,
+   "at": "2026-12-10T14:50:00+00:00"
   }
  ],
  "news": {
@@ -18920,7 +19130,7 @@
   }
  ],
  "movers": {
-  "t": "2026-12-10T14:45:00+00:00",
+  "t": "2026-12-10T14:50:00+00:00",
   "checked": 821,
   "rows": [
    {
@@ -18932,24 +19142,52 @@
    },
    {
     "symbol": "XHG",
-    "price": 9.22,
+    "price": 9.21,
     "prev_close": 7.92,
-    "gain_pct": 16.41,
-    "volume": 1527996
+    "gain_pct": 16.28,
+    "volume": 1647365
    },
    {
     "symbol": "GLUE",
-    "price": 11.06,
+    "price": 11.21,
     "prev_close": 9.66,
-    "gain_pct": 14.52,
-    "volume": 641028
+    "gain_pct": 16.05,
+    "volume": 754248
    },
    {
     "symbol": "XPEV",
-    "price": 8.57,
-    "prev_close": 7.96,
-    "gain_pct": 7.76,
-    "volume": 2812260
+    "price": 8.59,
+    "prev_close": 7.97,
+    "gain_pct": 7.78,
+    "volume": 3052433
+   },
+   {
+    "symbol": "PL",
+    "price": 12.57,
+    "prev_close": 11.82,
+    "gain_pct": 6.35,
+    "volume": 2611462
+   },
+   {
+    "symbol": "SKYD",
+    "price": 6.8,
+    "prev_close": 6.45,
+    "gain_pct": 5.5,
+    "volume": 2396373
+   },
+   {
+    "symbol": "DEI",
+    "price": 9.77,
+    "prev_close": 9.27,
+    "gain_pct": 5.39,
+    "volume": 319048
+   },
+   {
+    "symbol": "CIFR",
+    "price": 7.95,
+    "prev_close": 7.55,
+    "gain_pct": 5.3,
+    "volume": 7584462
    },
    {
     "symbol": "SMDS",
@@ -18959,74 +19197,53 @@
     "volume": 3749486
    },
    {
-    "symbol": "SKYD",
-    "price": 6.78,
-    "prev_close": 6.45,
-    "gain_pct": 5.2,
-    "volume": 2148459
-   },
-   {
-    "symbol": "CIFR",
-    "price": 7.93,
-    "prev_close": 7.55,
-    "gain_pct": 5.03,
-    "volume": 5518325
-   },
-   {
-    "symbol": "PL",
-    "price": 12.42,
-    "prev_close": 11.85,
-    "gain_pct": 4.81,
-    "volume": 2016158
-   },
-   {
-    "symbol": "RIVN",
-    "price": 11.32,
-    "prev_close": 10.81,
-    "gain_pct": 4.71,
-    "volume": 6597912
-   },
-   {
-    "symbol": "DEI",
-    "price": 9.69,
-    "prev_close": 9.27,
-    "gain_pct": 4.53,
-    "volume": 250897
+    "symbol": "ARQQ",
+    "price": 19.01,
+    "prev_close": 18.08,
+    "gain_pct": 5.14,
+    "volume": 228282
    },
    {
     "symbol": "JACK",
-    "price": 12.88,
+    "price": 12.91,
     "prev_close": 12.33,
-    "gain_pct": 4.5,
-    "volume": 101571
+    "gain_pct": 4.7,
+    "volume": 111912
    },
    {
-    "symbol": "AVEX",
-    "price": 17.07,
-    "prev_close": 16.41,
-    "gain_pct": 3.99,
-    "volume": 41529
+    "symbol": "QFIN",
+    "price": 5.52,
+    "prev_close": 5.3,
+    "gain_pct": 4.15,
+    "volume": 96873
    },
    {
-    "symbol": "NTSK",
-    "price": 35.55,
-    "prev_close": 34.33,
-    "gain_pct": 3.54,
-    "volume": 1000606
+    "symbol": "RIVN",
+    "price": 11.25,
+    "prev_close": 10.81,
+    "gain_pct": 4.07,
+    "volume": 7771589
    },
    {
-    "symbol": "KRMN",
-    "price": 35.21,
-    "prev_close": 34.06,
-    "gain_pct": 3.38,
-    "volume": 186992
+    "symbol": "BYND",
+    "price": 9.05,
+    "prev_close": 8.76,
+    "gain_pct": 3.31,
+    "volume": 461567
    },
    {
-    "symbol": "ARQQ",
-    "price": 18.67,
-    "prev_close": 18.08,
+    "symbol": "ARDT",
+    "price": 17.25,
+    "prev_close": 16.71,
     "gain_pct": 3.26,
-    "volume": 191014
+    "volume": 111619
+   },
+   {
+    "symbol": "GPRE",
+    "price": 12.77,
+    "prev_close": 12.38,
+    "gain_pct": 3.15,
+    "volume": 100242
    }
   ]
  },
@@ -28804,6 +29021,86 @@
    "took": false,
    "r_old": 1.142,
    "r_new": 0.598
+  },
+  {
+   "date": "2026-12-10",
+   "t": "2026-12-10T14:50:00+00:00",
+   "symbol": "TSLA",
+   "time": "9:50 AM",
+   "price": 357.75,
+   "or_high": 357.18,
+   "or_low": 348.86,
+   "prev_close": 349.02,
+   "gain_pct": 2.5,
+   "stop_pct": 2.48,
+   "rvol": 1.27,
+   "in_play": false,
+   "why": "it's up 2.5% on the day, I need 4%; opening volume is 1.3x normal, I need 1.5x",
+   "took": false
+  },
+  {
+   "date": "2026-12-10",
+   "t": "2026-12-10T14:50:00+00:00",
+   "symbol": "PL",
+   "time": "9:50 AM",
+   "price": 12.51,
+   "or_high": 12.46,
+   "or_low": 11.83,
+   "prev_close": 11.82,
+   "gain_pct": 5.84,
+   "stop_pct": 5.44,
+   "rvol": 3.45,
+   "in_play": true,
+   "why": "",
+   "took": true
+  },
+  {
+   "date": "2026-12-10",
+   "t": "2026-12-10T14:50:00+00:00",
+   "symbol": "DEI",
+   "time": "9:50 AM",
+   "price": 9.77,
+   "or_high": 9.72,
+   "or_low": 9.56,
+   "prev_close": 9.27,
+   "gain_pct": 5.39,
+   "stop_pct": 2.15,
+   "rvol": 3.19,
+   "in_play": true,
+   "why": "",
+   "took": true
+  },
+  {
+   "date": "2026-12-10",
+   "t": "2026-12-10T14:50:00+00:00",
+   "symbol": "QFIN",
+   "time": "9:50 AM",
+   "price": 5.52,
+   "or_high": 5.41,
+   "or_low": 5.28,
+   "prev_close": 5.3,
+   "gain_pct": 4.15,
+   "stop_pct": 4.35,
+   "rvol": 0.15,
+   "in_play": false,
+   "why": "opening volume is 0.1x normal, I need 1.5x",
+   "took": false
+  },
+  {
+   "date": "2026-12-10",
+   "t": "2026-12-10T14:50:00+00:00",
+   "symbol": "BYND",
+   "time": "9:50 AM",
+   "price": 9.05,
+   "or_high": 8.95,
+   "or_low": 8.35,
+   "prev_close": 8.76,
+   "gain_pct": 3.31,
+   "stop_pct": 7.73,
+   "rvol": 1.2,
+   "in_play": false,
+   "why": "it's up 3.3% on the day, I need 4%; opening volume is 1.2x normal, I need 1.5x",
+   "took": false
   }
  ],
  "leftover_tries": {

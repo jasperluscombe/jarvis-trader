@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-11T12:55:00+00:00",
- "updated_local": "Fri 11 Dec 11:25 PM",
+ "updated_utc": "2026-12-11T13:00:01+00:00",
+ "updated_local": "Fri 11 Dec 11:30 PM",
  "timezone": "Adelaide",
  "tz": "Australia/Adelaide",
  "mode": "PAPER",
@@ -6612,7 +6612,7 @@
   }
  ],
  "market_open": false,
- "next_checkin_utc": "2026-12-11T13:00:00+00:00",
+ "next_checkin_utc": "2026-12-11T13:05:00+00:00",
  "settings": {
   "auto": "ON for high and medium confidence",
   "target": "2R",
@@ -7264,31 +7264,31 @@
    "role": "Your buddy. Messages you, takes your yes.",
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-11T12:55:00+00:00"
+   "t": "2026-12-11T13:00:01+00:00"
   },
   {
    "id": "scanner",
    "name": "Scout",
    "role": "Scans ~6,000 US stocks before the open, then finds the ones in play after it.",
-   "status": "idle",
-   "text": "12 of 821 liquid stocks are up 3% or more right now.",
-   "t": "2026-12-10T15:35:00+00:00"
+   "status": "working",
+   "text": "Scanned the US market: 189 charts matched a setup, 120 fit your $5-$40 price range. Watching the top 30.",
+   "t": "2026-12-11T13:00:01+00:00"
   },
   {
    "id": "news",
    "name": "Herald",
    "role": "Reads headlines and SEC filings for the watchlist.",
-   "status": "idle",
-   "text": "Read 22 headlines and filings for 8 stocks.",
-   "t": "2026-12-10T13:00:00+00:00"
+   "status": "working",
+   "text": "News check failed: n3.12/ssl.py\", line 1116, in read\n    return self._sslobj.read(len, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTimeoutError: The read operation timed out",
+   "t": "2026-12-11T13:00:01+00:00"
   },
   {
    "id": "entry",
    "name": "Spotter",
    "role": "Watches each chart for a breakout above the opening range.",
    "status": "idle",
-   "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-11T12:55:00+00:00"
+   "text": "Waiting for the opening bell (1:00 AM your time).",
+   "t": "2026-12-11T13:00:01+00:00"
   },
   {
    "id": "oracle",
@@ -7317,106 +7317,192 @@
  ],
  "watchlist": [
   {
-   "symbol": "NU",
-   "price": 13.03,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": [
-    {
-     "title": "Nu vs. SoFi Technologies: Which Stock Is a Better Buy for 2027?",
-     "url": "https://www.fool.com/coverage/better-buy/2026/12/09/nu-vs-sofi-technologies-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "symbol": "CHWY",
-   "price": 26.38,
-   "setups": [
-    "breakout_20d",
-    "reclaim_ma20"
-   ],
-   "news": [
-    {
-     "title": "Chewy Stock After Earnings Beat Has The Bull Case Changed?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-stock-earnings-beat-bull-072431449.html?.tsrc=rss",
-     "tags": [
-      "earnings",
-      "capital"
-     ]
-    }
-   ]
-  },
-  {
-   "symbol": "B",
-   "price": 36.82,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": [
-    {
-     "title": "Our Pick Of The Best Canadian Undervalued Stocks In December 2026",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/pick-best-canadian-undervalued-stocks-031629513.html?.tsrc=rss",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "symbol": "BMNR",
-   "price": 12.5,
-   "setups": [
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
    "symbol": "RKT",
-   "price": 15.43,
+   "price": 14.87,
    "setups": [
     "bull_flag"
    ],
    "news": []
   },
   {
-   "symbol": "CIFR",
-   "price": 7.55,
+   "symbol": "CPRT",
+   "price": 31.95,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "PINS",
+   "price": 20.39,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "PL",
+   "price": 12.36,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "NLY",
+   "price": 17.55,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "SKYD",
+   "price": 6.93,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "ET",
+   "price": 19.16,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "VNDA",
+   "price": 5.62,
    "setups": [
     "breakout_20d"
    ],
-   "news": [
-    {
-     "title": "What Is The Biggest Risk To Cipher Digital Stock?",
-     "url": "https://www.trefis.com/stock/cifr/articles/633549/what-is-the-biggest-risk-to-cipher-digital-stock/2026-12-10?.tsrc=rss",
-     "tags": []
-    }
-   ]
+   "news": []
   },
   {
-   "symbol": "FHN",
-   "price": 21.33,
+   "symbol": "IONS",
+   "price": 28.94,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "ZTO",
+   "price": 20.95,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "VSNT",
+   "price": 37.72,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "MDA",
+   "price": 31.32,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "DNLI",
+   "price": 22.46,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "BEPC",
+   "price": 33.5,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "OXM",
+   "price": 22.99,
    "setups": [
     "oversold_bounce"
    ],
    "news": []
   },
   {
-   "symbol": "NAVN",
-   "price": 33.84,
+   "symbol": "DX",
+   "price": 10.04,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "NEO",
+   "price": 17.51,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "RELY",
+   "price": 24.3,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "YMM",
+   "price": 9.22,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "GLUE",
+   "price": 11.11,
    "setups": [
     "breakout_20d"
    ],
-   "news": [
-    {
-     "title": "Navan (NAVN) Reached Its First GAAP Operating Profit",
-     "url": "https://finance.yahoo.com/technology/ai/articles/navan-navn-reached-first-gaap-111432515.html?.tsrc=rss",
-     "tags": []
-    }
-   ]
+   "news": []
   },
   {
-   "symbol": "XHG",
-   "price": 7.92,
+   "symbol": "AMTM",
+   "price": 24.87,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "VRDN",
+   "price": 38.54,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "KBR",
+   "price": 37.65,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "MATW",
+   "price": 20.68,
    "setups": [
     "breakout_20d",
     "reclaim_ma20"
@@ -7424,121 +7510,16 @@
    "news": []
   },
   {
-   "symbol": "HPQ",
-   "price": 31.11,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "RIOT",
-   "price": 18.88,
+   "symbol": "HESM",
+   "price": 30.34,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "MP",
-   "price": 38.73,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "MWH",
-   "price": 28.4,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "ASX",
-   "price": 32.98,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "CPNG",
-   "price": 17.5,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "VKTX",
-   "price": 34.95,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "QXO",
-   "price": 12.48,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "CHYM",
-   "price": 36.74,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "XP",
-   "price": 15.52,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "ELAN",
-   "price": 28.61,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "FPS",
-   "price": 22.55,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "COMP",
-   "price": 11.33,
-   "setups": [
-    "breakout_20d",
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "CELH",
-   "price": 36.01,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "ASST",
-   "price": 10.52,
+   "symbol": "CVI",
+   "price": 28.77,
    "setups": [
     "oversold",
     "oversold_bounce"
@@ -7546,50 +7527,34 @@
    "news": []
   },
   {
-   "symbol": "PR",
-   "price": 21.87,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "IAG",
-   "price": 18.73,
+   "symbol": "ORC",
+   "price": 5.19,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "CTVA",
-   "price": 8.08,
-   "setups": [
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "WY",
-   "price": 20.64,
+   "symbol": "INN",
+   "price": 7.22,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "KTOS",
-   "price": 32.76,
+   "symbol": "GGAL",
+   "price": 27.75,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "MOS",
-   "price": 21.07,
+   "symbol": "UPBD",
+   "price": 30.62,
    "setups": [
-    "reclaim_ma20"
+    "bull_flag"
    ],
    "news": []
   }
@@ -8552,6 +8517,21 @@
  ],
  "events": [
   {
+   "t": "2026-12-11T13:00:01+00:00",
+   "bot": "jarvis",
+   "text": "Sent the morning brief."
+  },
+  {
+   "t": "2026-12-11T13:00:01+00:00",
+   "bot": "news",
+   "text": "News check failed: n3.12/ssl.py\", line 1116, in read\n    return self._sslobj.read(len, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTimeoutError: The read operation timed out"
+  },
+  {
+   "t": "2026-12-11T13:00:01+00:00",
+   "bot": "scanner",
+   "text": "Scanned the US market: 189 charts matched a setup, 120 fit your $5-$40 price range. Watching the top 30."
+  },
+  {
    "t": "2026-12-11T08:30:00+00:00",
    "bot": "risk",
    "text": "Limits resized to your $41.44 account: $1.24 a trade, $4.14 a day, orders up to $37.30."
@@ -8735,21 +8715,6 @@
    "t": "2026-12-10T14:50:00+00:00",
    "bot": "broker",
    "text": "Bought 2 DEI (auto: high confidence)."
-  },
-  {
-   "t": "2026-12-10T14:50:00+00:00",
-   "bot": "oracle",
-   "text": "DEI: target first 2%, stop first 22%, neither 76% (5000 replays). History: 30 fired, 1 won, 10 lost."
-  },
-  {
-   "t": "2026-12-10T14:50:00+00:00",
-   "bot": "entry",
-   "text": "DEI broke out at $9.77 (9:50 AM)."
-  },
-  {
-   "t": "2026-12-10T14:50:00+00:00",
-   "bot": "broker",
-   "text": "Bought 1 PL (auto: high confidence)."
   }
  ],
  "errors": []

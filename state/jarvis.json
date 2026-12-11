@@ -13390,21 +13390,6 @@
  "events": [
   {
    "t": "2026-12-09T14:55:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on CTRI: not in play (opening volume is 0.5x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-09T14:55:00+00:00",
-   "bot": "entry",
-   "text": "BHVN broke out at $15.27 (9:50 AM)."
-  },
-  {
-   "t": "2026-12-09T14:55:00+00:00",
-   "bot": "oracle",
-   "text": "BHVN: target first 4%, stop first 33%, neither 63% (5000 replays). History: 31 fired, 5 won, 7 lost."
-  },
-  {
-   "t": "2026-12-09T14:55:00+00:00",
    "bot": "risk",
    "text": "Skipped BHVN: one share of BHVN costs $15.27, more than your cash limit (cash $9.56 in trader/portfolio.json minus the $4.46 buffer = $5.10 / 15.27). No order."
   },
@@ -13787,6 +13772,21 @@
    "t": "2026-12-11T08:30:00+00:00",
    "bot": "risk",
    "text": "Limits resized to your $41.44 account: $1.24 a trade, $4.14 a day, orders up to $37.30."
+  },
+  {
+   "t": "2026-12-11T13:00:01+00:00",
+   "bot": "scanner",
+   "text": "Scanned the US market: 189 charts matched a setup, 120 fit your $5-$40 price range. Watching the top 30."
+  },
+  {
+   "t": "2026-12-11T13:00:01+00:00",
+   "bot": "news",
+   "text": "News check failed: n3.12/ssl.py\", line 1116, in read\n    return self._sslobj.read(len, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTimeoutError: The read operation timed out"
+  },
+  {
+   "t": "2026-12-11T13:00:01+00:00",
+   "bot": "jarvis",
+   "text": "Sent the morning brief."
   }
  ],
  "trades": [
@@ -14719,332 +14719,330 @@
  "done": {
   "daily_goal": "2026-11-09",
   "recap": "2026-12-10",
-  "brief": "2026-12-10",
+  "brief": "2026-12-11",
   "overnight_warning": "2026-11-27"
  },
  "candidates": [
-  {
-   "symbol": "NU",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 13.03,
-   "close_date": "2026-12-09",
-   "rsi": 55.2,
-   "volume": 118257436
-  },
-  {
-   "symbol": "CHWY",
-   "setups": [
-    "breakout_20d",
-    "reclaim_ma20"
-   ],
-   "price": 26.38,
-   "close_date": "2026-12-09",
-   "rsi": 75.0,
-   "volume": 48792912
-  },
-  {
-   "symbol": "B",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 36.82,
-   "close_date": "2026-12-09",
-   "rsi": 49.7,
-   "volume": 25262245
-  },
-  {
-   "symbol": "BMNR",
-   "setups": [
-    "oversold_bounce"
-   ],
-   "price": 12.5,
-   "close_date": "2026-12-09",
-   "rsi": 34.6,
-   "volume": 53994224
-  },
   {
    "symbol": "RKT",
    "setups": [
     "bull_flag"
    ],
-   "price": 15.43,
-   "close_date": "2026-12-09",
-   "rsi": 62.0,
-   "volume": 37799290
+   "price": 14.87,
+   "close_date": "2026-12-10",
+   "rsi": 55.3,
+   "volume": 39771464
   },
   {
-   "symbol": "CIFR",
+   "symbol": "CPRT",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 31.95,
+   "close_date": "2026-12-10",
+   "rsi": 57.1,
+   "volume": 17869071
+  },
+  {
+   "symbol": "PINS",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 20.39,
+   "close_date": "2026-12-10",
+   "rsi": 53.9,
+   "volume": 21350456
+  },
+  {
+   "symbol": "PL",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 12.36,
+   "close_date": "2026-12-10",
+   "rsi": 50.9,
+   "volume": 35114566
+  },
+  {
+   "symbol": "NLY",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 17.55,
+   "close_date": "2026-12-10",
+   "rsi": 46.6,
+   "volume": 13791748
+  },
+  {
+   "symbol": "SKYD",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 6.93,
+   "close_date": "2026-12-10",
+   "rsi": 48.2,
+   "volume": 32839254
+  },
+  {
+   "symbol": "ET",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 19.16,
+   "close_date": "2026-12-10",
+   "rsi": 46.8,
+   "volume": 7837347
+  },
+  {
+   "symbol": "VNDA",
    "setups": [
     "breakout_20d"
    ],
-   "price": 7.55,
-   "close_date": "2026-12-09",
-   "rsi": 52.7,
-   "volume": 60435524
+   "price": 5.62,
+   "close_date": "2026-12-10",
+   "rsi": 73.7,
+   "volume": 26498279
   },
   {
-   "symbol": "FHN",
+   "symbol": "IONS",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 28.94,
+   "close_date": "2026-12-10",
+   "rsi": 37.7,
+   "volume": 3800368
+  },
+  {
+   "symbol": "ZTO",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 20.95,
+   "close_date": "2026-12-10",
+   "rsi": 59.9,
+   "volume": 4614521
+  },
+  {
+   "symbol": "VSNT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 37.72,
+   "close_date": "2026-12-10",
+   "rsi": 63.8,
+   "volume": 2409618
+  },
+  {
+   "symbol": "MDA",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 31.32,
+   "close_date": "2026-12-10",
+   "rsi": 58.9,
+   "volume": 2476626
+  },
+  {
+   "symbol": "DNLI",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 22.46,
+   "close_date": "2026-12-10",
+   "rsi": 62.0,
+   "volume": 3409903
+  },
+  {
+   "symbol": "BEPC",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 33.5,
+   "close_date": "2026-12-10",
+   "rsi": 59.1,
+   "volume": 2095737
+  },
+  {
+   "symbol": "OXM",
    "setups": [
     "oversold_bounce"
    ],
-   "price": 21.33,
-   "close_date": "2026-12-09",
-   "rsi": 34.0,
-   "volume": 21116274
+   "price": 22.99,
+   "close_date": "2026-12-10",
+   "rsi": 37.3,
+   "volume": 3037159
   },
   {
-   "symbol": "NAVN",
+   "symbol": "DX",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 10.04,
+   "close_date": "2026-12-10",
+   "rsi": 46.5,
+   "volume": 6679527
+  },
+  {
+   "symbol": "NEO",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 17.51,
+   "close_date": "2026-12-10",
+   "rsi": 55.9,
+   "volume": 3495776
+  },
+  {
+   "symbol": "RELY",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 24.3,
+   "close_date": "2026-12-10",
+   "rsi": 58.5,
+   "volume": 2505517
+  },
+  {
+   "symbol": "YMM",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 9.22,
+   "close_date": "2026-12-10",
+   "rsi": 55.6,
+   "volume": 6499650
+  },
+  {
+   "symbol": "GLUE",
    "setups": [
     "breakout_20d"
    ],
-   "price": 33.84,
-   "close_date": "2026-12-09",
-   "rsi": 75.4,
-   "volume": 12459817
+   "price": 11.11,
+   "close_date": "2026-12-10",
+   "rsi": 59.1,
+   "volume": 4939701
   },
   {
-   "symbol": "XHG",
+   "symbol": "AMTM",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 24.87,
+   "close_date": "2026-12-10",
+   "rsi": 61.9,
+   "volume": 2156383
+  },
+  {
+   "symbol": "VRDN",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 38.54,
+   "close_date": "2026-12-10",
+   "rsi": 73.8,
+   "volume": 1355467
+  },
+  {
+   "symbol": "KBR",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 37.65,
+   "close_date": "2026-12-10",
+   "rsi": 58.8,
+   "volume": 1374233
+  },
+  {
+   "symbol": "MATW",
    "setups": [
     "breakout_20d",
     "reclaim_ma20"
    ],
-   "price": 7.92,
-   "close_date": "2026-12-09",
-   "rsi": 90.0,
-   "volume": 43030310
+   "price": 20.68,
+   "close_date": "2026-12-10",
+   "rsi": 59.9,
+   "volume": 2305086
   },
   {
-   "symbol": "HPQ",
-   "setups": [
-    "bull_flag"
-   ],
-   "price": 31.11,
-   "close_date": "2026-12-09",
-   "rsi": 54.1,
-   "volume": 10919055
-  },
-  {
-   "symbol": "RIOT",
+   "symbol": "HESM",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 18.88,
-   "close_date": "2026-12-09",
-   "rsi": 55.2,
-   "volume": 17908590
+   "price": 30.34,
+   "close_date": "2026-12-10",
+   "rsi": 46.7,
+   "volume": 1564098
   },
   {
-   "symbol": "MP",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 38.73,
-   "close_date": "2026-12-09",
-   "rsi": 51.3,
-   "volume": 8450900
-  },
-  {
-   "symbol": "MWH",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 28.4,
-   "close_date": "2026-12-09",
-   "rsi": 53.5,
-   "volume": 11001245
-  },
-  {
-   "symbol": "ASX",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 32.98,
-   "close_date": "2026-12-09",
-   "rsi": 47.3,
-   "volume": 9262189
-  },
-  {
-   "symbol": "CPNG",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 17.5,
-   "close_date": "2026-12-09",
-   "rsi": 68.0,
-   "volume": 16314925
-  },
-  {
-   "symbol": "VKTX",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 34.95,
-   "close_date": "2026-12-09",
-   "rsi": 63.4,
-   "volume": 7964275
-  },
-  {
-   "symbol": "QXO",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 12.48,
-   "close_date": "2026-12-09",
-   "rsi": 55.8,
-   "volume": 21446973
-  },
-  {
-   "symbol": "CHYM",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 36.74,
-   "close_date": "2026-12-09",
-   "rsi": 71.9,
-   "volume": 6030180
-  },
-  {
-   "symbol": "XP",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 15.52,
-   "close_date": "2026-12-09",
-   "rsi": 44.7,
-   "volume": 13956501
-  },
-  {
-   "symbol": "ELAN",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 28.61,
-   "close_date": "2026-12-09",
-   "rsi": 72.9,
-   "volume": 7478873
-  },
-  {
-   "symbol": "FPS",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 22.55,
-   "close_date": "2026-12-09",
-   "rsi": 49.8,
-   "volume": 8920409
-  },
-  {
-   "symbol": "COMP",
-   "setups": [
-    "breakout_20d",
-    "bull_flag"
-   ],
-   "price": 11.33,
-   "close_date": "2026-12-09",
-   "rsi": 61.2,
-   "volume": 17466672
-  },
-  {
-   "symbol": "CELH",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 36.01,
-   "close_date": "2026-12-09",
-   "rsi": 66.0,
-   "volume": 5461815
-  },
-  {
-   "symbol": "ASST",
+   "symbol": "CVI",
    "setups": [
     "oversold",
     "oversold_bounce"
    ],
-   "price": 10.52,
-   "close_date": "2026-12-09",
-   "rsi": 28.4,
-   "volume": 18129719
+   "price": 28.77,
+   "close_date": "2026-12-10",
+   "rsi": 22.3,
+   "volume": 1547879
   },
   {
-   "symbol": "PR",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 21.87,
-   "close_date": "2026-12-09",
-   "rsi": 46.2,
-   "volume": 8472941
-  },
-  {
-   "symbol": "IAG",
+   "symbol": "ORC",
    "setups": [
     "breakout_20d"
    ],
-   "price": 18.73,
-   "close_date": "2026-12-09",
-   "rsi": 59.9,
-   "volume": 9858788
+   "price": 5.19,
+   "close_date": "2026-12-10",
+   "rsi": 63.1,
+   "volume": 8487963
   },
   {
-   "symbol": "CTVA",
-   "setups": [
-    "oversold_bounce"
-   ],
-   "price": 8.08,
-   "close_date": "2026-12-09",
-   "rsi": 32.1,
-   "volume": 22568600
-  },
-  {
-   "symbol": "WY",
+   "symbol": "INN",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 20.64,
-   "close_date": "2026-12-09",
-   "rsi": 53.1,
-   "volume": 7817876
+   "price": 7.22,
+   "close_date": "2026-12-10",
+   "rsi": 53.9,
+   "volume": 5418285
   },
   {
-   "symbol": "KTOS",
+   "symbol": "GGAL",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 32.76,
-   "close_date": "2026-12-09",
-   "rsi": 49.6,
-   "volume": 4843756
+   "price": 27.75,
+   "close_date": "2026-12-10",
+   "rsi": 45.0,
+   "volume": 1388431
   },
   {
-   "symbol": "MOS",
+   "symbol": "UPBD",
    "setups": [
-    "reclaim_ma20"
+    "bull_flag"
    ],
-   "price": 21.07,
-   "close_date": "2026-12-09",
-   "rsi": 51.7,
-   "volume": 7498851
+   "price": 30.62,
+   "close_date": "2026-12-10",
+   "rsi": 72.8,
+   "volume": 1229520
   }
  ],
- "candidates_day": "2026-12-10",
+ "candidates_day": "2026-12-11",
  "seen": {},
  "bots": {
   "jarvis": {
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-11T12:55:00+00:00"
+   "t": "2026-12-11T13:00:01+00:00"
   },
   "scanner": {
    "status": "working",
-   "text": "12 of 821 liquid stocks are up 3% or more right now.",
-   "t": "2026-12-10T15:35:00+00:00"
+   "text": "Scanned the US market: 189 charts matched a setup, 120 fit your $5-$40 price range. Watching the top 30.",
+   "t": "2026-12-11T13:00:01+00:00"
   },
   "entry": {
    "status": "idle",
-   "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-11T12:55:00+00:00"
+   "text": "Waiting for the opening bell (1:00 AM your time).",
+   "t": "2026-12-11T13:00:01+00:00"
   },
   "oracle": {
    "status": "working",
@@ -15058,8 +15056,8 @@
   },
   "news": {
    "status": "working",
-   "text": "Read 22 headlines and filings for 8 stocks.",
-   "t": "2026-12-10T13:00:00+00:00"
+   "text": "News check failed: n3.12/ssl.py\", line 1116, in read\n    return self._sslobj.read(len, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTimeoutError: The read operation timed out",
+   "t": "2026-12-11T13:00:01+00:00"
   },
   "risk": {
    "status": "working",
@@ -23122,13 +23120,9 @@
  },
  "telegram_health": {
   "sent_ok": 1,
-  "at": "2026-12-10T21:00:00+00:00"
+  "at": "2026-12-11T13:00:01+00:00"
  },
  "telegram_log": [
-  {
-   "sent_ok": 1,
-   "at": "2026-12-07T21:00:00+00:00"
-  },
   {
    "sent_ok": 1,
    "at": "2026-12-08T13:00:00+00:00"
@@ -23205,113 +23199,13 @@
   {
    "sent_ok": 1,
    "at": "2026-12-10T21:00:00+00:00"
+  },
+  {
+   "sent_ok": 1,
+   "at": "2026-12-11T13:00:01+00:00"
   }
  ],
- "news": {
-  "B": {
-   "headlines": [
-    {
-     "title": "Our Pick Of The Best Canadian Undervalued Stocks In December 2026",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/pick-best-canadian-undervalued-stocks-031629513.html?.tsrc=rss",
-     "tags": []
-    }
-   ]
-  },
-  "BMNR": {
-   "headlines": []
-  },
-  "CHWY": {
-   "headlines": [
-    {
-     "title": "Chewy Stock After Earnings Beat Has The Bull Case Changed?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-stock-earnings-beat-bull-072431449.html?.tsrc=rss",
-     "tags": [
-      "earnings",
-      "capital"
-     ]
-    },
-    {
-     "title": "CHWY Stock Heads For Best Week Since April 2022: Analyst Questions If Chewy\u2019s Earnings Rally Is Justified",
-     "url": "https://stocktwits.com/news-articles/markets/equity/chwy-stock-q3-earnings-short-sqeeze-not-justified-analyst-price-target/cN5ZNlXR9DO?.tsrc=rss",
-     "tags": [
-      "earnings"
-     ]
-    },
-    {
-     "title": "Chewy (CHWY) Suddenly Gets 28% Boost. Here\u2019s Why",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-chwy-suddenly-gets-28-004029310.html?.tsrc=rss",
-     "tags": [
-      "earnings",
-      "capital"
-     ]
-    }
-   ]
-  },
-  "CIFR": {
-   "headlines": [
-    {
-     "title": "What Is The Biggest Risk To Cipher Digital Stock?",
-     "url": "https://www.trefis.com/stock/cifr/articles/633549/what-is-the-biggest-risk-to-cipher-digital-stock/2026-12-10?.tsrc=rss",
-     "tags": []
-    },
-    {
-     "title": "Riot Platforms Has Slid Since June: Why Northland Sees 91% Upside",
-     "url": "https://www.tikr.com/blog/riot-platforms-has-slid-since-june-why-northland-sees-91-upside?ref=yahoofinance&tlnk=yf-261210-q3c836pm&.tsrc=rss",
-     "tags": [
-      "analyst"
-     ]
-    }
-   ]
-  },
-  "FHN": {
-   "headlines": []
-  },
-  "NAVN": {
-   "headlines": [
-    {
-     "title": "Navan (NAVN) Reached Its First GAAP Operating Profit",
-     "url": "https://finance.yahoo.com/technology/ai/articles/navan-navn-reached-first-gaap-111432515.html?.tsrc=rss",
-     "tags": []
-    },
-    {
-     "title": "Navan: 3 Key Takeaways for Long-Term Investors",
-     "url": "https://www.fool.com/earnings/takeaways/2026/12/10/navan-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-     "tags": []
-    },
-    {
-     "title": "Why Navan Stock Surged Today",
-     "url": "https://www.fool.com/investing/2026/12/09/why-navan-stock-surged-today/?.tsrc=rss",
-     "tags": []
-    }
-   ]
-  },
-  "NU": {
-   "headlines": [
-    {
-     "title": "Nu vs. SoFi Technologies: Which Stock Is a Better Buy for 2027?",
-     "url": "https://www.fool.com/coverage/better-buy/2026/12/09/nu-vs-sofi-technologies-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-     "tags": []
-    },
-    {
-     "title": "Nu Holdings Stock Climbs on $2 Billion Buyback",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-stock-climbs-2-203847137.html?.tsrc=rss",
-     "tags": [
-      "capital"
-     ]
-    },
-    {
-     "title": "SoFi, Nu Holdings or Robinhood? Only One Fintech Stock Gets My Money Through 2027",
-     "url": "https://www.tikr.com/blog/sofi-nu-holdings-or-robinhood-only-one-fintech-stock-gets-my-money-through-2027?ref=yahoofinance&tlnk=yf-261209-wrfq6834&.tsrc=rss",
-     "tags": [
-      "earnings"
-     ]
-    }
-   ]
-  },
-  "RKT": {
-   "headlines": []
-  }
- },
+ "news": {},
  "managed": [
   {
    "symbol": "AAPL",

@@ -1,22 +1,22 @@
 {
- "updated_utc": "2026-12-12T08:00:00+00:00",
- "updated_local": "Sat 12 Dec 6:30 PM",
+ "updated_utc": "2026-12-12T08:30:00+00:00",
+ "updated_local": "Sat 12 Dec 7:00 PM",
  "timezone": "Adelaide",
  "tz": "Australia/Adelaide",
  "mode": "PAPER",
  "paused": false,
  "auto_trade": true,
  "account": {
-  "equity": 40.12,
-  "cash": 40.12,
-  "day_pl": -1.32,
+  "equity": 40.1,
+  "cash": 40.1,
+  "day_pl": 0.0,
   "start": 50.0
  },
  "perf": {
   "start": 50.0,
-  "now": 40.12,
-  "return_usd": -9.88,
-  "return_pct": -19.76,
+  "now": 40.1,
+  "return_usd": -9.9,
+  "return_pct": -19.8,
   "realised": -9.4,
   "unrealised": 0,
   "trades": 54,
@@ -27,8 +27,8 @@
   "avg_r": -0.093,
   "max_dd_pct": -19.85,
   "max_dd_usd": -9.93,
-  "sharpe": -11.82,
-  "sharpe_days": 16,
+  "sharpe": -11.34,
+  "sharpe_days": 17,
   "fees": 0.0,
   "avg_slip_pct": 0.344,
   "slip_trades": 31,
@@ -395,8 +395,8 @@
   ]
  },
  "limits": {
-  "max_loss_per_trade_usd": 1.24,
-  "max_daily_loss_usd": 4.14,
+  "max_loss_per_trade_usd": 1.2,
+  "max_daily_loss_usd": 4.01,
   "max_trades_per_day": 10,
   "min_reward_risk": 1.5,
   "no_entries_before": "09:45",
@@ -408,18 +408,14 @@
   "risk_used": 0
  },
  "goals": {
-  "day_pl": -1.32,
-  "week_pl": -7.47,
-  "daily_goal": 0.83,
+  "day_pl": 0.0,
+  "week_pl": -7.49,
+  "daily_goal": 0.8,
   "weekly_goal": 3.81,
   "day_hit": false,
   "week_hit": false
  },
  "equity_history": [
-  {
-   "t": "2026-12-04T17:40:00+00:00",
-   "eq": 47.58
-  },
   {
    "t": "2026-12-04T17:45:00+00:00",
    "eq": 47.68
@@ -2015,6 +2011,10 @@
   {
    "t": "2026-12-12T03:00:00+00:00",
    "eq": 40.12
+  },
+  {
+   "t": "2026-12-12T08:30:00+00:00",
+   "eq": 40.1
   }
  ],
  "stats": {
@@ -6626,7 +6626,7 @@
   }
  ],
  "market_open": false,
- "next_checkin_utc": "2026-12-12T08:30:00+00:00",
+ "next_checkin_utc": "2026-12-12T09:00:00+00:00",
  "settings": {
   "auto": "ON for high and medium confidence",
   "target": "2R",
@@ -7282,7 +7282,7 @@
    "role": "Your buddy. Messages you, takes your yes.",
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-12T08:00:00+00:00"
+   "t": "2026-12-12T08:30:00+00:00"
   },
   {
    "id": "scanner",
@@ -7306,7 +7306,7 @@
    "role": "Watches each chart for a breakout above the opening range.",
    "status": "idle",
    "text": "No US market today. Resting.",
-   "t": "2026-12-12T08:00:00+00:00"
+   "t": "2026-12-12T08:30:00+00:00"
   },
   {
    "id": "oracle",
@@ -7320,9 +7320,9 @@
    "id": "risk",
    "name": "Guard",
    "role": "Sizes the trade to your $ limits and blocks anything over them.",
-   "status": "idle",
-   "text": "Skipped ADNT: one share of ADNT costs $14.74, more than your cash limit (cash $6.76 in trader/portfolio.json minus the $4.14 buffer = $2.62 / 14.74). No order.",
-   "t": "2026-12-11T15:35:00+00:00"
+   "status": "working",
+   "text": "Limits resized to your $40.10 account: $1.20 a trade, $4.01 a day, orders up to $36.09.",
+   "t": "2026-12-12T08:30:00+00:00"
   },
   {
    "id": "broker",
@@ -8545,6 +8545,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-12T08:30:00+00:00",
+   "bot": "risk",
+   "text": "Limits resized to your $40.10 account: $1.20 a trade, $4.01 a day, orders up to $36.09."
+  },
+  {
    "t": "2026-12-11T21:00:00+00:00",
    "bot": "jarvis",
    "text": "Sent the day's recap."
@@ -8738,11 +8743,6 @@
    "t": "2026-12-11T15:10:00+00:00",
    "bot": "jarvis",
    "text": "Passed on QXO: not in play (opening volume is 0.7x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-11T15:10:00+00:00",
-   "bot": "entry",
-   "text": "QXO broke out at $12.13 (10:10 AM)."
   }
  ],
  "errors": []

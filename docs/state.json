@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-14T12:55:01+00:00",
- "updated_local": "Mon 14 Dec 11:25 PM",
+ "updated_utc": "2026-12-14T13:00:01+00:00",
+ "updated_local": "Mon 14 Dec 11:30 PM",
  "timezone": "Adelaide",
  "tz": "Australia/Adelaide",
  "mode": "PAPER",
@@ -6626,7 +6626,7 @@
   }
  ],
  "market_open": false,
- "next_checkin_utc": "2026-12-14T13:00:00+00:00",
+ "next_checkin_utc": "2026-12-14T13:05:00+00:00",
  "settings": {
   "auto": "ON for high and medium confidence",
   "target": "2R",
@@ -7282,31 +7282,31 @@
    "role": "Your buddy. Messages you, takes your yes.",
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-14T12:55:01+00:00"
+   "t": "2026-12-14T13:00:01+00:00"
   },
   {
    "id": "scanner",
    "name": "Scout",
    "role": "Scans ~6,000 US stocks before the open, then finds the ones in play after it.",
-   "status": "idle",
-   "text": "30 of 812 liquid stocks are up 3% or more right now.",
-   "t": "2026-12-11T15:35:00+00:00"
+   "status": "working",
+   "text": "Scanned the US market: 463 charts matched a setup, 277 fit your $5-$40 price range. Watching the top 30.",
+   "t": "2026-12-14T13:00:01+00:00"
   },
   {
    "id": "news",
    "name": "Herald",
    "role": "Reads headlines and SEC filings for the watchlist.",
-   "status": "idle",
-   "text": "News check failed: n3.12/ssl.py\", line 1116, in read\n    return self._sslobj.read(len, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTimeoutError: The read operation timed out",
-   "t": "2026-12-11T13:00:01+00:00"
+   "status": "working",
+   "text": "Read 11 headlines and filings for 8 stocks.",
+   "t": "2026-12-14T13:00:01+00:00"
   },
   {
    "id": "entry",
    "name": "Spotter",
    "role": "Watches each chart for a breakout above the opening range.",
    "status": "idle",
-   "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-14T12:55:01+00:00"
+   "text": "Waiting for the opening bell (1:00 AM your time).",
+   "t": "2026-12-14T13:00:01+00:00"
   },
   {
    "id": "oracle",
@@ -7335,16 +7335,106 @@
  ],
  "watchlist": [
   {
+   "symbol": "AAL",
+   "price": 12.92,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": [
+    {
+     "title": "What Just Happened To American Airlines Stock?",
+     "url": "https://www.trefis.com/stock/aal/articles/634614/what-just-happened-to-american-airlines-stock/2026-12-14?.tsrc=rss",
+     "tags": [
+      "earnings"
+     ]
+    }
+   ]
+  },
+  {
+   "symbol": "NU",
+   "price": 12.62,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": [
+    {
+     "title": "This Week In Digital Payment - Indonesia's Digital Economy: Growth Opportunities and Strategic Insights",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/week-digital-payment-indonesias-digital-123725847.html?.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "symbol": "CHWY",
+   "price": 26.72,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": [
+    {
+     "title": "Chewy Announces $200 Million Buyback as Top Shareholder Sells",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-announces-200-million-buyback-113217516.html?.tsrc=rss",
+     "tags": [
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
    "symbol": "RKT",
-   "price": 14.87,
+   "price": 15.54,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": [
+    {
+     "title": "How Hard Could A Sell-Off Hit Rocket Lab Stock?",
+     "url": "https://www.trefis.com/stock/rklb/articles/634450/how-hard-could-a-sell-off-hit-rocket-lab-stock/2026-12-14?.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "symbol": "RIVN",
+   "price": 11.98,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": [
+    {
+     "title": "What Faraday Future Exiting EV Manufacturing Means for Rivian and Lucid Investors",
+     "url": "https://247wallst.com/investing/2026/12/14/what-faraday-future-exiting-ev-manufacturing-means-for-rivian-and-lucid-investors/?.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "symbol": "CDE",
+   "price": 12.67,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "CELH",
+   "price": 35.41,
    "setups": [
     "bull_flag"
    ],
    "news": []
   },
   {
-   "symbol": "CPRT",
-   "price": 31.95,
+   "symbol": "LIFE",
+   "price": 38.32,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "AGNC",
+   "price": 8.04,
    "setups": [
     "reclaim_ma20"
    ],
@@ -7352,192 +7442,15 @@
   },
   {
    "symbol": "PINS",
-   "price": 20.39,
+   "price": 20.5,
    "setups": [
     "bull_flag"
    ],
    "news": []
   },
   {
-   "symbol": "PL",
-   "price": 12.36,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "NLY",
-   "price": 17.55,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "SKYD",
-   "price": 6.93,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "ET",
-   "price": 19.16,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "VNDA",
-   "price": 5.62,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "IONS",
-   "price": 28.94,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "ZTO",
-   "price": 20.95,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "VSNT",
-   "price": 37.72,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "MDA",
-   "price": 31.32,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "DNLI",
-   "price": 22.46,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "BEPC",
-   "price": 33.5,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "OXM",
-   "price": 22.99,
-   "setups": [
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "DX",
-   "price": 10.04,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "NEO",
-   "price": 17.51,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "RELY",
-   "price": 24.3,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "YMM",
-   "price": 9.22,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "GLUE",
-   "price": 11.11,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "AMTM",
-   "price": 24.87,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "VRDN",
-   "price": 38.54,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "KBR",
-   "price": 37.65,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "MATW",
-   "price": 20.68,
-   "setups": [
-    "breakout_20d",
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "HESM",
-   "price": 30.34,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "CVI",
-   "price": 28.77,
+   "symbol": "WHR",
+   "price": 20.8,
    "setups": [
     "oversold",
     "oversold_bounce"
@@ -7545,32 +7458,156 @@
    "news": []
   },
   {
-   "symbol": "ORC",
-   "price": 5.19,
+   "symbol": "BIRK",
+   "price": 25.23,
    "setups": [
-    "breakout_20d"
+    "oversold",
+    "oversold_bounce"
    ],
    "news": []
   },
   {
-   "symbol": "INN",
-   "price": 7.22,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "GGAL",
-   "price": 27.75,
+   "symbol": "CHYM",
+   "price": 33.84,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "UPBD",
-   "price": 30.62,
+   "symbol": "AS",
+   "price": 30.43,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "ALK",
+   "price": 39.09,
+   "setups": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "ZETA",
+   "price": 34.2,
+   "setups": [
+    "bull_flag",
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "QXO",
+   "price": 11.96,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "VRDN",
+   "price": 37.95,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "UDR",
+   "price": 36.53,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "INVH",
+   "price": 27.24,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "TTD",
+   "price": 14.87,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "GAP",
+   "price": 20.25,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "TOP",
+   "price": 17.56,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "COMP",
+   "price": 10.75,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "SNAP",
+   "price": 5.41,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "AG",
+   "price": 12.18,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "RELY",
+   "price": 25.34,
+   "setups": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "PAAS",
+   "price": 34.62,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "IONS",
+   "price": 28.65,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "NHP",
+   "price": 15.56,
    "setups": [
     "bull_flag"
    ],
@@ -8545,6 +8582,21 @@
  ],
  "events": [
   {
+   "t": "2026-12-14T13:00:01+00:00",
+   "bot": "jarvis",
+   "text": "Sent the morning brief."
+  },
+  {
+   "t": "2026-12-14T13:00:01+00:00",
+   "bot": "news",
+   "text": "Read 11 headlines and filings for 8 stocks."
+  },
+  {
+   "t": "2026-12-14T13:00:01+00:00",
+   "bot": "scanner",
+   "text": "Scanned the US market: 463 charts matched a setup, 277 fit your $5-$40 price range. Watching the top 30."
+  },
+  {
    "t": "2026-12-14T11:30:00+00:00",
    "bot": "jarvis",
    "text": "Paused by you: no new trades until you send /resume."
@@ -8728,21 +8780,6 @@
    "t": "2026-12-11T15:15:00+00:00",
    "bot": "entry",
    "text": "SW broke out at $40.05 (10:10 AM)."
-  },
-  {
-   "t": "2026-12-11T15:15:00+00:00",
-   "bot": "risk",
-   "text": "Skipped ULCC: one share of ULCC costs $8.97, more than your cash limit (cash $6.76 in trader/portfolio.json minus the $4.14 buffer = $2.62 / 8.97). No order."
-  },
-  {
-   "t": "2026-12-11T15:15:00+00:00",
-   "bot": "oracle",
-   "text": "ULCC: target first 2%, stop first 16%, neither 83% (5000 replays). History: 33 fired, 4 won, 6 lost."
-  },
-  {
-   "t": "2026-12-11T15:15:00+00:00",
-   "bot": "entry",
-   "text": "ULCC broke out at $8.97 (10:15 AM)."
   }
  ],
  "errors": []

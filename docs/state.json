@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-16T12:55:00+00:00",
- "updated_local": "Wed 16 Dec 11:25 PM",
+ "updated_utc": "2026-12-16T13:00:00+00:00",
+ "updated_local": "Wed 16 Dec 11:30 PM",
  "timezone": "Adelaide",
  "tz": "Australia/Adelaide",
  "mode": "PAPER",
@@ -6015,7 +6015,7 @@
   }
  ],
  "market_open": false,
- "next_checkin_utc": "2026-12-16T13:00:00+00:00",
+ "next_checkin_utc": "2026-12-16T13:05:00+00:00",
  "settings": {
   "auto": "ON for high and medium confidence",
   "target": "2R",
@@ -6671,31 +6671,31 @@
    "role": "Your buddy. Messages you, takes your yes.",
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-16T12:55:00+00:00"
+   "t": "2026-12-16T13:00:00+00:00"
   },
   {
    "id": "scanner",
    "name": "Scout",
    "role": "Scans ~6,000 US stocks before the open, then finds the ones in play after it.",
-   "status": "idle",
-   "text": "Scanned the US market: 364 charts matched a setup, 218 fit your $5-$40 price range. Watching the top 30.",
-   "t": "2026-12-15T13:00:00+00:00"
+   "status": "working",
+   "text": "Scanned the US market: 375 charts matched a setup, 221 fit your $5-$40 price range. Watching the top 30.",
+   "t": "2026-12-16T13:00:00+00:00"
   },
   {
    "id": "news",
    "name": "Herald",
    "role": "Reads headlines and SEC filings for the watchlist.",
-   "status": "idle",
-   "text": "Read 4 headlines and filings for 8 stocks.",
-   "t": "2026-12-15T13:00:00+00:00"
+   "status": "working",
+   "text": "Read 11 headlines and filings for 8 stocks.",
+   "t": "2026-12-16T13:00:00+00:00"
   },
   {
    "id": "entry",
    "name": "Spotter",
    "role": "Watches each chart for a breakout above the opening range.",
    "status": "idle",
-   "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-16T12:55:00+00:00"
+   "text": "Waiting for the opening bell (1:00 AM your time).",
+   "t": "2026-12-16T13:00:00+00:00"
   },
   {
    "id": "oracle",
@@ -6724,17 +6724,42 @@
  ],
  "watchlist": [
   {
-   "symbol": "HBAN",
-   "price": 12.83,
+   "symbol": "PRM",
+   "price": 31.5,
    "setups": [
-    "oversold",
-    "oversold_bounce"
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "ABSI",
+   "price": 10.28,
+   "setups": [
+    "bull_flag"
    ],
    "news": [
     {
-     "title": "Cyber Concerns Magnify Huntington Bank\u2019s Worst Year Since 2009",
-     "url": "https://finance.yahoo.com/m/9e2b03a3-7ab7-3ef8-af2f-7eed098a7124/cyber-concerns-magnify.html?.tsrc=rss",
-     "tags": []
+     "title": "Veradermics (MANE) Could Be 23% Undervalued Following Rival Trial Results",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/veradermics-mane-could-23-undervalued-070938255.html?.tsrc=rss",
+     "tags": [
+      "earnings"
+     ]
+    }
+   ]
+  },
+  {
+   "symbol": "PCG",
+   "price": 14.43,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": [
+    {
+     "title": "Undergrounding Record Could Be A Game Changer For PG&E (PCG)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/undergrounding-record-could-game-changer-080917395.html?.tsrc=rss",
+     "tags": [
+      "capital"
+     ]
     }
    ]
   },
@@ -6744,13 +6769,50 @@
    "setups": [
     "breakout_20d"
    ],
-   "news": []
+   "news": [
+    {
+     "title": "Own Rocket Lab Stock? Should You Be Worried?",
+     "url": "https://www.trefis.com/stock/rklb/articles/635221/own-rocket-lab-stock-should-you-be-worried/2026-12-16?.tsrc=rss",
+     "tags": []
+    }
+   ]
   },
   {
-   "symbol": "PCG",
-   "price": 14.43,
+   "symbol": "HBAN",
+   "price": 12.83,
    "setups": [
-    "reclaim_ma20"
+    "oversold",
+    "oversold_bounce"
+   ],
+   "news": [
+    {
+     "title": "HUNTINGTON BANCSHARES INC /MD/ filed a 8-K: other events",
+     "url": "https://www.sec.gov/Archives/edgar/data/49196/000004919626000096/0000049196-26-000096-index.htm",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "symbol": "PATH",
+   "price": 9.2,
+   "setups": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "news": [
+    {
+     "title": "Can PATH Stock Bounce 30% After This Drop?",
+     "url": "https://www.trefis.com/stock/path/articles/635208/can-path-stock-bounce-30-after-this-drop/2026-12-16?.tsrc=rss",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "symbol": "FIS",
+   "price": 23.0,
+   "setups": [
+    "oversold",
+    "oversold_bounce"
    ],
    "news": []
   },
@@ -6763,54 +6825,24 @@
    "news": []
   },
   {
-   "symbol": "PRM",
-   "price": 31.5,
+   "symbol": "PINS",
+   "price": 19.6,
    "setups": [
-    "reclaim_ma20"
+    "bull_flag"
    ],
    "news": []
-  },
-  {
-   "symbol": "FIS",
-   "price": 23.0,
-   "setups": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "news": [
-    {
-     "title": "Should Block Holders Look At FIS Stock Instead?",
-     "url": "https://www.trefis.com/stock/xyz/articles/634892/should-block-holders-look-at-fis-stock-instead/2026-12-15?.tsrc=rss",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "symbol": "PATH",
-   "price": 9.2,
-   "setups": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "SKYD",
-   "price": 7.74,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": [
-    {
-     "title": "\u2018DunesDay\u2019 Hype Builds as AMC and Skydance Brace for Double Debut",
-     "url": "https://finance.yahoo.com/m/0ec86839-bb5b-38cb-a9b2-5ca6ce49de59/%E2%80%98dunesday%E2%80%99-hype-builds-as-amc.html?.tsrc=rss",
-     "tags": []
-    }
-   ]
   },
   {
    "symbol": "CPNG",
    "price": 17.47,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "RELY",
+   "price": 25.33,
    "setups": [
     "bull_flag"
    ],
@@ -6825,74 +6857,16 @@
    "news": []
   },
   {
+   "symbol": "SKYD",
+   "price": 7.74,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
    "symbol": "CELH",
    "price": 34.53,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "PINS",
-   "price": 19.6,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "LNC",
-   "price": 36.74,
-   "setups": [
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "MOS",
-   "price": 20.87,
-   "setups": [
-    "bull_flag",
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "CTVA",
-   "price": 7.77,
-   "setups": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "FIGR",
-   "price": 26.73,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "ROL",
-   "price": 37.79,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "SNAP",
-   "price": 5.37,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "SARO",
-   "price": 29.51,
    "setups": [
     "bull_flag"
    ],
@@ -6908,37 +6882,35 @@
    "news": []
   },
   {
-   "symbol": "HRL",
-   "price": 18.81,
+   "symbol": "SNAP",
+   "price": 5.37,
    "setups": [
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "BHF",
-   "price": 29.49,
-   "setups": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "VRDN",
-   "price": 39.77,
-   "setups": [
-    "breakout_20d",
     "bull_flag"
    ],
    "news": []
   },
   {
-   "symbol": "MGY",
-   "price": 21.13,
+   "symbol": "MOS",
+   "price": 20.87,
    "setups": [
-    "oversold",
-    "oversold_bounce"
+    "bull_flag",
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "VNO",
+   "price": 36.37,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "ROL",
+   "price": 37.79,
+   "setups": [
+    "reclaim_ma20"
    ],
    "news": []
   },
@@ -6947,6 +6919,55 @@
    "price": 10.5,
    "setups": [
     "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "SARO",
+   "price": 29.51,
+   "setups": [
+    "bull_flag"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "FIGR",
+   "price": 26.73,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "KMTS",
+   "price": 28.61,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "CTVA",
+   "price": 7.77,
+   "setups": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "LNC",
+   "price": 36.74,
+   "setups": [
+    "oversold_bounce"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "LFTO",
+   "price": 27.91,
+   "setups": [
+    "breakout_20d"
    ],
    "news": []
   },
@@ -6968,26 +6989,18 @@
    "news": []
   },
   {
+   "symbol": "HRL",
+   "price": 18.81,
+   "setups": [
+    "oversold_bounce"
+   ],
+   "news": []
+  },
+  {
    "symbol": "MAIR",
    "price": 25.68,
    "setups": [
     "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "LIFE",
-   "price": 38.47,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "EPRT",
-   "price": 28.5,
-   "setups": [
-    "reclaim_ma20"
    ],
    "news": []
   }
@@ -7960,6 +7973,21 @@
  ],
  "events": [
   {
+   "t": "2026-12-16T13:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Sent the morning brief."
+  },
+  {
+   "t": "2026-12-16T13:00:00+00:00",
+   "bot": "news",
+   "text": "Read 11 headlines and filings for 8 stocks."
+  },
+  {
+   "t": "2026-12-16T13:00:00+00:00",
+   "bot": "scanner",
+   "text": "Scanned the US market: 375 charts matched a setup, 221 fit your $5-$40 price range. Watching the top 30."
+  },
+  {
    "t": "2026-12-15T21:00:00+00:00",
    "bot": "jarvis",
    "text": "Sent the day's recap."
@@ -8143,21 +8171,6 @@
    "t": "2026-12-11T15:20:00+00:00",
    "bot": "oracle",
    "text": "BIOA: target first 0%, stop first 4%, neither 96% (5000 replays). History: 14 fired, 3 won, 2 lost."
-  },
-  {
-   "t": "2026-12-11T15:20:00+00:00",
-   "bot": "entry",
-   "text": "BIOA broke out at $7.37 (10:20 AM)."
-  },
-  {
-   "t": "2026-12-11T15:15:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on CRTO: not in play (it's up 2.8% on the day, I need 4%)."
-  },
-  {
-   "t": "2026-12-11T15:15:00+00:00",
-   "bot": "entry",
-   "text": "CRTO broke out at $23.43 (10:05 AM)."
   }
  ],
  "errors": []

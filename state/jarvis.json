@@ -13276,11 +13276,6 @@
  "events": [
   {
    "t": "2026-12-11T15:00:00+00:00",
-   "bot": "entry",
-   "text": "AAL broke out at $12.66 (10:00 AM)."
-  },
-  {
-   "t": "2026-12-11T15:00:00+00:00",
    "bot": "oracle",
    "text": "AAL: target first 0%, stop first 12%, neither 88% (5000 replays). History: 31 fired, 1 won, 5 lost."
   },
@@ -13673,6 +13668,11 @@
    "t": "2026-12-17T13:00:00+00:00",
    "bot": "jarvis",
    "text": "Sent the morning brief."
+  },
+  {
+   "t": "2026-12-17T21:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Sent the day's recap."
   }
  ],
  "trades": [
@@ -14644,7 +14644,7 @@
  ],
  "done": {
   "daily_goal": "2026-11-09",
-  "recap": "2026-12-16",
+  "recap": "2026-12-17",
   "brief": "2026-12-17",
   "overnight_warning": "2026-11-27"
  },
@@ -14965,7 +14965,7 @@
   "jarvis": {
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-17T20:55:00+00:00"
+   "t": "2026-12-17T21:00:00+00:00"
   },
   "scanner": {
    "status": "working",
@@ -14974,8 +14974,8 @@
   },
   "entry": {
    "status": "idle",
-   "text": "Entry window closed (breakouts after 10:30 New York lose more than they make). Watching open trades.",
-   "t": "2026-12-17T20:50:00+00:00"
+   "text": "Market closed. Back tomorrow.",
+   "t": "2026-12-17T21:00:00+00:00"
   },
   "oracle": {
    "status": "working",
@@ -18240,7 +18240,7 @@
  ],
  "charts": {
   "date": "2026-12-17",
-  "updated": "2026-12-17T20:55:00+00:00",
+  "updated": "2026-12-17T21:00:00+00:00",
   "symbols": {
    "QQQ": {
     "bars": [
@@ -18785,10 +18785,10 @@
      ],
      [
       1797540900,
-      665.52,
-      665.52,
-      665.52,
-      665.52
+      665.25,
+      667.44,
+      664.69,
+      667.16
      ]
     ],
     "or_high": 654.99,
@@ -19339,10 +19339,10 @@
      ],
      [
       1797540900,
-      717.14,
-      717.14,
-      717.14,
-      717.14
+      717.36,
+      718.26,
+      717.0,
+      718.08
      ]
     ],
     "or_high": 708.74,
@@ -19893,10 +19893,10 @@
      ],
      [
       1797540900,
-      375.7,
-      375.7,
-      375.7,
-      375.7
+      375.58,
+      375.95,
+      374.96,
+      375.84
      ]
     ],
     "or_high": 376.08,
@@ -20447,10 +20447,10 @@
      ],
      [
       1797540900,
-      137.5,
-      137.5,
-      137.5,
-      137.5
+      137.59,
+      138.07,
+      137.34,
+      137.92
      ]
     ],
     "or_high": 134.2,
@@ -21001,10 +21001,10 @@
      ],
      [
       1797540900,
-      328.59,
-      328.59,
-      328.59,
-      328.59
+      328.14,
+      328.77,
+      327.91,
+      328.4
      ]
     ],
     "or_high": 327.33,
@@ -21555,10 +21555,10 @@
      ],
      [
       1797540900,
-      27.28,
-      27.28,
-      27.28,
-      27.28
+      27.29,
+      27.31,
+      27.2,
+      27.21
      ]
     ],
     "or_high": 27.95,
@@ -22109,10 +22109,10 @@
      ],
      [
       1797540900,
-      34.58,
-      34.58,
-      34.58,
-      34.58
+      34.59,
+      34.6,
+      34.54,
+      34.55
      ]
     ],
     "or_high": 35.22,
@@ -22638,14 +22638,10 @@
   }
  },
  "telegram_health": {
-  "updates_error": "<urlopen error [Errno 104] Connection reset by peer>",
-  "at": "2026-12-17T13:10:01+00:00"
+  "sent_ok": 1,
+  "at": "2026-12-17T21:00:00+00:00"
  },
  "telegram_log": [
-  {
-   "updates_error": "<urlopen error [Errno 104] Connection reset by peer>",
-   "at": "2026-12-13T20:30:13+00:00"
-  },
   {
    "updates_error": "<urlopen error [Errno 104] Connection reset by peer>",
    "at": "2026-12-13T23:00:00+00:00"
@@ -22722,6 +22718,10 @@
   {
    "updates_error": "<urlopen error [Errno 104] Connection reset by peer>",
    "at": "2026-12-17T13:10:01+00:00"
+  },
+  {
+   "sent_ok": 1,
+   "at": "2026-12-17T21:00:00+00:00"
   }
  ],
  "news": {

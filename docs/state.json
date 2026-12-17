@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-17T20:55:00+00:00",
- "updated_local": "Fri 18 Dec 7:25 AM",
+ "updated_utc": "2026-12-17T21:00:00+00:00",
+ "updated_local": "Fri 18 Dec 7:30 AM",
  "timezone": "Adelaide",
  "tz": "Australia/Adelaide",
  "mode": "PAPER",
@@ -2032,7 +2032,7 @@
  },
  "charts": {
   "date": "2026-12-17",
-  "updated": "2026-12-17T20:55:00+00:00",
+  "updated": "2026-12-17T21:00:00+00:00",
   "symbols": {
    "QQQ": {
     "bars": [
@@ -2577,10 +2577,10 @@
      ],
      [
       1797540900,
-      665.52,
-      665.52,
-      665.52,
-      665.52
+      665.25,
+      667.44,
+      664.69,
+      667.16
      ]
     ],
     "or_high": 654.99,
@@ -3131,10 +3131,10 @@
      ],
      [
       1797540900,
-      717.14,
-      717.14,
-      717.14,
-      717.14
+      717.36,
+      718.26,
+      717.0,
+      718.08
      ]
     ],
     "or_high": 708.74,
@@ -3685,10 +3685,10 @@
      ],
      [
       1797540900,
-      375.7,
-      375.7,
-      375.7,
-      375.7
+      375.58,
+      375.95,
+      374.96,
+      375.84
      ]
     ],
     "or_high": 376.08,
@@ -4239,10 +4239,10 @@
      ],
      [
       1797540900,
-      137.5,
-      137.5,
-      137.5,
-      137.5
+      137.59,
+      138.07,
+      137.34,
+      137.92
      ]
     ],
     "or_high": 134.2,
@@ -4793,10 +4793,10 @@
      ],
      [
       1797540900,
-      328.59,
-      328.59,
-      328.59,
-      328.59
+      328.14,
+      328.77,
+      327.91,
+      328.4
      ]
     ],
     "or_high": 327.33,
@@ -5347,10 +5347,10 @@
      ],
      [
       1797540900,
-      27.28,
-      27.28,
-      27.28,
-      27.28
+      27.29,
+      27.31,
+      27.2,
+      27.21
      ]
     ],
     "or_high": 27.95,
@@ -5901,10 +5901,10 @@
      ],
      [
       1797540900,
-      34.58,
-      34.58,
-      34.58,
-      34.58
+      34.59,
+      34.6,
+      34.54,
+      34.55
      ]
     ],
     "or_high": 35.22,
@@ -5979,8 +5979,8 @@
    "t": "2026-12-11T15:00:00+00:00"
   }
  ],
- "market_open": true,
- "next_checkin_utc": "2026-12-17T21:00:00+00:00",
+ "market_open": false,
+ "next_checkin_utc": "2026-12-17T21:05:00+00:00",
  "settings": {
   "auto": "ON for high and medium confidence",
   "target": "2R",
@@ -6636,7 +6636,7 @@
    "role": "Your buddy. Messages you, takes your yes.",
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-17T20:55:00+00:00"
+   "t": "2026-12-17T21:00:00+00:00"
   },
   {
    "id": "scanner",
@@ -6659,8 +6659,8 @@
    "name": "Spotter",
    "role": "Watches each chart for a breakout above the opening range.",
    "status": "idle",
-   "text": "Entry window closed (breakouts after 10:30 New York lose more than they make). Watching open trades.",
-   "t": "2026-12-17T20:50:00+00:00"
+   "text": "Market closed. Back tomorrow.",
+   "t": "2026-12-17T21:00:00+00:00"
   },
   {
    "id": "oracle",
@@ -6682,7 +6682,7 @@
    "id": "broker",
    "name": "Trader",
    "role": "Sends approved orders to Alpaca and closes by the bell.",
-   "status": "working",
+   "status": "idle",
    "text": "Closing anything still open before the bell.",
    "t": "2026-12-17T20:55:00+00:00"
   }
@@ -7941,6 +7941,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-17T21:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Sent the day's recap."
+  },
+  {
    "t": "2026-12-17T13:00:00+00:00",
    "bot": "jarvis",
    "text": "Sent the morning brief."
@@ -8134,11 +8139,6 @@
    "t": "2026-12-11T15:25:00+00:00",
    "bot": "jarvis",
    "text": "Passed on QQQ: not in play (it's up 0.7% on the day, I need 4%; the stop would be only 0.8% away (costs eat stops under 1%); opening volume is 0.9x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-11T15:25:00+00:00",
-   "bot": "entry",
-   "text": "QQQ broke out at $637.22 (10:25 AM)."
   }
  ],
  "errors": []

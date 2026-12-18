@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-18T20:55:00+00:00",
- "updated_local": "Sat 19 Dec 7:25 AM",
+ "updated_utc": "2026-12-18T21:00:00+00:00",
+ "updated_local": "Sat 19 Dec 7:30 AM",
  "timezone": "Adelaide",
  "tz": "Australia/Adelaide",
  "mode": "PAPER",
@@ -2032,7 +2032,7 @@
  },
  "charts": {
   "date": "2026-12-18",
-  "updated": "2026-12-18T20:55:00+00:00",
+  "updated": "2026-12-18T21:00:00+00:00",
   "symbols": {
    "QQQ": {
     "bars": [
@@ -2577,10 +2577,10 @@
      ],
      [
       1797627300,
-      677.2,
-      677.2,
-      677.2,
-      677.2
+      676.96,
+      677.82,
+      676.82,
+      677.43
      ]
     ],
     "or_high": 667.86,
@@ -3131,10 +3131,10 @@
      ],
      [
       1797627300,
-      727.08,
-      727.08,
-      727.08,
-      727.08
+      727.0,
+      727.41,
+      726.38,
+      726.51
      ]
     ],
     "or_high": 718.13,
@@ -3685,10 +3685,10 @@
      ],
      [
       1797627300,
-      392.78,
-      392.78,
-      392.78,
-      392.78
+      391.44,
+      393.82,
+      391.44,
+      392.85
      ]
     ],
     "or_high": 387.03,
@@ -4239,10 +4239,10 @@
      ],
      [
       1797627300,
-      140.84,
-      140.84,
-      140.84,
-      140.84
+      141.09,
+      141.71,
+      140.43,
+      141.04
      ]
     ],
     "or_high": 137.69,
@@ -4793,10 +4793,10 @@
      ],
      [
       1797627300,
-      337.24,
-      337.24,
-      337.24,
-      337.24
+      337.97,
+      337.97,
+      336.34,
+      337.22
      ]
     ],
     "or_high": 332.82,
@@ -5348,8 +5348,8 @@
      [
       1797627300,
       26.82,
-      26.82,
-      26.82,
+      26.83,
+      26.79,
       26.82
      ]
     ],
@@ -5876,7 +5876,7 @@
       34.03,
       34.03,
       34.02,
-      34.03
+      34.02
      ],
      [
       1797626400,
@@ -5902,9 +5902,9 @@
      [
       1797627300,
       34.02,
-      34.02,
-      34.02,
-      34.02
+      34.05,
+      34.01,
+      34.05
      ]
     ],
     "or_high": 34.62,
@@ -5979,8 +5979,8 @@
    "t": "2026-12-11T15:00:00+00:00"
   }
  ],
- "market_open": true,
- "next_checkin_utc": "2026-12-18T21:00:00+00:00",
+ "market_open": false,
+ "next_checkin_utc": "2026-12-18T21:05:00+00:00",
  "settings": {
   "auto": "ON for high and medium confidence",
   "target": "2R",
@@ -6636,7 +6636,7 @@
    "role": "Your buddy. Messages you, takes your yes.",
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-18T20:55:00+00:00"
+   "t": "2026-12-18T21:00:00+00:00"
   },
   {
    "id": "scanner",
@@ -6659,8 +6659,8 @@
    "name": "Spotter",
    "role": "Watches each chart for a breakout above the opening range.",
    "status": "idle",
-   "text": "Entry window closed (breakouts after 10:30 New York lose more than they make). Watching open trades.",
-   "t": "2026-12-18T20:45:00+00:00"
+   "text": "Market closed. Back tomorrow.",
+   "t": "2026-12-18T21:00:00+00:00"
   },
   {
    "id": "oracle",
@@ -6682,7 +6682,7 @@
    "id": "broker",
    "name": "Trader",
    "role": "Sends approved orders to Alpaca and closes by the bell.",
-   "status": "working",
+   "status": "idle",
    "text": "Closing anything still open before the bell.",
    "t": "2026-12-18T20:55:00+00:00"
   }
@@ -7950,6 +7950,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-18T21:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Sent the day's recap."
+  },
+  {
    "t": "2026-12-18T13:00:00+00:00",
    "bot": "jarvis",
    "text": "Sent the morning brief."
@@ -8143,11 +8148,6 @@
    "t": "2026-12-11T15:25:00+00:00",
    "bot": "entry",
    "text": "CDNL broke out 35 min ago: too late to chase."
-  },
-  {
-   "t": "2026-12-11T15:25:00+00:00",
-   "bot": "risk",
-   "text": "Skipped QFIN: one share of QFIN costs $6.10, more than your cash limit (cash $6.76 in trader/portfolio.json minus the $4.14 buffer = $2.62 / 6.10). No order."
   }
  ],
  "errors": []

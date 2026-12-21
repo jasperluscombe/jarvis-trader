@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-21T12:55:00+00:00",
- "updated_local": "Mon 21 Dec 11:25 PM",
+ "updated_utc": "2026-12-21T13:00:00+00:00",
+ "updated_local": "Mon 21 Dec 11:30 PM",
  "timezone": "Adelaide",
  "tz": "Australia/Adelaide",
  "mode": "PAPER",
@@ -6015,7 +6015,7 @@
   }
  ],
  "market_open": false,
- "next_checkin_utc": "2026-12-21T13:00:00+00:00",
+ "next_checkin_utc": "2026-12-21T13:05:00+00:00",
  "settings": {
   "auto": "ON for high and medium confidence",
   "target": "2R",
@@ -6671,31 +6671,31 @@
    "role": "Your buddy. Messages you, takes your yes.",
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-21T12:55:00+00:00"
+   "t": "2026-12-21T13:00:00+00:00"
   },
   {
    "id": "scanner",
    "name": "Scout",
    "role": "Scans ~6,000 US stocks before the open, then finds the ones in play after it.",
-   "status": "idle",
-   "text": "Scanned the US market: 631 charts matched a setup, 359 fit your $5-$40 price range. Watching the top 30.",
-   "t": "2026-12-18T13:00:00+00:00"
+   "status": "working",
+   "text": "Scanned the US market: 622 charts matched a setup, 359 fit your $5-$40 price range. Watching the top 30.",
+   "t": "2026-12-21T13:00:00+00:00"
   },
   {
    "id": "news",
    "name": "Herald",
    "role": "Reads headlines and SEC filings for the watchlist.",
-   "status": "idle",
-   "text": "Read 22 headlines and filings for 8 stocks.",
-   "t": "2026-12-18T13:00:00+00:00"
+   "status": "working",
+   "text": "Read 12 headlines and filings for 8 stocks.",
+   "t": "2026-12-21T13:00:00+00:00"
   },
   {
    "id": "entry",
    "name": "Spotter",
    "role": "Watches each chart for a breakout above the opening range.",
    "status": "idle",
-   "text": "Trading day ahead: morning brief at 11:30 PM, market opens 1:00 AM (your time).",
-   "t": "2026-12-21T12:55:00+00:00"
+   "text": "Waiting for the opening bell (1:00 AM your time).",
+   "t": "2026-12-21T13:00:00+00:00"
   },
   {
    "id": "oracle",
@@ -6724,91 +6724,90 @@
  ],
  "watchlist": [
   {
-   "symbol": "PFE",
-   "price": 26.01,
+   "symbol": "CCL",
+   "price": 31.25,
    "setups": [
-    "oversold_bounce"
+    "breakout_20d"
    ],
    "news": [
     {
-     "title": "31% Upside for Pfizer? Argus Thinks So, and Here\u2019s How",
-     "url": "https://www.tikr.com/blog/31-upside-for-pfizer-argus-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261218-8xp94p9f&.tsrc=rss",
+     "title": "Carnival (CCL) Stock Sees Modest Fair Value Lift After Mixed Analyst Target Changes",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-ccl-stock-sees-modest-042145695.html?.tsrc=rss",
      "tags": [
+      "earnings",
       "analyst"
      ]
     }
    ]
   },
   {
-   "symbol": "SMCI",
-   "price": 25.44,
+   "symbol": "MOS",
+   "price": 21.41,
    "setups": [
     "reclaim_ma20"
    ],
    "news": [
     {
-     "title": "\u201cA Monster Print From Micron\u201d Is Coming, per Adam Parker. Today\u2019s Report Decides Whether the Selloff Was Wrong",
-     "url": "https://www.tikr.com/blog/a-monster-print-from-micron-is-coming-per-adam-parker-todays-report-decides-whether-the-selloff-was-wrong?ref=yahoofinance&tlnk=yf-261217-44h3wm72&.tsrc=rss",
-     "tags": [
-      "earnings"
-     ]
+     "title": "Can Mosaic Stock Jump 50%?",
+     "url": "https://www.trefis.com/stock/mos/articles/637101/can-mosaic-stock-jump-50/2026-12-21?.tsrc=rss",
+     "tags": []
     }
    ]
   },
   {
    "symbol": "T",
-   "price": 22.76,
+   "price": 23.62,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "CMCSA",
+   "price": 26.62,
    "setups": [
     "reclaim_ma20"
    ],
-   "news": [
-    {
-     "title": "AT&T or Starbucks: The One Dividend Stock I\u2019d Hold for the Next 20 Years",
-     "url": "https://www.tikr.com/blog/att-or-starbucks-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261218-gwc8m3c6&.tsrc=rss",
-     "tags": [
-      "capital"
-     ]
-    }
-   ]
+   "news": []
   },
   {
-   "symbol": "BMNR",
-   "price": 12.51,
+   "symbol": "IONQ",
+   "price": 36.72,
    "setups": [
-    "oversold_bounce"
+    "breakout_20d"
    ],
    "news": [
     {
-     "title": "Bitmine (BMNR) Is Suddenly Making Big Moves. Here\u2019s What You Need to Know",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitmine-bmnr-suddenly-making-big-024714993.html?.tsrc=rss",
+     "title": "IonQ Expands Quantum Computing Push in India With New Partnerships",
+     "url": "https://finance.yahoo.com/technology/ai/articles/ionq-expands-quantum-computing-push-114100908.html?.tsrc=rss",
      "tags": []
     }
    ]
   },
   {
-   "symbol": "IBN",
-   "price": 37.09,
+   "symbol": "IREN",
+   "price": 14.18,
    "setups": [
     "reclaim_ma20"
    ],
    "news": [
     {
-     "title": "Why Oil Prices Could Remain Stubbornly High in 2027",
-     "url": "https://finance.yahoo.com/energy/articles/why-oil-prices-could-remain-073000588.html?.tsrc=rss",
+     "title": "Global chip stocks climb as Asian gains spark hopes for AI rebound",
+     "url": "https://finance.yahoo.com/technology/ai/articles/global-chip-stocks-climb-asian-105806785.html?.tsrc=rss",
      "tags": []
     }
    ]
   },
   {
-   "symbol": "GIS",
-   "price": 30.8,
+   "symbol": "SMCI",
+   "price": 26.06,
    "setups": [
-    "oversold_bounce"
+    "breakout_20d"
    ],
    "news": [
     {
-     "title": "GIS Q2 Earnings Call Takeaways on Cost Pressure and Growth Plans",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/gis-q2-earnings-call-takeaways-070000522.html?.tsrc=rss",
+     "title": "Dell Stock Is Up 181% and Still Trades at 10 Times Forward Earnings. Buy or Take Profits?",
+     "url": "https://247wallst.com/investing/2026/12/21/dell-stock-is-up-181-and-still-trades-at-10-times-forward-earnings-buy-or-take-profits/?.tsrc=rss",
      "tags": [
       "earnings"
      ]
@@ -6816,201 +6815,190 @@
    ]
   },
   {
-   "symbol": "HBAN",
-   "price": 13.07,
-   "setups": [
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "WOLF",
-   "price": 29.58,
+   "symbol": "NTSK",
+   "price": 39.29,
    "setups": [
     "breakout_20d"
    ],
    "news": [
     {
-     "title": "Wolfspeed Stock Explodes 30% After $600 Million Micron Deal",
-     "url": "https://finance.yahoo.com/technology/articles/wolfspeed-stock-explodes-30-600-115847551.html?.tsrc=rss",
-     "tags": [
-      "deal"
-     ]
+     "title": "A New Wave of Cyberattacks Sends Cybersecurity Stocks Soaring",
+     "url": "https://finance.yahoo.com/technology/articles/wave-cyberattacks-sends-cybersecurity-stocks-121412029.html?.tsrc=rss",
+     "tags": []
     }
    ]
   },
   {
-   "symbol": "ASX",
-   "price": 33.84,
+   "symbol": "CDE",
+   "price": 12.6,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "FRVO",
-   "price": 18.08,
+   "symbol": "F",
+   "price": 11.86,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "SOFI",
+   "price": 13.13,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "BB",
+   "price": 12.72,
    "setups": [
     "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "PPL",
-   "price": 32.8,
-   "setups": [
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "SKYD",
-   "price": 8.45,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "PBR",
-   "price": 15.87,
-   "setups": [
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "RF",
-   "price": 23.92,
-   "setups": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "RIVN",
-   "price": 11.82,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "KEY",
-   "price": 17.8,
-   "setups": [
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "UMC",
-   "price": 13.68,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "VIAV",
-   "price": 36.94,
-   "setups": [
-    "breakout_20d"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "FIS",
-   "price": 23.98,
-   "setups": [
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "APA",
-   "price": 39.14,
-   "setups": [
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "NLY",
-   "price": 17.45,
-   "setups": [
-    "reclaim_ma20"
    ],
    "news": []
   },
   {
    "symbol": "NCLH",
-   "price": 18.24,
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "PL",
-   "price": 12.29,
-   "setups": [
-    "bull_flag"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "DOW",
-   "price": 25.75,
-   "setups": [
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "GME",
-   "price": 21.23,
-   "setups": [
-    "oversold_bounce"
-   ],
-   "news": []
-  },
-  {
-   "symbol": "ZETA",
-   "price": 37.58,
+   "price": 19.51,
    "setups": [
     "breakout_20d"
    ],
    "news": []
   },
   {
-   "symbol": "MGM",
-   "price": 34.1,
+   "symbol": "KMI",
+   "price": 32.53,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "TEVA",
-   "price": 39.34,
+   "symbol": "S",
+   "price": 34.01,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "GEN",
+   "price": 32.0,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "DKNG",
-   "price": 16.98,
+   "symbol": "AAL",
+   "price": 12.35,
    "setups": [
     "reclaim_ma20"
    ],
    "news": []
   },
   {
-   "symbol": "OKLO",
-   "price": 20.22,
+   "symbol": "WULF",
+   "price": 11.24,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "RIVN",
+   "price": 12.57,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "ASTS",
+   "price": 28.12,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "BMNR",
+   "price": 12.67,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "RGTI",
+   "price": 13.21,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "NOK",
+   "price": 8.35,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "AGNC",
+   "price": 7.94,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "CIFR",
+   "price": 7.84,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "RF",
+   "price": 24.13,
+   "setups": [
+    "oversold_bounce"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "AA",
+   "price": 36.12,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "CPNG",
+   "price": 18.05,
+   "setups": [
+    "breakout_20d"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "CLF",
+   "price": 11.91,
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "news": []
+  },
+  {
+   "symbol": "EPD",
+   "price": 36.99,
    "setups": [
     "reclaim_ma20"
    ],
@@ -7985,6 +7973,21 @@
  ],
  "events": [
   {
+   "t": "2026-12-21T13:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Sent the morning brief."
+  },
+  {
+   "t": "2026-12-21T13:00:00+00:00",
+   "bot": "news",
+   "text": "Read 12 headlines and filings for 8 stocks."
+  },
+  {
+   "t": "2026-12-21T13:00:00+00:00",
+   "bot": "scanner",
+   "text": "Scanned the US market: 622 charts matched a setup, 359 fit your $5-$40 price range. Watching the top 30."
+  },
+  {
    "t": "2026-12-18T21:00:00+00:00",
    "bot": "jarvis",
    "text": "Sent the day's recap."
@@ -8168,21 +8171,6 @@
    "t": "2026-12-11T15:30:00+00:00",
    "bot": "entry",
    "text": "GRPN broke out at $11.06 (10:25 AM)."
-  },
-  {
-   "t": "2026-12-11T15:25:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on FIGR: not in play (it's up 3.5% on the day, I need 4%; opening volume is 0.7x normal, I need 1.5x)."
-  },
-  {
-   "t": "2026-12-11T15:25:00+00:00",
-   "bot": "entry",
-   "text": "FIGR broke out at $24.54 (10:10 AM)."
-  },
-  {
-   "t": "2026-12-11T15:25:00+00:00",
-   "bot": "entry",
-   "text": "CDNL broke out 35 min ago: too late to chase."
   }
  ],
  "errors": []

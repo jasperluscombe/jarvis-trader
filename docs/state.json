@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-22T20:55:00+00:00",
- "updated_local": "Wed 23 Dec 7:25 AM",
+ "updated_utc": "2026-12-22T21:00:00+00:00",
+ "updated_local": "Wed 23 Dec 7:30 AM",
  "timezone": "Adelaide",
  "tz": "Australia/Adelaide",
  "mode": "PAPER",
@@ -2032,7 +2032,7 @@
  },
  "charts": {
   "date": "2026-12-22",
-  "updated": "2026-12-22T20:55:00+00:00",
+  "updated": "2026-12-22T21:00:00+00:00",
   "symbols": {
    "QQQ": {
     "bars": [
@@ -2576,11 +2576,18 @@
       668.03
      ],
      [
-      1797972902,
-      669.13,
-      669.13,
-      669.13,
-      669.13
+      1797972900,
+      668.07,
+      669.74,
+      668.07,
+      669.23
+     ],
+     [
+      1797973200,
+      669.19,
+      669.19,
+      669.19,
+      669.19
      ]
     ],
     "or_high": 670.27,
@@ -3130,11 +3137,18 @@
       728.1
      ],
      [
-      1797972901,
-      728.62,
-      728.62,
-      728.62,
-      728.62
+      1797972900,
+      728.1,
+      729.05,
+      728.1,
+      728.69
+     ],
+     [
+      1797973200,
+      728.57,
+      728.57,
+      728.57,
+      728.57
      ]
     ],
     "or_high": 728.95,
@@ -3684,11 +3698,18 @@
       391.86
      ],
      [
-      1797972902,
-      391.98,
-      391.98,
-      391.98,
-      391.98
+      1797972900,
+      391.92,
+      392.36,
+      391.76,
+      392.35
+     ],
+     [
+      1797973200,
+      392.16,
+      392.16,
+      392.16,
+      392.16
      ]
     ],
     "or_high": 389.51,
@@ -4238,11 +4259,18 @@
       134.77
      ],
      [
-      1797972903,
-      134.88,
-      134.88,
-      134.88,
-      134.88
+      1797972900,
+      134.8,
+      135.11,
+      134.7,
+      134.91
+     ],
+     [
+      1797973200,
+      134.93,
+      134.93,
+      134.93,
+      134.93
      ]
     ],
     "or_high": 136.22,
@@ -4792,11 +4820,18 @@
       341.3
      ],
      [
-      1797972903,
-      341.43,
-      341.43,
-      341.43,
-      341.43
+      1797972900,
+      341.32,
+      341.74,
+      341.27,
+      341.6
+     ],
+     [
+      1797973200,
+      341.54,
+      341.54,
+      341.54,
+      341.54
      ]
     ],
     "or_high": 345.6,
@@ -5346,11 +5381,11 @@
       27.13
      ],
      [
-      1797972901,
-      27.08,
-      27.08,
-      27.08,
-      27.08
+      1797972900,
+      27.1,
+      27.1,
+      27.07,
+      27.09
      ]
     ],
     "or_high": 27.19,
@@ -5881,9 +5916,9 @@
      [
       1797972000,
       33.99,
-      33.99,
+      34.0,
       33.98,
-      33.98
+      33.99
      ],
      [
       1797972300,
@@ -5900,11 +5935,11 @@
       33.99
      ],
      [
-      1797972901,
-      33.95,
-      33.95,
-      33.95,
-      33.95
+      1797972900,
+      33.98,
+      33.98,
+      33.94,
+      33.96
      ]
     ],
     "or_high": 34.03,
@@ -5979,8 +6014,8 @@
    "t": "2026-12-11T15:00:00+00:00"
   }
  ],
- "market_open": true,
- "next_checkin_utc": "2026-12-22T21:00:00+00:00",
+ "market_open": false,
+ "next_checkin_utc": "2026-12-22T21:05:00+00:00",
  "settings": {
   "auto": "ON for high and medium confidence",
   "target": "2R",
@@ -6636,7 +6671,7 @@
    "role": "Your buddy. Messages you, takes your yes.",
    "status": "idle",
    "text": "All good. Next check-in in about 5 minutes.",
-   "t": "2026-12-22T20:55:00+00:00"
+   "t": "2026-12-22T21:00:00+00:00"
   },
   {
    "id": "scanner",
@@ -6659,8 +6694,8 @@
    "name": "Spotter",
    "role": "Watches each chart for a breakout above the opening range.",
    "status": "idle",
-   "text": "Entry window closed (breakouts after 10:30 New York lose more than they make). Watching open trades.",
-   "t": "2026-12-22T20:50:00+00:00"
+   "text": "Market closed. Back tomorrow.",
+   "t": "2026-12-22T21:00:00+00:00"
   },
   {
    "id": "oracle",
@@ -6682,7 +6717,7 @@
    "id": "broker",
    "name": "Trader",
    "role": "Sends approved orders to Alpaca and closes by the bell.",
-   "status": "working",
+   "status": "idle",
    "text": "Closing anything still open before the bell.",
    "t": "2026-12-22T20:55:00+00:00"
   }
@@ -7928,6 +7963,11 @@
  ],
  "events": [
   {
+   "t": "2026-12-22T21:00:00+00:00",
+   "bot": "jarvis",
+   "text": "Sent the day's recap."
+  },
+  {
    "t": "2026-12-22T13:00:00+00:00",
    "bot": "jarvis",
    "text": "Sent the morning brief."
@@ -8121,11 +8161,6 @@
    "t": "2026-12-11T15:35:00+00:00",
    "bot": "entry",
    "text": "ADNT broke out at $14.74 (10:30 AM)."
-  },
-  {
-   "t": "2026-12-11T15:35:00+00:00",
-   "bot": "jarvis",
-   "text": "Passed on SPY: not in play (it broke out after 10:30 New York; it's up 0.5% on the day, I need 4%; the stop would be only 0.6% away (costs eat stops under 1%); opening volume is 0.9x normal, I need 1.5x)."
   }
  ],
  "errors": []
